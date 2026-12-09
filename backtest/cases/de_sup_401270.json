@@ -1,0 +1,41 @@
+{
+  "case_id": "de_sup_401270",
+  "caption": "Premier Advisors v. Jeter",
+  "citation": "N24C-12-078 PAW CCLD",
+  "court": "Delaware Superior Court",
+  "governing_law": "Delaware",
+  "decision_date": "2026-07-31",
+  "posture": "motion_to_dismiss",
+  "source_url": "https://courts.delaware.gov/opinions/download.aspx?id=401270",
+  "selection_note": "Official Delaware State Courts Opinions (courts.delaware.gov/opinions/index.aspx), Court of Chancery and Superior Court Civil, decision dates 2026-01-01 through 2026-12-09 (downloaded 2026-12-09). Funnel: 805 total 2026 Civil opinions -> 88 non-Magistrate written Rule 12(b)(6) motion-to-dismiss opinions (>=8,000 chars) mentioning fraud, implied covenant, or promissory estoppel -> 70 with distinct Background and Analysis section headings -> 52 after mechanical filtering (in: Delaware law where the complaint pleads fraud in the inducement, the implied covenant, or promissory estoppel as a count; out: 12 with no pleaded in-scope count, 3 non-Delaware governing law, 2 duplicate rulings in the same dispute, 1 counterclaim/third-party-only motion; one ruling per dispute). All 246 2026 Delaware Supreme Court Civil opinions checked on 2026-12-09 for reversals: 0 reversed.",
+  "opinion_file": "backtest/opinions/de_sup_401270.txt",
+  "opinion_sha256": "45438175d85bcbe5ec3f9ae5f735be9cd0a93764bb04663fdb3b3d9dd8ca4270",
+  "redactions": [
+    {
+      "find": "Premier",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "PREMIER",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "ADVISORS",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "Advisors",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "JETER",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "Jeter",
+      "replace": "[ENTITY 2]"
+    }
+  ],
+  "facts_start_marker": "II.\n\nFACTUAL AND PROCEDURAL BACKGROUND1",
+  "analysis_start_marker": "III.\n\nSTANDARD OF REVIEW"
+}

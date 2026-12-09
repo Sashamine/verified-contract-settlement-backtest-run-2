@@ -1,0 +1,53 @@
+{
+  "case_id": "de_sup_404150",
+  "caption": "Taneasha Ratchford v. Ken Brown Farm",
+  "citation": "N26C-03-371 SPL",
+  "court": "Delaware Superior Court",
+  "governing_law": "Delaware",
+  "decision_date": "2026-11-30",
+  "posture": "motion_to_dismiss",
+  "source_url": "https://courts.delaware.gov/opinions/download.aspx?id=404150",
+  "selection_note": "Official Delaware State Courts Opinions (courts.delaware.gov/opinions/index.aspx), Court of Chancery and Superior Court Civil, decision dates 2026-01-01 through 2026-12-09 (downloaded 2026-12-09). Funnel: 805 total 2026 Civil opinions -> 88 non-Magistrate written Rule 12(b)(6) motion-to-dismiss opinions (>=8,000 chars) mentioning fraud, implied covenant, or promissory estoppel -> 70 with distinct Background and Analysis section headings -> 52 after mechanical filtering (in: Delaware law where the complaint pleads fraud in the inducement, the implied covenant, or promissory estoppel as a count; out: 12 with no pleaded in-scope count, 3 non-Delaware governing law, 2 duplicate rulings in the same dispute, 1 counterclaim/third-party-only motion; one ruling per dispute). All 246 2026 Delaware Supreme Court Civil opinions checked on 2026-12-09 for reversals: 0 reversed.",
+  "opinion_file": "backtest/opinions/de_sup_404150.txt",
+  "opinion_sha256": "3a0996c21983b6fa42bfc65a6f110b2d62f622465bc6bedc1706c396575f87be",
+  "redactions": [
+    {
+      "find": "TANEASHA",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "Ratchford",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "RATCHFORD",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "Ken",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "KEN",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "BROWN",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "Brown",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "FARM",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "Farm",
+      "replace": "[ENTITY 2]"
+    }
+  ],
+  "facts_start_marker": "BACKGROUND3",
+  "analysis_start_marker": "LEGAL STANDARD"
+}

@@ -130,6 +130,7 @@ def call_openrouter(model: str, prompt: str) -> tuple[str, str]:
         "model": model,
         "messages": [{"role": "user", "content": prompt}],
         "max_tokens": MAX_TOKENS,
+        "reasoning": {"effort": "medium"},
         "plugins": [],
     }
     data = _post_json(url, headers, payload)

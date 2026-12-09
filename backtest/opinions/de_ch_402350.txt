@@ -1,0 +1,1952 @@
+EFiled: Oct 16 2026 03:39PM EDT
+Transaction ID 81068019
+Case No. 2025-0547-MAA
+
+IN THE COURT OF CHANCERY OF THE STATE OF DELAWARE
+PATRICK FLANNERY, as
+Securityholders’ Agent, on behalf of all
+Additional Payment Recipients,
+Plaintiff,
+v.
+LONDON STOCK EXCHANGE GROUP
+PLC, REFINITIV US LLC, LATITUDE
+MERGER SUB, INC., and MAYSTREET,
+INC.,
+Defendants.
+
+)
+)
+)
+)
+)
+) C.A. No. 2025-0547-MAA
+)
+)
+)
+)
+)
+)
+)
+)
+
+Submitted: August 10, 2026
+Decided: October 16, 2026
+MEMORANDUM OPINION
+Defendants’ Motion to Dismiss Plaintiff’s Verified Complaint - DENIED.
+John A. Sensing, Esquire, POTTER ANDERSON & CORROON LLP, Wilmington, DE,
+Dylan P. Kletter, Esquire (argued), BROWN RUDNICK LLP, New York, NY, Megan
+Cambre, Esquire, BROWN RUDNICK LLP, Washington, D.C., Benjamin D. Smith,
+Esquire, BROWN RUDNICK LLP, Boston, MA, Attorneys for Plaintiff Patrick
+Flannery, as Securityholders’ Agent, on behalf of all Additional Payment Recipients.
+Elena C. Norman, Esquire, Kevin P. Rickert, Esquire, Lily Bohlke, Esquire, YOUNG
+CONAWAY STARGATT & TAYLOR, LLP, Wilmington, DE, David Y. Livshiz, Esquire
+(argued), Paige von Mehren, Esquire, Maylin Meisenheimer, Esquire, FRESHFIELDS
+US LLP, New York, NY, Attorneys for London Stock Exchange Group PLC, Refinitiv
+US LLC, Latitude Merger Sub, Inc., and MayStreet, Inc.
+Adams, J.1
+
+1
+
+Sitting as a Vice Chancellor of the Court of Chancery of the State of Delaware by designation of
+the Chief Justice of the Supreme Court of Delaware pursuant to In re Designation of Actions Filed
+
+INTRODUCTION
+Before the Court are several disputes arising from the acquisition of a start-up
+business.
+
+In May 2022, Defendant Refinitiv US LLC (“Refinitiv”) acquired
+
+MayStreet, Inc. (“MayStreet”) through a merger agreement (the “Merger
+Agreement”).
+
+Pursuant to the Merger Agreement, Refinitiv paid up-front
+
+consideration and agreed to make earnout payments if certain post-closing
+milestones were achieved.
+Plaintiff Patrick Flannery, acting as Securityholders’ Agent, now brings a
+fraud claim against Refinitiv and co-defendants London Stock Exchange Group PLC
+(“LSEG”) and Latitude Merger Sub, Inc. (“Latitude”).
+
+Plaintiff alleges these
+
+defendants, through a series of misrepresentations, caused MayStreet’s founders to
+reject available financing and instead sell MayStreet to Refinitiv. Plaintiff also
+brings a breach-of-contract claim against all defendants, alleging several contractual
+obligations were breached to prevent earnout milestones from being achieved.
+Defendants now move to dismiss the Amended Compliant in its entirety
+pursuant to Court of Chancery Rules 9(b), 12(b)(1), and 12(b)(6). Defendants argue
+(1) Plaintiff fails to plead an actionable statement to support a fraud claim; (2)
+Plaintiff fails to properly plead scienter; (3) Plaintiff’s fraud claim is impermissibly
+
+Pursuant to In re: DESIGNATION OF THE HONORABLE MEGHAN A. ADAMS under Del. Const. art. IV
+§ 13(2) dated February 7, 2025.
+1
+
+bootstrapped; (4) Plaintiff fails to state a claim for breach of contract; and (5)
+Plaintiff’s claim is not ripe for adjudication.
+For the following reasons, the Court finds Plaintiff pleads an actionable
+statement to support a fraud claim, properly pleads scienter, and does not
+impermissibly bootstrap a fraud claim to his breach-of-contract claim. The Court
+also finds Plaintiff states a breach-of-contract claim ripe for adjudication.
+Defendants’ Motion to Dismiss the Amended Complaint is therefore DENIED.
+FACTUAL BACKGROUND2
+I.
+
+The Parties3
+
+Plaintiff Patrick Flannery, in his capacity as Securityholders’ Agent, brings
+this action on behalf of all Additional Payment Recipients—as defined in the Merger
+
+2
+
+The Court recites only the facts necessary for resolution of this motion.
+The Amended Complaint uses the terms “Defendants” and “LSEG” interchangeably to refer to
+LSEG, Refinitiv, and Latitude collectively with respect to pre-closing conduct. D.I. 23 [“Am.
+Compl.”] ¶ 18. The Amended Complaint also uses these same terms to mean all defendants in this
+action for post-closing conduct. Id. The challenge with this identification structure is it fails to
+provide adequate means to distinguish “LSEG” as a single entity from “LSEG” as multiple entities.
+For purposes of clarity, this opinion only uses the term LSEG when referring exclusively to the
+England public limited company or when the term is included in a quote from materials outside
+the Amended Complaint. The Court otherwise intends for all uses of the word “Defendants” to
+have the same meaning as in the Amended Complaint.
+3
+
+2
+
+Agreement.4 Flannery is the former Chief Executive Officer and Co-Founder of
+MayStreet.5
+Defendant LSEG is an England public limited company.6 LSEG holds itself
+out as “an essential partner to the global financial community” with “best in class
+global market data and feeds.”7 LSEG is Refinitiv’s parent.8 Defendant Refinitiv
+is a Delaware limited liability company and a wholly-owned subsidiary of LSEG.9
+Refinitiv is the parent of wholly-owned subsidiary Latitude, a Delaware
+corporation.10 Pursuant to the Merger Agreement, Refinitiv acquired MayStreet
+through a merger with Latitude.11
+Defendant MayStreet is a Delaware corporation and a wholly-owned
+subsidiary of Refinitiv.12 MayStreet provides capital markets data with “low latency
+technology, nanosecond accuracy[,] and cloud accessible data as a service
+solution.”13 MayStreet ingests raw market data directly from hundreds of trading
+
+4
+
+Merger Agreement Section 12.1 names Flannery as Securityholders’ Agent. D.I. 29 Ex. 1
+[“Merger Agreement”] § 12.1(a). The Merger Agreement provides the Securityholders’ Agent with
+authority to act on behalf of the “Effective Time Holders,” who are defined as “the Non-Dissenting
+Stockholders and the holders of vested Company Options.” Id. §§ 12.1, 12.21. Effective Time
+Holders include “Additional Payment Recipients,” who are the fifteen individuals identified in
+Schedule 1.13. Id. §§ 1.13, 12.21.
+5
+D.I. 23 [“Am. Compl.”] ¶ 13.
+6
+Id. ¶ 14.
+7
+Id. ¶ 34.
+8
+Id. ¶ 14.
+9
+Id. ¶ 15.
+10
+Id. ¶ 16.
+11
+Merger Agreement § 1.1.
+12
+Am. Compl. ¶ 17.
+13
+Id. ¶ 23.
+3
+
+venues and then normalizes, enriches, and delivers the data to a variety of
+sophisticated market participants.14
+II.
+
+Background on MayStreet
+
+In 2012, Patrick Flannery and Michael Lehr founded MayStreet.15 MayStreet
+offers three primary product lines.16 The first product line is PCAP, or Pocket
+Capture.17 PCAP “delivers raw venue trading data with nanosecond timestamps
+captured in third-party cloud facilities.”18 This data delivery accurately reflects
+trading venue publication, which allows for refinement of trading strategies, market
+reconstruction, and compliance analysis.19
+The second product line is Bellport.20 Bellport is a “software-based feed
+handler . . . us[ing] the same content as PCAP.”21 Bellport, however, interprets the
+data live, along with historically captured data, and processes exchange updates in
+microseconds.22 These capabilities allow for normalization of historical and ongoing
+
+14
+
+Id. ¶¶ 23, 24. These sophisticated market participants included high-frequency traders, banks,
+hedge funds. Id. ¶ 24. MayStreet also serves the U.S. Securities & Exchange Commission
+(“SEC”). Id.
+15
+Id. ¶ 23.
+16
+Id. ¶ 25.
+17
+Id.
+18
+Id.
+19
+Id.
+20
+Id. ¶ 26.
+21
+Id.
+22
+Id.
+4
+
+data across venues.23 The third product line is Workbench.24 Workbench “is a cloudbased solution facilitating the delivery and analytical applications for PCAP.”25
+III.
+
+MayStreet seeks Series B financing.
+In 2021, MayStreet began pursuing Series B financing.26 Series B financing
+
+would enable MayStreet to “complete its global exchange coverage, scale up
+development and sales capabilities, and substantially grow its annual revenue[.]”27
+New content was a critical focus for MayStreet.28 MayStreet sought to add feeds
+from venues all over the world.29 This coverage would allow MayStreet to expand
+its product offerings and assist MayStreet in winning bigger contracts with
+customers desiring access to global financial market data.30
+IV.
+
+LSEG makes an offer to acquire MayStreet.
+
+After MayStreet began pursuit of Series B financing, Defendants approached
+MayStreet about a potential acquisition.31 Defendants proposed an acquisition, in
+lieu of financing, that would provide MayStreet with new content and the global
+sales reach necessary to grow MayStreet’s revenue.32 Defendants emphasized
+
+23
+
+Id.
+Id. ¶ 27.
+25
+Id.
+26
+Id. ¶ 30.
+27
+Id.
+28
+Id. ¶ 32.
+29
+Id. ¶¶ 32-33.
+30
+Id. ¶ 33.
+31
+Id. ¶ 31.
+32
+Id.
+24
+
+5
+
+MayStreet would be given access to over 550 of Defendants’ global content feeds.33
+MayStreet requested and received a list of these feeds and in turn expressed interest
+in the content.34 As the Amended Complaint alleges, “if Defendants could not
+deliver this critical, additional content, then a transaction between the parties made
+no sense.”35
+On November 22, 2021, Defendants extended their first official offer to
+acquire MayStreet.36 The offer, which included contingent consideration in the form
+of an earnout, was far below MayStreet’s expectations.37
+
+Flannery informed
+
+Defendants the offer was a “non-starter” and MayStreet planned to move forward
+with Series B financing.38
+Despite this rejection, Defendants continued to press for the acquisition.39
+Defendants assured MayStreet’s founders that Defendants would provide “the right
+platform for future growth” and could “enable and accelerate delivery of
+MayStreet[’s] business plan[.]”40 Defendants also painted an earnout structure as
+
+33
+
+Id. ¶¶ 31, 34.
+Id. ¶ 35.
+35
+Id.
+36
+Id. ¶ 36.
+37
+Id.
+38
+Id. (“What’s here is an absolute non[-]starter for [MayStreet] and our investors. We’d be selling
+for far less than we can raise at, and from that we keep both control and the upside.”)
+39
+Id. ¶ 37.
+40
+Id. ¶¶ 38-39.
+34
+
+6
+
+“attractive” because it would deliver more “valuation certainty” and “remov[e]
+future market risk.”41
+V.
+
+MayStreet counteroffers Defendants and rejects Series B financing.
+
+On December 14, 2021, MayStreet countered Defendants’ offer.42 MayStreet
+sought more up-front consideration to alleviate earnout risk.43 MayStreet also
+sought assurances about new content, capital, sales resources, and control.44
+Defendants, in response, committed to providing the MayStreet project with capital,
+leveraging sales networks to sell MayStreet products, and giving MayStreet access
+to global content.45 These assurances were paired with a reemphasis on the future
+value creation an earnout structure presented.46
+While these discussions were ongoing, MayStreet received a Series B
+financing offer capable of fully funding MayStreet’s new content, sales reach, and
+revenue growth goals.47 Given Defendants’ assurances, however, the MayStreet
+team rejected the Series B offer.48 On February 10, 2022, MayStreet and LSEG
+instead entered the Project Latitude Indicative Non-Binding Term Sheet (the “Term
+
+41
+
+Id. ¶ 38.
+Id. ¶ 40.
+43
+Id.
+44
+Id. ¶¶ 40-41.
+45
+Id. ¶ 41.
+46
+Id.
+47
+Id. ¶ 43.
+48
+Id.
+42
+
+7
+
+Sheet”).49 The Term Sheet committed LSEG, or one of its subsidiaries, to “purchase
+the fully diluted issued and to-be issued equity of MayStreet, Inc.”50
+VI.
+
+Defendants and MayStreet enter due diligence and prepare for a
+potential merger.
+
+For the next several months, Defendants and MayStreet continued to conduct
+due diligence, negotiate terms of the transaction, and create a governing business
+plan.51 In late February 2022, the Parties met in New York to “align on strategy,
+product opportunities, due diligence, business plan development, and post-closing
+integration.”52 During these meetings, Defendants represented they could and would
+immediately integrate Defendants’ global content in MayStreet products.53
+According to Plaintiff, the key takeaway from these meetings was Defendants’
+content would be integrated into MayStreet products on “Day 1.”54
+
+49
+
+Id.
+Id.
+51
+Id. ¶ 44.
+52
+Id. Prior to these meeting, Defendants created a variety of materials for “Product Vision” and
+“Roadmap & Timing” sessions. Id. In these materials, Defendants represented 1) MayStreet
+products would be using “LSEG[‘]s global connectivity to capture 400+ multi-asset venue data;”
+2) MayStreet would be provided with 7 sales specialists, 6 pre-sales specialists, global account
+management teams supporting specialists, the central LSEG marketing campaign, and support
+from the existing 24 LSEG sales and global specialists; and 3) Defendants would conduct a global
+sales campaign that included “[d]irect reach out to 500 existing tick history customers prioritized
+in order of value” and meetings with the “top 20 current Tick Data clients.” Id. ¶¶ 44-45. The
+Court notes for the second representation, it was unclear whether the term “LSEG” referred to
+LSEG specifically or Defendants as a whole.
+53
+Id. ¶ 44. These representations were made by Defendants’ agents, which included Emma
+Gibson, Rob Lane, Tom Luker, Adam Engdahl, and Andrew Whitaker. Id. ¶ 46.
+54
+Id.
+50
+
+8
+
+Following these meetings, Defendants presented MayStreet with a “per
+product workstream breakdown” of post-closing actions Defendants would take to
+integrate products, add content, and generate sales growth.55
+
+The breakdown
+
+included timelines for when certain actions would be taken.56 Defendants, for
+example, outlined the following actions were to be taken within the first ninety days
+post-closing: 1) Defendants would directly reach out to “500 existing tick history”
+customers; 2) Defendants would engage 50 Key Strategic Accounts; and 3)
+Defendants would meet with “top 20 current RTD” clients.57
+On April 14, 2022, Defendants further provided Flannery with a list of
+benefits Defendants brought to the merger.58 These benefits included leveraging 400
+feeds, adding pedigree and trust for larger clients, and marketing capabilities.59
+Flannery confirmed these benefits—content, existing contracts, removing risk for
+large firms, and sales/marketing—were key points for MayStreet.60
+
+55
+
+Id. ¶ 48.
+Id.
+57
+Id. ¶¶ 49-51. These actions aligned with what Defendants would later identify as one pillar of
+their sales strategy: cross-selling to Defendants existing clients. Id. ¶ 58.
+58
+Id. ¶ 53.
+59
+Id.
+60
+Id. ¶ 54.
+56
+
+9
+
+VII.
+
+Refinitiv and MayStreet sign the Merger Agreement and agree to an
+earnout structure.
+
+MayStreet’s co-founders, relying upon Defendants’ oral and written
+representations, eventually agreed to sell MayStreet.61 The Merger Agreement was
+signed on May 17, 2022, and the transaction closed on May 31, 2022.62 Refinitiv
+paid approximately $275 million in up-front consideration and agreed to an earnout
+structure that could pay up to $175 million in contingent consideration.63 The
+earnout structure was based on a five-year performance of MayStreet, which would
+start being measured nineteen months after closing.64
+Earnout payments were specifically based upon MayStreet achieving certain
+“ASV” thresholds, which is the equivalent of annualized revenue.65 The thresholds
+
+61
+
+Id. ¶ 61.
+Id. ¶¶ 62-63. Though Refinitiv was the entity acquiring MayStreet, LSEG published a press
+release about the acquisition on May 18, 2022. Id. ¶ 20. The following language was included in
+the press release: “London Stock Exchange Group (LSEG) today announces that it has signed an
+agreement to acquire MayStreet, a leading market data solutions provider.” Id.
+63
+Id. ¶ 64. The earnout was payable to “Additional Payment Recipients,” who are individuals
+referenced or identified on Schedule 1.13 of the Merger Agreement. Id. ¶ 13. Under the Merger
+Agreement, there are sixteen original Additional Payment Recipients. Id. ¶ 176. Some of these
+individuals have since resigned from their positions, meaning they have forfeited their right to
+earnout payments moving forward. Id. ¶¶ 176-177.
+64
+Id. ¶ 64. The delay was intended to provide Defendants time to accomplish two tasks before
+MayStreet’s performance was measured for earnout purposes. Id. ¶¶ 64, 94. First, to provide
+Defendants enough time to integrate their content into MayStreet products. Id. ¶ 64. Second, to
+provide Defendants enough time to leverage their global sales force in relation to MayStreet
+products. Id.
+65
+Id. ¶ 65. For the final three years of the earnout period (FY25, FY26, and FY27), the earnout
+payments are also subject to a margin condition. Id. The applicable margin conditions are
+calculated through the following formula: “(a) the gross revenue of the Company, minus the total
+costs of the business of the Company . . . divided by (b) the gross revenue of the Company[.]” Id.
+¶ 167. If the margin condition is calculated to be less than 25% in any year, no earnout payments
+are to be made for that year. Id. If the margin condition is calculated to be between 25-30% in
+62
+
+10
+
+representing earnout milestones were derived from a five-year business plan (the
+“Business Plan”).66 The Business Plan was jointly created by MayStreet and
+Refinitiv and approved by LSEG’s CEO and CFO.67 The final Business Plan
+reflected MayStreet’s ASV levels would grow to $44.2 million in 2023, $68.9
+million in 2024, $95 million in 2025, $123.6 million in 2026, and $151 million by
+the end of 2027.68
+To safeguard the Additional Payment Recipients’ right to post-closing
+consideration, the MayStreet team negotiated “robust contractual requirements
+regarding Defendants’ conduct with respect to post-closing operation of the
+MayStreet business.”69 These contractual requirements are mostly found in Section
+1.13(c) of the Merger Agreement:
+(i)
+
+Parent shall, and shall cause the Company to, act in good faith in
+relation to Parent’s express obligations regarding each applicable
+Additional Payment, without materially limiting the rights of the
+Additional Payment Recipients in respect of the payment of the
+Additional Payment, and Parent shall, and shall use its commercially
+reasonable efforts to cause the Company to, carry on the Company’s
+business in the ordinary course,
+
+any year, half the earnout payment is to be paid for that year. Id. If the margin condition is
+calculated to exceed 30% in any year, the full earnout payment must be paid for that year. Id.
+66
+Id. ¶ 69.
+67
+Id. The final Business Plan was appended as an exhibit to the Merger Agreement. Id. ¶ 73.
+68
+Id. ¶ 76. Through ASV targets were set for each year, earnout payments were structured based
+on calculations, not flat payments (though earnout payments were capped at $35 million and $87.5
+million for FY24 and FY25 respectively). Id. ¶ 161. Excess ASV growth in one year could
+therefore make up from smaller ASV growth in other years. Theoretically, if actual ASV growth
+for one year exceeded the target ASV enough, the totals earnout value of $175 million could be
+earned in that year (assuming this was a year in which a cap was not imposed). None of the full
+$175 million earnout is therefore forfeited until the earnout period ends in 2027.
+69
+Id. ¶ 95.
+11
+
+(ii)
+
+Parent shall, and shall cause the Company to, not discontinue, wind up,
+materially reduce the scope of, sell, liquidate or otherwise dispose of
+all or any material portion of the assets of the Company (taken as a
+whole) other than pursuant to internal reorganization or similar internal
+restructuring,
+
+(iii)
+
+Parent shall, and shall cause the Company to, not materially change the
+primary business of the Company that exists as of the Closing Date,
+
+(iv)
+
+Parent shall, and shall use its commercially reasonable efforts to cause
+the Company to, manage the business of the Company consistent with
+Parent’s policies and practices of general applicability,
+
+(v)
+
+Parent shall, and shall cause the Company to, solely to the extent
+expressly set forth in, and subject to the terms and conditions of, the
+Business Plan, ensure the Company has an amount of working capital
+that is reasonably sufficient to operate its business consistent with past
+practice,
+
+(vi)
+
+Parent shall, and shall cause the Company to, maintain books and
+records and other financial information of the Company in reasonable
+detail and which shall be accurate and complete in all material respects
+as to enable review of the Company ASV in accordance with this
+Section 1.13, and
+
+(vii) Parent shall, and shall use its commercially reasonable efforts to cause
+the Company to, solely to the extent expressly set forth in, and subject
+to the terms and conditions of, the Business Plan, continue to develop,
+license, market, sell, deliver and distribute Company Products, as such
+Company Products may be modified from time to time.70
+
+70
+
+Merger Agreement Section 1.13(c).
+12
+
+Pursuant to Schedule 12.21(c) of the Merger Agreement, LSEG also committed it
+“will not do anything in bad faith that would distort the financial performance of the
+products in the jointly developed business plan.”71
+VIII.
+
+The Key Terms of the Business Plan
+
+The Business Plan was designed to increase sales growth and ASV levels.
+Critical to driving this sales growth was adding Defendants’ existing content
+coverage to MayStreet products.72
+
+The Business Plan therefore called for
+
+Defendants to add 420 feeds to MayStreet products by the end of 2023. 73 The goal
+behind this term was for MayStreet products to have a total of 750 feeds before the
+earnout period began.74
+
+The Business Plan also called for certain sales and
+
+marketing efforts to be completed contemporaneously, thereby priming MayStreet
+for optimal performance in the earnout period.75
+
+71
+
+Merger Agreement Schedule 12.21(c); Am. Compl. ¶ 211.
+Am. Compl. ¶¶ 78, 87-92.
+73
+Id. ¶ 86. Defendants specifically agreed to add 220 feeds by the end of 2022 and an additional
+200 feeds in 2023. Id.
+74
+MayStreet had 330 preexisting feeds when it was acquired. Id.
+75
+The integration of these feeds was intended to be done alongside Defendants using their global
+sales reach. Id. ¶ 92. In an internal memorandum created in October of 2023, Defendants
+confirmed MayStreet’s revenue growth in the Business Plan was “supported by two key elements,”
+which were (1) “[c]ross-selling of products between LSEG and MayStreet,” and (2) “[o]nboarding
+of additional venues to Maystreet’s platform.” Id. ¶ 109.
+72
+
+13
+
+IX.
+
+Defendants fail to timely add feeds in accordance with the Business
+Plan.
+
+After the Merger Agreement was executed, nineteen months passed without
+Defendants adding a single feed to MayStreet products.76 Defendants’ network was
+incompatible with the low latency requirements for MayStreet products.77
+Defendants’ data centers also did not have room for MayStreet servers despite
+Defendants previously representing enough room was available.78
+Flannery met with several of Defendants’ representatives to resolve these
+challenges, but no meaningful solution was ever found within nineteen months postclosing.79 Given these challenges, Flannery requested the earnout milestones be
+adjusted.80 This request was denied despite LSEG’s Head of Finance for Data &
+Feeds admitting just a week earlier that “content [would not] be onboarded anytime
+soon [and the] business case [would not] happen anytime soon either.”81
+In 2024, MayStreet’s co-founders learned Defendants’ Global Head of Real
+Time Market Data, Ken Doody (“Doody”), was not consulted pre-closing about the
+
+76
+
+Am. Compl. ¶¶ 99, 102. Defendants now claim they never promised to add these feeds before
+2023 despite calling the addition of the 420 feeds a “requirement” in a 2024 Post Investment
+Review. Id. ¶¶ 9, 100.
+77
+Id. ¶ 59.
+78
+Id. ¶¶ 55, 59, 120.
+79
+While MayStreet’s founders did eventually obtain approval to begin adding some feeds through
+a third party MayStreet worked with before, this approval only came in December 2022, a mere
+month before Defendants’ deadline to add 420 feeds arrived. Id. ¶ 125.
+80
+Id. ¶ 113.
+81
+Id.
+14
+
+feasibility of adding feeds to MayStreet products.82 Doody shared that had he been
+consulted, he would have advised Defendants what they outlined in the Business
+Plan was “impossible” to implement in the proposed time frame.83
+X.
+
+Defendants fail to implement previously proposed marketing efforts.
+
+Defendants also failed to undertake certain marketing efforts previously
+represented to be done within ninety days of closing.84 Defendants did not reach out
+to “500 existing tick history” customers during this timeframe, nor did Defendants
+engage 50 Key Strategic Accounts or meet with “top 20 current RTD” clients.85
+Plaintiff contends this was due, in part, on Defendants’ failure to incentivize their
+own sales teams to sell MayStreet products.86
+XI.
+
+Current projections show the chances of earnout milestones being
+achieved is very low.
+
+The conduct outlined above has caused MayStreet’s revenue performance to
+increasingly fall behind growth projections outlined in the Business Plan.87
+MayStreet’s ASV for FY23 and FY24 was 59% and 75% below ASV targets for
+those respective years.88 No payments, as a result, have been made pursuant to the
+
+82
+
+Id. ¶ 103.
+Id.
+84
+Id. ¶ 197.
+85
+Id.
+86
+Id.
+87
+Id. ¶ 162.
+88
+Id.
+83
+
+15
+
+earnout.89 Because ASV for FY25-27 is affected by the same factors which affected
+ASV in FY23-24, Plaintiff now believes the Addition Payment Recipients’ right to
+receive post-closing consideration has been permanently impaired.90
+Defendants’ own financial projections reflect this reality. In an October 2025
+Earnout Update, Defendants recalibrated MayStreet’s gross revenue and growth
+predictions for FY25, FY26, and FY27.91 Defendants admitted even under the most
+optimistic growth scenarios, no earnout payment would be triggered in FY25 or
+FY26.92 The Earnout Update therefore primarily discusses earnout potential for a
+single year—FY27.93
+Defendants outlined six growth scenarios for FY27.94
+
+In five of these
+
+scenarios, Additional Payment Recipients receive no earnout payments at all.95 In
+the sixth and most optimistic scenario, Defendants project only six percent of the
+earnout will be achieved.96 The growth projected in this sixth scenario, however, is
+directly contradicted by the projections of Defendants’ own sales teams.97
+
+89
+
+Id.
+Id. ¶ 174.
+91
+Id. ¶ 172.
+92
+Id.
+93
+Id.
+94
+Id.
+95
+Id.
+96
+Id.
+97
+Id.
+90
+
+16
+
+XII.
+
+Flannery is terminated shortly after filing the Complaint.
+
+Flannery subsequently filed this action against Defendants. Shortly after the
+Complaint was filed, Defendants terminated Flannery.98
+
+Defendants informed
+
+Flannery his role, based on a succession plan Flannery created, was redundant.99
+Flannery views this termination as retaliatory, especially because Defendants
+previously expressed to him that employees who “complain” were viewed as a
+problem and fired.100
+XIII.
+
+Procedural History
+
+On May 16, 2025, Flannery, as Securityholders’ Agent, filed a Complaint
+against Defendants, seeking two counts: fraud and breach-of-contract.101 Plaintiff
+filed an Amended Complaint on October 21, 2025.102 On November 4, 2025,
+Defendants filed a Motion to Dismiss the Amended Complaint.103 On February 24,
+2026, Plaintiff filed an Answer to Defendants’ Motion to Dismiss.104 On April 22,
+2026, Defendants filed a Reply.105 The Court heard oral argument on May 20, 206.106
+On August 4, 2026, Plaintiffs filed a Notice of Supplemental Authority,107 and
+
+98
+
+Am. Compl. ¶ 183.
+Id. ¶ 184.
+100
+Id. ¶ 183.
+101
+Compl.
+102
+See generally Am. Compl. (outlining Plaintiff’s allegations against Defendants).
+103
+D.I. 28 [“MTD OB”].
+104
+D.I. 37 [“Ans. Br.”].
+105
+D.I. 50 [“Reply Br.”].
+106
+D.I. 55.
+107
+D.I. 56.
+99
+
+17
+
+Defendants responded to the Notice on August 10, 2026.108 The matter is now ripe
+for adjudication.
+STANDARD OF REVIEW
+Court of Chancery Rule 12(b)(1) requires a claim be dismissed when the Court
+lacks subject matter jurisdiction over the claim.109 For the Court to have subject
+matter jurisdiction over a claim, the claim must be ripe for adjudication.110 In
+evaluating whether a claim is ripe for adjudication, the Court is permitted to consider
+materials outside of a complaint.111 The plaintiff bears the burden of establishing
+the Court’s subject matter jurisdiction over a claim.112
+The standard for deciding a motion to dismiss pursuant to Court of Chancery
+Rule 12(b)(6) is well-settled:
+(i) all well-pleaded factual allegations are accepted as true; (ii) even
+vague allegations are “well-pleaded” if they give the opposing party
+notice of the claim; (iii) the Court must draw all reasonable inferences
+in favor of the non-moving party; and (iv) dismissal is inappropriate
+unless the “plaintiff would not be entitled to recover under any
+reasonably conceivable set of circumstances[.]”113
+
+108
+
+D.I. 57.
+CT. CH. R. 12(b)(1).
+110
+Bebchuk v. CA, Inc., 902 A.2d 737, 740 (Del. Ch. 2006) (“Ripeness, the simple question of
+whether a suit has been brought at the correct time, goes to the very heart of whether a court has
+subject matter jurisdiction.”).
+111
+In re AES Corp., 2026 WL 1155111, at *11 (Del. Apr. 29, 2026) (citing K&K Screw Prods.,
+LLC v. Emerick Cap. Invs., Inc., 2011 WL 3505354, at *6 (Del. Ch. Aug. 9, 2011); Maloney-Refaie
+v. Bridge at Sch., Inc., 958 A.2d 871, 882 n.29 (Del. Ch. 2008)).
+112
+Ropp v. King, 2007 WL 2198771, at *2 (Del. Ch. July 25, 2007).
+113
+Savor, Inc. v. FRM Corp., 812 A.2d 894, 896-97 (Del. 2002) (citations omitted).
+109
+
+18
+
+Court of Chancery Rule 9(b) requires the circumstances constituting fraud be
+stated with particularity.114 Relevant circumstances include “the time, place, and
+contents of the false representations; the facts misrepresented; the identity of the
+person(s) making the misrepresentation; and what that person(s) gained from making
+the misrepresentation.”115 “Malice, intent, knowledge and other condition[s] of
+mind . . . may be averred generally.”116 “The core test is whether the claim has been
+plead ‘with detail sufficient to apprise the defendant of the basis for the claim.’”117
+LEGAL ANALYSIS
+I.
+
+Defendants’ Motion to Dismiss Count I is DENIED.
+The Court first addresses Defendants’ Motion to Dismiss Count I of the
+
+Amended Complaint. Count I is a fraud claim brought against Defendants LSEG,
+Refinitiv, and Latitude.118 Plaintiff asserts LSEG, Refinitiv, and Latitude made
+various representations, with knowledge the representations were false or with
+reckless indifference to their truth, to induce Plaintiff into selling MayStreet.119
+
+114
+
+CT. CH. R. 9(b).
+Airborne Health, Inc. v. Squid Soap, Inc., 984 A.2d 126, 142 (Del. Ch. 2009) (quoting Trenwick
+Am. Litig. Tr. v. Ernst & Young LLP, 906 A.2d 168, 207-08 (Del. Ch. 2006), aff’d sub nom.
+Trenwick Am. Litig. Tr. v. Billett, 931 A.2d 438 (Del. 2007)).
+116
+Abry P’rs V, L.P. v. F & W Acq. LLC, 891 A.2d 1032, 1050 (Del. Ch. 2006).
+117
+Airborne Health, 984 A.2d at 142 (citing Abry Partners, 891 A.2d at 1050 (Del. Ch. 2006)).
+118
+Am. Compl. ¶¶ 186-205.
+119
+Id.
+115
+
+19
+
+Plaintiff alleges the former MayStreet equity holders relied on these representations
+to abandon Series B financing and sell MayStreet to Defendants.120
+For a plaintiff to succeed on a fraud claim, the plaintiff must prove the
+following five elements:
+(1) a false representation, usually one of fact, made by the defendant;
+(2) the defendant’s knowledge or belief that the representation was
+false, or made with reckless indifference to the truth; (3) an intent to
+induce the plaintiff to act or to refrain from acting; (4) the plaintiff’s
+action or inaction taken in justifiable reliance upon the representation;
+and (5) damage to the plaintiff as a result of such reliance.121
+At the pleading stage, the Court’s role “is not to distill representations that can
+support a viable claim from those that cannot; instead, the Court’s task is to assess
+whether each aggregated claim of fraud adequately pleads the essential elements.”122
+Defendants present the Court with three main arguments to support dismissal of
+Count I. Defendants first argue Plaintiff fails to plead an actionable statement or
+omission to support a fraud claim.123 Defendants next argue Plaintiff fails to
+properly plead scienter to support a fraud claim.124 Defendants finally argue Plaintiff
+attempts to bootstrap a fraud claim to a breach-of-contract claim.125
+
+120
+
+Id. ¶¶ 43, 202.
+Johnson & Johnson v. Fortis Advisors LLC, 352 A.3d 229, 269 (Del. 2026) (quoting Stephenson
+v. Capano Dev., Inc., 462 A.2d 1069, 1074 (Del. 1983)).
+122
+Matrix Parent, Inc. v. Audax Mgmt. Co., 319 A.3d 909, 937 (Del. Super. 2024) (citations
+omitted).
+123
+MTD OB at 19-30; Reply Br. at 4-18.
+124
+MTD OB at 30-35; Reply Br. at 18-22.
+125
+MTD OB at 36-39; Reply Br. at 23-28.
+121
+
+20
+
+A. Plaintiff pleads an actionable statement to support a fraud claim.126
+Defendants argue all the statements or omissions Plaintiff provides in support
+of their fraud claim are inactionable because each fall into at least one of the
+following six categories: 1) true statements;127 2) forward-looking statements;128 3)
+opinions;129 4) corporate optimism;130 5) omissions lacking a duty to disclose;131 and
+6) non-particularized, conclusory allegations.132
+In response to Defendants’ argument, Plaintiff identifies nineteen separate
+“extra-contractual misrepresentations” Plaintiff contends are actionable.133 These
+alleged misrepresentations, which span from November 2021 through May 2022,
+were all made prior to the Merger Agreement being signed on May 17, 2022.134 The
+alleged misrepresentations were made by various individuals and concerned a
+variety of topics related to the sale and future operation of MayStreet.135
+
+126
+
+Plaintiff, in its Answering Brief, breaks down his fraud claim into three categories: extra
+contractual fraud; intra-contractual fraud, and fraud by omission. AB at 12-26. Defendants, in
+their reply, do not differentiate between the different types of fraud alleged, and only focus on their
+argument that no statements or omissions in the Amended Complaint support a fraud claim. See
+generally Reply Br. As such, the Court will focus on Defendants’ argument rather than parse
+through each of Plaintiff’s specific types of fraud alleged.
+127
+MTD OB at 20-22; Reply Br. at 6-8.
+128
+MTD OB at 22-24; Reply Br. at 8-11.
+129
+MTD OB at 24-25; Reply Br. at 11-12.
+130
+MTD OB at 25-27; Reply Br. at 11-12.
+131
+MTD OB at 27-29; Reply Br. at 12-17.
+132
+MTD OB at 29-30; Reply Br. at 17-18. Plaintiff does not appear to dispute that any statement
+or omission that falls under any one of these six categories is inactionable for fraud. See generally
+Ans. Br. (containing arguments which attack Defendants’ contentions on other grounds).
+133
+Ans. Br. at 16-20.
+134
+Id; Am. Compl. ¶ 62.
+135
+Ans. Br. at 16-20.
+21
+
+The Court finds some of the alleged misrepresentations actionable for fraud
+at the pleading stage, including Plaintiff’s claim of misrepresentation as it relates to
+Defendants’ capabilities to integrate content into MayStreet. For example, Plaintiff
+alleges the following two statements regarding this topic:
+Statement 1: At these February 22 through 25, 2022 meetings,
+Defendants’ agents (including Emma Gibson, Rob Lane, Tom Luker,
+Adam Engdahl, and Andrew Whitaker) represented (as reflected in the
+meeting materials) that Defendants could and would immediately
+integrate LSEG’s global content into MayStreet’s products and
+dedicate, train, and incentivize sales representatives to sell MayStreet
+products. The key takeaway from Defendants’ representations was that
+LSEG’s content would start to be integrated into MayStreet’s products
+and sold on “Day 1.”136
+Statement 2: On May 12, 2022, Emma Gibson, LSEG’s Head of
+Finance, sent the proposed final version of the Business Plan . . . . This
+proposed final version of the Business Plan that Ms. Gibson attached to
+her email included LSEG’s representation that it could add 420 feeds
+by year end 2023, including 220 new feeds within the first six months
+post-closing by December 31, 2022, and an additional 200 new feeds
+by December 31, 2023.137
+Both statements represent Defendants “could” integrate new content into MayStreet
+products and “could” do so either immediately or within nineteen months of closing.
+The word “could” represents feed integration was both possible and feasible within
+a specific timeframe.
+
+136
+137
+
+Id. at 18; Am. Compl. ¶ 46 (emphasis added).
+Ans. Br. at 20; Am. Compl. ¶ 85 (emphasis added).
+22
+
+As Defendants pointed out in their Opening Brief,
+Specifically, adding additional data feeds and venues to MayStreet’s
+products proved more technologically difficult than anticipated . . . .
+As a result, the parties were unable to add additional feeds to MayStreet
+using Defendants’ existing infrastructure, and the number of feeds
+added to MayStreet’s products post-acquisition did not match “the
+expectations” and “forecasts” used in the Business Plan.138
+Even though Defendants cite Plaintiff’s allegations, the paragraph expressly
+confirms Plaintiff has alleged Defendants could not, as was represented, integrate
+feeds into MayStreet products immediately or within nineteen months. Giving all
+reasonable inferences to Plaintiff at this state, these two allegations do not fall within
+the first inactionable category Defendants present.
+These two allegations also do not fall into any other inactionable category.
+The statements are not forward-looking statements concerning “sales projections”
+or expectations for “future performance.”139 The statements are not corporate
+optimism “prais[ing] the skills, experience, and resources” of the Defendants.140 The
+statements are also not opinions, omissions, or conclusory statements—they are
+
+138
+
+MTD OB at 14 (emphasis added).
+MTD OB at 22 (quoting Getzler v. River Run Foods (DE), LLC, 2024 WL 3273430, at *5 (Del.
+Super. July 1, 2024) (“Sales projections are forecasts of future business and those ‘predictions
+about the future cannot give rise to actionable common law fraud.’”); Mooney v. E.I. du Pont de
+Nemours and Co., 2017 WL 5713308, at *6 (Del. Super. Nov. 28, 2017) (“[P]redictions about the
+future usually are not actionable as fraud under Delaware law. This particularly is true in the
+context of statements regarding management's expectations for a company’s future performance.”)
+140
+Id. at 25 (quoting Airborne Health, Inc., 2010 WL 2836391, at *8).
+139
+
+23
+
+representations made and stated with particularity.141 The Court therefore finds at
+least these two statements actionable to support a fraud claim.
+To be clear, the Court’s finding here does not preclude other statements in
+the Amended Complaint from being found actionable, or other statements to be later
+found inactionable. The Court will not, at this stage, parse through each statement
+to determine whether it is actionable.142 For purposes of this motion, the Court
+highlights examples of how Plaintiff has pleaded statements actionable for a viable
+fraud claim.
+B. Plaintiff properly pleads scienter.
+Defendants contend Plaintiff fails to plead scienter to support his fraud
+claim.143 According to Defendants, Plaintiff makes only conclusory attempts to
+plead scienter while failing to ground the attempts in fact.144 Defendants argue
+Plaintiff offers no pre-closing facts to support a finding Defendants knew any
+challenged statements were false when made.145 Defendants contend Plaintiff
+
+141
+
+Paragraphs forty-six and eighty-five alone identify when and in what circumstances the
+statements were made, who made them, and the contents of the statements. Am. Compl. ¶¶ 46,
+85. Plaintiff has also pleaded what the speakers gained from the statements (MayStreet cofounders selling MayStreet to Defendants) and has generally averred each speaker’s condition of
+mind. Am. Compl. ¶¶ 3, 4, 59, 100, 187, 190, 193, 201.
+142
+See Adviser Investments, LLC v. Powell, 2023 WL 6383242, at *7 (Del. Ch. Sept. 29, 2023)
+(“While Adviser may be unsuccessful at summary judgment or at trial regarding its claims for
+fraud, the detailed factual allegations contained in the Complaint state actionable claims for
+fraud.”).
+143
+MTD OB at 30; Reply Br. at 18.
+144
+MTD OB at 30-31; Reply Br. at 22.
+145
+MTD OB at 31; Reply Br. at 19.
+24
+
+instead relies heavily upon post-closing events and statements, which occurred far
+after the MayStreet acquisition was complete.146
+Defendants specifically take issue with Plaintiff’s use of Doody’s statements
+concerning the feasibility of adding new feeds to MayStreet products.147 Defendants
+argue the Amended Complaint presents no allegation that Defendants were required
+to consult Doody pre-acquisition or that Defendants failed to consult other subjectmatter experts.148 Defendants further assert facts in the Amended Complaint suggest
+the opposition conclusion, and highlight the diligence Defendants undertook in
+forming the Business Plan.149
+The scienter required for fraud is well-settled. A plaintiff must show a
+defendant made a false representation with knowledge of its falsity or reckless
+indifference to its truth.150 Scienter can be averred generally pursuant to Court of
+Chancery Rule 9(b), but Delaware courts will “not give weight to conclusory
+allegations not grounded in allegations of fact.”151
+
+146
+
+MTD OB at 31-34; Reply Br. at 19.
+MTD OB at 32-33.
+148
+Id. at 33.
+149
+MTD at 34-35; Reply Br. at 21.
+150
+In re Wayport, Inc. Litig., 76 A.3d 296, 326 (Del. Ch. 2013).
+151
+Trenwick Am. Litig. Tr. v. Ernst & Young, L.L.P., 906 A.2d 168, 188 (Del. Ch. 2006) (citing In
+re Tri-Star Pictures, Inc. Litig., 634 A.2d 319, 326 (Del. 1993)).
+147
+
+25
+
+There is no dispute Plaintiff has averred the scienter required for fraud. 152 The
+only dispute is whether Plaintiff’s general averments are sufficiently supported by
+allegations of fact.
+Defendants attempt to dissuade the Court from considering post-closing
+statements, including those made by Doody, when evaluating whether Plaintiff has
+properly pleaded scienter for a fraud claim. In making this argument, Defendants
+fail to consider how such statements, along with other facts in the Amended
+Complaint, allow the Court to reasonably infer Defendants made certain pre-closing
+statements with knowledge of their falsity or with a reckless indifference to the
+truth.153
+Plaintiff pleads Doody, LSEG’s Global Head of Real Time Market Data,
+would have advised Defendants it was “impossible” to implement what Defendants
+were proposing in the Business Plan. Though Doody’s statements were made postclosing, the statements reveal at least one institutional employee had pre-closing
+knowledge certain representations would be false when made. The Court can
+
+152
+
+See, e.g., Am. Compl. ¶ 4, 59, 190, 193.
+See Trifecta Multimedia Hldgs. Inc. v. WCG Clinical Servs. LLC, 318 A.3d 450, 465 (Del. Ch.
+2024) (allowing a fraud claim based on post-transaction actions to survive the motion-to-dismiss
+stage); Jiggy Puzzles, LLC v. Steelhead Acq. EE, Inc., 2026 WL 465112, at *9 (Del. Ch. Feb. 18,
+2026) (finding post-transaction evidence could be used to support then-existing falsity and intent
+surrounding a pre-transaction statement).
+153
+
+26
+
+reasonably infer other individuals may have had similar knowledge when making
+the actionable statements.154
+Doody’s statements also permit the Court to reasonably infer the actionable
+statements were made with a reckless indifference to the truth. Defendants contend
+seventy-one iterations of the Business Plan show how “diligent” Defendants were in
+forming the plan.155 This contention is hard to accept when one considers the
+entirety of Plaintiff’s complaint. With zero feeds added to MayStreet products
+within nineteen months of closing, it is conceivable that there was a deficiency in
+diligence.156
+Given Doody’s statements, it is reasonable to infer that technological
+incompatibility issues with MayStreet products would have been discovered preclosing if proper subject-matter experts were consulted. An open question therefore
+exists as to whether proper subject-matter experts were consulted pre-closing,
+leading the Court to reasonably infer actionable statements could have been made
+with a reckless indifference to their truth. Scienter is therefore properly pleaded.
+
+154
+
+During oral argument, Defendants pointed out Stuart Bunyan, an individual Plaintiff identifies
+as making false representations about feed integration feasibility, reports to Doody. Tr. 20:15-22.
+If Doody could readily point out the flaws in Defendants’ Business Plan propositions, it is
+reasonable to infer one of his subordinates, who was a member of the deal team, could have had
+similar knowledge that would lead him to similar conclusions as those reached by Doody.
+155
+Reply Br. at 13.
+156
+Am. Compl. ¶ 99.
+27
+
+C. Plaintiff’s fraud claim is not bootstrapped.
+Defendants argue Plaintiff’s fraud claim is a textbook case of impermissible
+bootstrapping.157 Defendants assert Delaware law does not permit a plaintiff to
+“bootstrap a claim of breach of contract into a claim of fraud merely by alleging [] a
+contracting party never intended to perform its obligations.”158 Defendants accuse
+the Plaintiff of bootstrapping by pointing to the extreme similarities between Counts
+I and II.159 In other words, Defendants contend Plaintiff repackages his breach-ofcontract claim into a fraud claim.160
+Plaintiff argues his fraud claim is not impermissibly bootstrapped for five
+independent reasons: 1) the Amended Complaint contains well-pleaded
+particularized allegations that Defendants knew contractual representations were
+false;161 2) Counts I and II seek different damages;162 3) Plaintiff is entitled to fraud
+damages that exceed damages for breach of contract;163 4) Defendants’ conduct
+occurred pre-closing with the goal to induce Plaintiff to sell;164 and 5) bootstrapping
+
+157
+
+MTD OB at 36.
+Id. (quoting MHS Cap. LLC v. Goggin, 2018 WL 2149718, at *11 (Del. Ch. May 10, 2018)).
+159
+MTD OB at 37-38; Reply Br. at 23-24.
+160
+MTD OB at 37.
+161
+Ans. Br. at 60.
+162
+Id. at 60-62.
+163
+Id. at 62-63.
+164
+Id. at 63-64.
+158
+
+28
+
+is logically inconsistent with Defendants’ claim that Defendants have no contractual
+obligations.165
+Delaware law prohibits a plaintiff from bootstrapping a fraud claim to a
+breach-of-contract claim.166
+
+As the Court of Chancery held in Levy Family
+
+Investors, LLC v. Oars + Alps LLC:
+[T]he anti-bootstrapping rule bars a fraud claim where the plaintiff
+merely adds the term ‘fraudulently induced’ to a complaint or alleges
+that the defendant never intended to comply with the agreement at issue
+at the time the parties entered into it, but does not prevent a fraud claim
+against defendants who knew contractual representations were false
+and made them anyway.167
+The former scenario is not present here. Plaintiff’s fraud claim is distinct from his
+breach-of-contract claim in two key respects. First, the conduct at issue under each
+claim is different. Plaintiff’s fraud claim is based on pre-closing conduct, including
+representations made to induce Plaintiff into abandoning Series B financing and
+selling MayStreet.168 Plaintiff’s breach-of-contract claim, by contrast, focuses on
+Defendants’ post-closing conduct.169 This conduct includes what Defendants did, or
+did not do, once the MayStreet acquisition was completed.170
+
+165
+
+Id. at 64-65.
+Earth Pride Organics, LLC v. Corona-Orange Foods Intermediate Hldgs., LLC, 2024 WL
+1905384, at *9 (Del. Super. April 17, 2024).
+167
+2022 WL 245543, at *8 (Del. Ch. Jan. 27, 2022) (cleaned up).
+168
+Id.
+169
+Am. Compl. ¶ 213.
+170
+Id.
+166
+
+29
+
+Second, the damages sought under each claim are distinct. The Amended
+Complaint makes clear Plaintiff’s fraud claim seeks rescissory damages.171
+Plaintiff’s fraud claim is based on representations made to allegedly induce Plaintiff
+into selling MayStreet, and rescissory damages, the “monetary equivalent of
+recission.”172
+
+Plaintiff’s fraud claim thus seeks to reverse, monetarily, the
+
+transaction he was allegedly induced to enter.
+By contrast, Plaintiff’s breach-of-contract claim instead seeks the full value
+of the earnout—$175 million—or an amount to be determined at trial.173 These
+damages are based upon post-closing conduct allegedly preventing the achievement
+of earnout milestones. Plaintiff’s breach-of-contract claim thus seeks recovery of
+earnout payments now supposedly unachievable because of alleged breaches by
+Defendants.
+Plaintiff’s fraud and breach-of-contract claims are based upon different
+conduct and seek different damages as a result. The Court therefore finds Plaintiff
+can maintain parallel fraud and breach-of-contract claims, as Plaintiff’s fraud claim
+is not impermissibly bootstrapped.
+
+171
+
+Id. ¶ 204.
+In re Orchard Enters., Inc. S’holder Litig., 88 A.3d 1, 38 (Del. Ch. Feb. 28, 2014) (citation
+omitted).
+173
+Am. Compl. ¶ 216.
+172
+
+30
+
+II.
+
+Defendants’ Motion to Dismiss Count II is DENIED.
+The Court next addresses Defendants’ Motion to Dismiss Count II of the
+
+Amended Complaint. Count II is a breach-of-contract claim alleging Defendants
+breached Section 1.13(c) and Schedule 12.21 of the Merger Agreement.174 Plaintiff
+argues Defendants breached these provisions by failing to take certain actions
+Defendants promised to take.175
+Defendants contend Count II must be dismissed for two reasons. Defendants
+first argue Plaintiff fails to state a claim under Count II.176 Defendants then argue
+even if Plaintiff states a claim, the claim is unripe, thereby depriving the Court of
+subject matter jurisdiction over of Count II.177 For the following reasons, the Court
+finds Plaintiff has stated a viable breach-of-contract claim ripe for adjudication.
+A. Plaintiff states a viable breach-of-contract claim.
+Under Delaware law, a breach-of-contract claim has three elements: 1) the
+existence of a contract; 2) breach of one or more obligations under the contract; and
+3) damages resulting from the breach.178 Damages may be pleaded generally at the
+
+174
+
+Id. ¶¶ 210-212.
+Plaintiff specifically alleges Defendants failed to take actions which Defendants previously
+admitted were “necessary in order to adhere to the Business Plan and satisfy their obligations to
+act in good faith[.]” Id. ¶ 213. The Amended Complaint lists over twenty actions Defendants
+allegedly failed to take. Id.
+176
+MTD OB at 46-59; Reply Br. at 36-47.
+177
+MTD OB at 39-46; Reply Br. at 29-36.
+178
+Geico Gen. Ins. Co. v. Green, 308 A.3d 132, 140 (Del. 2022) (citing VLIW Tech., LLC v.
+Hewlett-Packard Co., 840 A.2d 606, 612 (Del. 2003)).
+175
+
+31
+
+pleading stage, but a factual basis between the breach and the plaintiff’s injury must
+be established.179
+Defendants contend Plaintiff’s breach-of-contract claim fails as a matter of
+law and must be dismissed for four reasons: 1) LSEG was not a party to the Merger
+Agreement; 2) Count II is not based on any contractual obligations; 3) the Amended
+Complaint does not support an inference of bad faith; and 4) the Amended
+Complaint fails to show a lack of commercially reasonable efforts.
+1. LSEG is a proper defendant under Count II.
+Defendants contend LSEG is an improper defendant under Count II because
+LSEG is not a party to the Merger Agreement.180 Defendants argue LSEG, as a nonparty, is therefore incapable of breaching the Merger Agreement. 181 Defendants
+assert Plaintiff ignores Delaware’s reluctance to disregard corporate separateness
+and provides no basis to deviate from this longstanding practice.182 Defendants also
+contend Plaintiff relies on factually distinguishable precedent to support LSEG as a
+proper defendant under Count II.183
+Plaintiff counters LSEG is a proper defendant under Count II for three
+reasons. Plaintiff first argues the Merger Agreement expressly imposes on LSEG
+
+179
+
+Wellgistics, LLC v. Welgo, Inc., 2024 WL 113967, at *4 (Del. Super. Jan. 9, 2024).
+MTD OB at 47; Reply Br. at 37.
+181
+MTD OB at 47; Reply Br. at 37.
+182
+MTD OB at 47.
+183
+Reply Br. at 37.
+180
+
+32
+
+many of the obligations Plaintiff purports to be breached.184 Plaintiff then argues
+LSEG, through a variety of words and conduct, has adopted the Merger
+Agreement.185 Plaintiff lastly argues LSEG accepted the benefits of the Merger
+Agreement and thus accepted obligations found within the Merger Agreement.186
+Many of these arguments overlap, so the Court will consolidate these arguments into
+a discussion about adoption.
+A general principle of contract law is that only a party to a contract may be
+sued for a breach of that contract.187 Under Delaware law, a party to a contract does
+not need to be a signatory.188 A non-party may become party to a contract, and is
+“thus bound by it, by either expressly or implicitly adopting” the contract. 189 Such
+adoption can only occur, however, when the contract itself contemplates future
+adoption by non-signatories.190
+Adoption can either be explicit or implicit. A non-signatory expressly adopts
+a contract when the non-signatory makes statements confirming the non-signatory
+is bound by the contract. A writing by the non-signatory, which acknowledges a
+
+184
+
+Ans. Br. at 65-66.
+Id. at 66-67.
+186
+Id. at 67-68.
+187
+Gotham Pr’s, L.P. v. Hallwood Realty Pr’s, L.P., 817 A.2d 160, 172 (Del. 2002).
+188
+Am. Legacy Found. v. Lorillard Tobacco Co., 831 A.2d 335, 343 (Del. Ch. 2003).
+189
+Id. at 343-44.
+190
+Id. at 344.
+185
+
+33
+
+contractual obligation, may be sufficient to establish express adoption if the writing
+reflects the “non-signatory’s explicit intent and consent to be bound.”191
+A non-signatory implicitly adopts a contract through conduct.192
+
+When
+
+determining whether adoption by implication has occurred, the Court considers all
+circumstances, including the “subject matter of the contract, the [non-signatory]’s
+acts and words, [and] whether [the non-signatory] acquiesced in the terms of the
+contract, performed its obligations, or accepted its benefits.”193
+The fact that LSEG was not a signatory to the Merger Agreement is not in
+dispute. The Court therefore proceeds by examining whether LSEG adopted the
+Merger Agreement.
+a. The Merger Agreement contemplates adoption by non-signatories.
+A non-signatory’s adoption of a contract can only occur when the contract
+itself contemplates future adoption by non-signatories.194 Whether the Merger
+Agreement contemplates future adoption by a non-signatory is thus a logical starting
+point for the Court’s analysis.
+In many ways, LSEG’s adoption of and consent to the Merger Agreement was
+a natural prerequisite to completing the acquisition of MayStreet. For example, the
+
+191
+
+Id. at 349.
+Id.
+193
+Id. at 349 n.59 (citation omitted).
+194
+Am. Legacy Found., 831 A.2d at 344.
+192
+
+34
+
+Merger Agreement expressly provides LSEG would not act in bad faith. Such a
+provision would be rendered meaningless without adoption from LSEG.195 Another
+example is the final Business Plan, which was effective only upon approval by
+LSEG’s CEO and CFO. There would be little reason to negotiate such a requirement
+if LSEG’s adoption of and consent to the Merger Agreement, which appended the
+Business Plan, was not contemplated.
+Thus, the Court can draw a reasonable inference the Merger Agreement, along
+with its original signatories, contemplated future adoption by a non-signatory—
+LSEG. In making such a determination, the Court cautions such a finding should
+not be taken to mean every agreement a wholly-owned subsidiary enters
+contemplates its parent’s approval. Every agreement must be examined individually
+to make such a determination, and in this case, the circumstances suggest LSEG’s
+adoption was specifically contemplated.
+b. LSEG expressly and impliedly adopted the Merger Agreement.
+The Court next determines whether LSEG expressly or impliedly adopted the
+Merger Agreement. Based on the pleadings, it is reasonably conceivable LSEG
+adopted the Merger Agreement expressly and implicitly. For example, Plaintiff
+pleads LSEG board materials referred to adding feeds pursuant to the Business Plan
+
+195
+
+Osborn ex rel. Osborn v. Kemp, 991 A.2d 1153, 1159 (Del. 2010).
+35
+
+as a “requirement.”196 Plaintiff also points to LSEG’s press releases about the
+MayStreet acquisition, including an announcement reading: “[LSEG] today
+announces that it has signed an agreement to acquire MayStreet[.]” 197
+These statements establish that it is reasonably conceivable LSEG adopted the
+Merger Agreement.
+
+LSEG cannot credibly make “corporate separateness”
+
+arguments now after publicly taking credit for the MayStreet acquisition when it was
+convenient to do so. LSEG also cannot rebuff obligations it previously recognized.
+The Court therefore finds it reasonably conceivable LSEG adopted the Merger
+Agreement, making LSEG a proper defendant under Count II.
+2. Count II does not lack a contractual basis.
+Defendants contend Plaintiff’s breach-of-contract claim is not based on any
+contractual obligations in the Merger Agreement.198 Specifically, Defendants argue
+the twenty-one alleged breaches Plaintiff identifies in the Amended Complaint have
+nothing to do with any obligation in the Merger Agreement.199 Defendants also
+assert the Business Plan contains assumptions, not binding promises, which were
+subject to change or evolution.200
+
+196
+
+Id. ¶¶ 100, 117.
+Id. ¶ 20. The Amended Complaint also points out that LSEG’s CEO and CFO made public
+comments to analysts and investors about the benefits of the acquisition for LSEG. Id. ¶67
+198
+MTD OB at 48; Reply Br. at 38.
+199
+MTD OB at 48.
+200
+Reply Br. at 38-40.
+197
+
+36
+
+Defendants either fundamentally misunderstand Plaintiff’s breach-of-contract
+claim or provide an unconvincing alternative view of obligations under the Merger
+Agreement. Plaintiff’s claim is based on obligations imposed under Section 1.13(c)
+and Schedule 12.21(c) of the Merger Agreement.201
+
+The twenty-one alleged
+
+breaches Defendants reference are allegations of how these provisions were
+breached.202 Defendants may dispute these allegations, but Count II, at the very
+least, has a contractual basis.
+3. The Amended Complaint supports a permissive inference of bad
+faith.
+Defendants contend the Amended Complaint lacks allegations supporting an
+inference Defendants acted in bad faith.203 Based on the language of the Merger
+Agreement, Defendants argue such a pleading failure is fatal to Count II.204
+Defendants highlight Section 1.13(c) imposes an obligation to “act in good faith in
+relation to [Refinitiv]’s express obligations regarding each applicable [earnout
+payment].”205 Defendants also highlight Schedule 12.21(c) imposes an obligation to
+“not do anything in bad faith that would distort the financial performance of the
+products in the jointly developed [B]usiness [P]lan.”206
+
+201
+
+Am. Compl. ¶¶ 210-213.
+Id. ¶ 213.
+203
+MTD OB at 55; Reply Br. at 42.
+204
+MTD OB at 55.
+205
+Merger Agreement Section 1.13(c)(i) (emphasis added).
+206
+Merger Agreement Schedule 12.21(c) (emphasis added).
+202
+
+37
+
+Defendants assert the Amended Complaint supports a finding Defendants
+acted in good, not bad faith,207 specifically: 1) Defendants’ senior management team
+attempted to understand the content integration challenges;208 2) Defendants’ senior
+management team met with Flannery to resolve the content integration challenges;209
+and 3) Defendants pivoted from the Business Plan and allowed MayStreet to use a
+third-party vendor to assist in adding feeds.210 Defendants reason that, because these
+facts negate an inference of bad faith, Count II must be dismissed.
+Plaintiff argues the Amended Complaint contains several facts sufficient to
+establish Defendants acted in bad faith.
+
+Plaintiff first points to Defendants’
+
+“disdain” for complying with a central premise of the transaction—adding feeds in
+a timely manner.211 Plaintiff next points to a post-closing comment by Defendants
+that the earnout structure “served its purpose.”212 Plaintiff then points to Defendants’
+failure to review and revise the Business Plan, including the earnout milestones.213
+Plaintiff finally points to his allegedly retaliatory termination.214
+“[F]or a contractual bad faith claim to survive a motion to dismiss, the plaintiff
+must only allege ‘facts related to the alleged act taken in bad faith, and a plausible
+
+207
+
+MTD OB at 55; Reply Br. at 44.
+MTD OB at 55-56.
+209
+Id. at 56.
+210
+Id.
+211
+Ans. Br. at 49.
+212
+Id.
+213
+Id. at 49-50.
+214
+Id. at 50-51.
+208
+
+38
+
+motivation for it.’”215 This minimal pleading standard “give[s] the defendant notice
+of the claim being made against it.”216 “To plead a buyer’s intent to avoid an earnout,
+‘intent’ can be inferred from well-pleaded allegations in a complaint, with the
+understanding that allegations of intent ‘need only be averred generally.’”217
+The Court finds Plaintiff has met this minimal standard. The Amended
+Complaint contains several allegations upon which a reasonable inference of bad
+faith can be drawn. While the Court will not discuss every allegation supporting a
+permissive inference of bad faith, the Court finds two allegations persuasive.
+First, Plaintiff alleges Defendants refused to restructure the earnout
+milestones or the terms surrounding them.218 This refusal came despite Defendants’
+awareness of MayStreet’s content integration challenges, which directly affected
+implementation of the Business Plan upon which earnout milestones were
+calculated.
+
+Even after Defendants’ own projections suggested it would be
+
+practically impossible for Plaintiff to receive any earnout payments, the refusal to
+
+215
+
+Stewart v. BF Bolthouse Holdco, LLC, 2013 WL 5210220, at *7 (Del. Ch. Aug. 30, 2013)
+(quoting Clean Harbors, Inc. v. Safety-Kleen, Inc., 2011 WL 6793718, at *7 (Del. Ch. Dec. 9,
+2011)).
+216
+FMLS Hldg. Co. v. Integris BioServices, LLC, 2023 WL 7297238, at *9 (Del. Ch. Oct. 30, 2023)
+(quoting Clean Harbors, 2011 WL 6793718, at *7).
+217
+Id. (citing Lyons Ins. Agency, Inc. v. Kirtley, 2019 WL 1244605, at *4 (Del. Super. 2019)).
+218
+Am. Compl. ¶ 113.
+39
+
+restructure was maintained.219 Delaware courts have previously drawn inferences of
+bad faith from earnout restructuring refusals under similar circumstances.220
+Second, Plaintiff alleges Defendants failed to perform certain sales and
+marketing efforts within the first ninety days post-closing. The Amended Complaint
+alleges the following:
+Defendants promised in the first 90 days post-acquisition to directly
+reach out to “500 existing tick history customers,” meet with the “top
+20 current Tick Data clients,” “[e]ngage 50 KSA [Key Strategic
+Accounts],” and meet “20 current RTD clients.” However, Defendants
+failed to perform any of these actions within the first 90 days postclosing or at any time thereafter.
+Both Parties acknowledge that feed integration ran into technology compatibility
+challenges, delaying feed integration past timelines outlined in the Business Plan.221
+Defendants, however, fail to offer any explanation for why the above outlined sales
+and marketing efforts were not timely undertaken amidst the content integration
+challenges.222 At the pleadings stage, and in the absence of such an explanation, it
+is reasonably conceivable such inaction was done nefariously.
+When the Court places these two allegations together, along with Flannery’s
+alleged retaliatory termination, the Amended Complaint establishes an adequate
+
+219
+
+Id. ¶ 172.
+See Rheault v. Halma Hldgs., Inc., 2023 WL 8005318, at *11 (D. Del. Nov. 7, 2023) (finding a
+refusal to restructure an earnout agreement after the earnout payments became impossible to
+achieve after the buyer took certain actions).
+221
+Am. Compl. ¶ 83; MTD OB at 14.
+222
+See generally MTD OB; Reply Br. (providing no explanation for why non-feed-related tasks
+provided for in the Business Plan were not timely completed).
+220
+
+40
+
+basis for the Court to reasonably infer Defendants acted in bad faith. The Amended
+Complaint also presents a plausible motivation for the alleged bad faith—
+Defendants sought to avoid paying post-closing consideration in the form of an
+earnout.223 The Court therefore finds Count II should not be dismissed for failure to
+allege bad faith.
+4. The Parties’ competing interpretations of Defendants’ obligation to
+use “commercially reasonable efforts” must be resolved in later
+proceedings.
+Defendants contend the Amended Complaint lacks allegations to support a
+finding Defendants failed to take commercially reasonable efforts.224 In briefing,
+however, the Parties appear less focused on the Amended Complaint and more
+focused on the scope of Defendants’ obligation to use commercially reasonable
+efforts.225 This dispute stems from differing interpretations of contractual language
+found in Merger Agreement Section 1.13(c). The Court will use Merger Agreement
+Section 1.13(c)(vii) to illustrate the contention between the Parties:
+Parent shall, and shall use its commercially reasonable efforts to cause
+the Company to, solely to the extent expressly set forth in, and subject
+to the terms and conditions of, the Business Plan, continue to develop,
+license, market, sell, deliver and distribute Company Products, as such
+Company Products may be modified from time to time.226
+
+223
+
+Am. Compl. ¶¶ 172-73, 185.
+MTD OB at 57.
+225
+MTD OB at 57-59; Ans. Br. at 31-32; Reply Br. at 45-47.
+226
+Merger Agreement Section 1.13(c)(vii) (emphasis added).
+224
+
+41
+
+The first comma and the first fourteen words of the provision (italicized above) are
+at issue. Plaintiff proposes the Court read the provision as follows:227 Parent shall,
+subject to the terms and conditions of the Business Plan, continue to develop, license,
+market, sell, deliver and distribute Company Products.
+
+Parent shall also use
+
+commercially reasonable efforts to cause the Company to, subject to the terms and
+conditions of the Business Plan, continue to develop, license, market, sell, deliver
+and distribute Company Products.
+Defendants propose the Court read the provision differently and in the
+following manner:228 Parent shall use commercially reasonable efforts to, subject to
+the terms and conditions of the Business Plan, continue to develop, license, market,
+sell, deliver and distribute Company Products. Parent shall also use commercially
+reasonable efforts to cause the Company to, subject to the terms and conditions of
+the Business Plan, continue to develop, license, market, sell, deliver and distribute
+Company Products.
+In other words, Plaintiff proposes a reading that imposes on Defendants an
+obligation unqualified by a commercially reasonable efforts standard. Defendants
+propose a reading where all their obligations are qualified by a commercially
+reasonable efforts standard. Plaintiff argues Defendants’ interpretation ignores the
+
+227
+228
+
+Ans. Br. at 31-32.
+Reply Br. at 45-47.
+42
+
+construction of the provision, while Defendants argue Plaintiff’s interpretation
+violates contract interpretation principles by producing “an absurd result.”229
+The Court finds both sides make compelling points that produce reasonable
+contractual interpretations. At the motion-to-dismiss phase, the Court will not
+choose between these reasonable interpretations.230
+The Court also finds addressing the issue later to be appropriate because
+neither interpretation would be dispositive on this motion. Plaintiff has alleged
+Defendants engaged in a variety of conduct that would invoke the commercially
+reasonable efforts standard under both interpretations offered by the Parties.
+Delaware courts have repeatedly held that determining whether parties used
+commercially reasonable efforts “is an inherently factual inquiry that is not readily
+amenable to resolution at the pleadings stage.”231
+B. The Court has subject matter jurisdiction over Count II because the
+claim is ripe for adjudication.
+Defendants contend the Court lacks subject matter jurisdiction over Count II
+because the claim is unripe.232 Defendants, relying heavily on the precedent set in
+VT Shareholder Representative, LLC v. Edwards Lifesciences Corporation,233 argue
+
+229
+
+Ans. Br. at 31-32; Reply Br. at 46.
+LGM Hldgs., LLC v. Schurder, 340 A.3d 1134, 1143-44 (Del. 2025) (quoting VLIW Tech., LLC,
+840 A.2d at 615) (“When interpreting a contract on a motion to dismiss, the trial court cannot
+choose between two differing reasonable interpretations of ambiguous provisions.”) (cleaned up).
+231
+In re WeWork Litigation, 2020 WL 6375438, at *9 (Del. Ch. Oct. 30, 2020) (citations omitted).
+232
+MTD OB at 39; Reply Br. at 29.
+233
+2023 WL 8597956 (Del. Ch. Dec. 12, 2023), aff’d 2024 WL 3594457 (Del. July 31, 2024).
+230
+
+43
+
+1) the facts involved are not “presently defined, static, and concrete;”234 2) the claim
+relies upon “uncertain and contingent events” that could never materialize;235 and 3)
+future events may still “obviate the need for judicial intervention.”236
+Plaintiff counters that Defendants’ reliance on VT is misplaced, asserting the
+facts in this case more closely resemble those present in Shareholder Representative
+Services LLC v. Alexion Pharmaceuticals, Inc.237 Plaintiff contends litigation here,
+like in Alexion, is unavoidable.238 Plaintiff asserts Defendants’ failure to use
+contractually obligated efforts made earnout targets impossible to meet moving
+forward, as illustrated by Defendants’ own projections.239
+Our Supreme Court has provided the following guidance on determining
+whether a claim is ripe:
+A ripeness determination requires a common[-]sense assessment of
+whether the interests of the party seeking immediate relief outweigh the
+concerns of the court in postponing review until the question arises in
+some more concrete and final form. Generally, a dispute will be
+deemed ripe if litigation sooner or later appears to be unavoidable and
+where the material facts are static. Conversely, a dispute will be
+deemed not ripe where the claim is based on uncertain and contingent
+
+234
+
+MTD OB at 40-42 (quoting VT, 2023 WL 8597956, at *6-7; Stroud v. Milliken Enters., Inc.,
+552 A.2d 476, 481 (Del. 1989)) (cleaned up). See Reply Br. at 29-31 (making similar arguments).
+235
+MTD OB at 42-44 (quoting VT, 2023 WL 8597956, at *6). See Reply Br. at 29-31 (making
+similar arguments).
+236
+MTD OB at 44-46 (quoting VT, 2023 WL 8597956, at *6). See Reply Br. at 29-31 (making
+similar arguments).
+237
+2021 WL 3925937 (Del. Ch. Sept. 1, 2021). Ans. Br. at 53-54.
+238
+Ans. Br. at 54.
+239
+Id. at 54-56.
+44
+
+events that may not occur, or where future events may obviate the need
+for judicial intervention.240
+“To determine whether a case is ripe, courts make a practical determination
+of ‘whether the parties’ conflicting contentions present a genuine and substantial
+controversy between parties having adverse legal interests.’”241 Courts will make a
+practical determination of “whether the parties’ conflicting contentions present a
+genuine and substantial controversy between parties having adverse legal
+interests.”242 Importantly, the Court will “weigh[] various interests including the
+plaintiff’s interest in a prompt response, the plaintiff’s hardship upon further delay,
+conservation of judicial resources, and the likelihood that new facts will impact the
+determination.”243
+In earnout disputes, the plaintiff will oftentimes bring an action prior to the
+end of the earnout period. Thus, the court will find an action is ripe for review when
+the “eventual litigation appears to be unavoidable.”244 The court, however, “cannot
+accelerate an embryonic matter to a stage traditionally justiciable if doing so would
+produce an advisory opinion along the way.”245 Facts are required to be static and
+
+240
+
+XL Specialty Ins. Co. v. WMI Liquidating Tr., 93 A.3d 1208, 1217-18 (Del. 2014) (cleaned up).
+VT S’holder, 2023 WL 8597956, at * 7 (quoting Energy P’rs, Ltd. v. Stone Energy Corp., 2006
+WL 2947483, at *6 (Del. Ch. Oct. 11, 2006)).
+242
+Id.
+243
+Id.
+244
+Id. (citing Rollins Int’l Inc. v. Int’l Hydronics Corp., 303 A.2d 660, 662 (Del. 1973)).
+245
+Id. (citing Humanigen, Inc. v. Savant Neglected Diseases, LLC, 2021 WL 4344172, at *8 (Del.
+Super. Sept. 23, 2021).
+241
+
+45
+
+concrete because if not, “it runs the risk not only of granting an incorrect judgment,
+but also of taking an inappropriate or premature step in the development of the
+law.”246
+Each of these concerns are addressed in the VT decision, which presents the
+proper analytical framework for determining ripeness in the earnout context.247 The
+Court therefore adopts VT’s analytical framework, which consists of three stages, to
+determine whether this action is ripe for judicial review.248 These stages are briefly
+outlined below.
+In VT, the Court first identified the obligation at issue and the conduct
+purported to have breached the obligation. In VT, that obligation was to use
+“commercially reasonable efforts” to achieve earnout milestones within a ten-year
+earnout period.249 The VT defendant was alleged to have breached this obligation
+by prioritizing development of a product directly in competition with another
+product tied to the achievement of earnout milestones.250
+246
+
+Id. (citing Stroud, 552 A.2d at 480).
+VT was eventually appealed to, and affirmed by, the Supreme Court of Delaware. VT S’holder
+Representative, LLC v. Edwards Lifesciences Corp., 2024 WL 3594457 (Del. 2024). The Supreme
+Court’s decision did not address Alexion, which was decided prior to and directly addressed by VT.
+The Court therefore finds it more appropriate to adopt the analysis in VT for the present dispute
+between the Parties.
+248
+The Court acknowledges the similarities between Alexion and VT but also notes how the two
+cases are not in complete alignment from an analysis perspective. Because the Supreme Court
+never addressed Alexion, the Court largely addresses Alexion only to the extent it aligns with VT.
+In all other respects, the Court will refer to the VT decision unless distinction from Alexion is
+meaningful for analysis.
+249
+VT S’holder, 2023 WL 8597956, at *8.
+250
+Id. at *4.
+247
+
+46
+
+Second, the Court determined whether the injury caused by the alleged breach
+could be remediated before the earnout period was over. In VT, earnout milestones
+remained achievable because clinical trials necessary to achieving the milestones
+were completable before the ten-year earnout period closed.251 These clinical trials
+were not shown to be stopped or cancelled, meaning any injury caused by past
+conduct could still be remediated by future conduct.252
+The last stage was for the Court to determine whether the plaintiff showed
+there was a reasonable likelihood milestones would not be achieved. The VT
+plaintiff failed to make such a showing.253 The plaintiff did not allege complete
+abandonment of clinical trials, nor had the plaintiff provided sufficient evidence to
+support milestones being unachievable.254 The Court therefore found the plaintiff’s
+claim to be unripe.
+1. Plaintiff’s breach-of-contract claim is ripe for adjudication.
+a. Plaintiff’s claim is based on obligations that have already arisen and
+past conduct purported to breach these obligations.
+The Court starts by identifying the obligations at issue in Plaintiff’s breachof-contract claim. Two are relevant to this discussion. The first obligation, found
+in Section 1.13(c), is the obligation to “develop, license, market, sell, deliver and
+
+251
+
+Id. at *8.
+Id.
+253
+Id.
+254
+Id.
+252
+
+47
+
+distribute Company Products[.]”255 The second obligation, found in Schedule
+12.21(c), is the obligation “not to do anything in bad faith that would distort the
+financial performance of the products in the jointly developed [B]usiness [P]lan.”256
+The first obligation is imposed for the period “between the Closing Date and
+the end of APY5.”257 The second obligation can be reasonably inferred to last for
+that same period.258 Plaintiff’s breach-of-contract claim is thus based on two
+obligations that have already arisen. This aligns with the facts in both Alexion and
+VT, where breach-of-contract claims were based on efforts standards that arose
+before the claims were brought.259
+The Court next examines the conduct at issue. Plaintiff identifies twenty-one
+examples of past conduct which purportedly breached the obligations outlined
+above.260 Thus, whether this conduct constituted a breach of either obligation can
+be determined from static facts on a record developed from currently available
+
+255
+
+Merger Agreement § 1.13(c)(vii). The Court again notes that the Parties disagree about whether
+this obligation is qualified by a commercially reasonable efforts standard. The ripeness analysis
+does not change whether the obligation is or is not qualified.
+256
+Merger Agreement Schedule 12.21(c).
+257
+Merger Agreement § 1.13(c).
+258
+This inference is reasonable because Schedule 12.21(c) was executed contemporaneously with
+the Merger Agreement and is an earnout-specific obligation. Merger Agreement Schedule
+12.21(c).
+259
+Alexion, 2021 WL 3925937, at *1; VT S’holder, 2023 WL 8597956, at *2.
+260
+Am. Compl. ¶ 213.
+48
+
+evidence.261 This again aligns with both Alexion and VT, both of which involved
+claims based on past conduct related to clinical trials.262
+b. Earnout milestones remain achievable.
+The Court next determines whether the earnout milestones remain achievable.
+The answer is yes. The earnout milestones were negotiated to be based on ASV, the
+functional equivalent of annualized revenue.263 Because there are no caps on earnout
+payments in the final two years of the earnout period, it remains possible not just
+some, but all contingent consideration the Parties negotiated will be earned.264
+This analysis highlights the difference between the Alexion and VT decisions.
+In Alexion, the court reasoned that whether milestones could still be achieved was
+immaterial to ripeness analysis.265 Under this reasoning, future achievement of
+milestones only spoke to damages resulting from a breach of contract.266 The
+Alexion court’s decision therefore did not consider whether the Alexion defendant’s
+deficient efforts could still be remediated by future conduct.267
+
+261
+
+Alexion, 2021 WL 3925937, at *6.
+Id. at *3; VT S’holder, 2023 WL 8597956, at *2.
+263
+Am. Compl. ¶ 65.
+264
+Id. ¶ 161.
+265
+Alexion, 2021 WL 3925937, at *7.
+266
+Id.
+267
+The Court agrees with Alexion that future achievement of a milestone speaks to damages for a
+ripe breach-of-contract claim. But the Court declines to adopt the reasoning that achievability of
+milestones has no bearing on ripeness analysis. If the future achievement of earnout milestones is
+not considered in ripeness analysis, the Court is unable to adequately balance the interests in
+immediate relief with concerns about postponing review until a more concrete and final form
+manifests.
+262
+
+49
+
+In VT, this Court conversely addressed these concerns by examining whether
+earnout milestones remained achievable. The VT court recognized there were no
+allegations that trials necessary to achieving the earnout milestone were
+abandoned.268 It therefore remained possible trials would still be conducted, leading
+to a potential situation where earnout milestones would be achieved.269 Such a
+development would have obviated the need for judicial intervention early in the
+earnout period. The Supreme Court agreed.270
+Guided by VT, future achievement of milestones could obviate the need for
+judicial intervention at this time. While Plaintiff does allege Defendants abandoned
+the Business Plan,271 complete abandonment is not reflected in the Amended
+Complaint. For example, Defendants not only met with Flannery to try and resolve
+integration challenges, but also approved feeds being added by a third party.272
+These facts may not be sufficient to prevent a permissive inference of bad faith, but
+they do show at least some efforts remain ongoing.
+
+268
+
+VT S’holder, 2023 WL 8597956, at *12.
+Id. at 9.
+270
+Edwards, 2024 WL 3594457 at *1.
+271
+Am. Compl. ¶¶ 169.
+272
+Id. ¶¶ 113-15, 125.
+269
+
+50
+
+c. The Plaintiff has shown it is reasonably likely that the milestones
+will not be achieved.
+The Court finally determines whether the Plaintiff has shown it is reasonably
+likely the milestones, despite still being achievable, will not be achieved. The
+Plaintiff has successfully made such a showing.
+Plaintiff has presented facts to support a finding that it is reasonably likely the
+earnout milestones will not be achieved.
+
+Plaintiff invokes Defendants’ own
+
+projections to display this low likelihood.273 Plaintiff pleads Defendants outlined six
+separate growth scenarios, with only one scenario projecting Plaintiff receiving any
+post-closing consideration.274 Even in this scenario, which the Defendants’ own
+sales teams project will not occur, Plaintiff would only earn six percent of the total
+earnout payments.275
+In VT, the Court held the plaintiff failed to show a reasonable likelihood
+milestones would not be achieved.276 While the facts in this case are distinguishable
+from those in VT, the Court notes Defendants’ projections do closely resemble 10Q evidence the VT trial court never saw before making its decision.277
+
+273
+
+Am. Compl. ¶ 172.
+Id.
+275
+Id.
+276
+VT S’holder, 2023 WL 8597956, at *8.
+277
+On appeal, the VT plaintiff filed a supplemental brief with additional evidence arising after the
+trial court’s decision was issued. Edwards, 2024 WL 3594457 at *1. The evidence was a 10-Q
+filing by the VT defendant which presented, among other things, the probability of achieving a
+milestone moving forward was zero percent. Id.
+274
+
+51
+
+As the Supreme Court of Delaware held, it is impossible to know how the
+10-Q evidence would have changed the VT decision, if at all.278
+
+But the
+
+circumstances here are different, as similar evidence is available before a ripeness
+determination has been issued. Plaintiff has presented evidence from those in the
+best position to project future milestone achievement—the Defendants
+themselves.279 The Court finds the Defendants’ own projections demonstrate it is
+reasonably likely the milestones will not be achieved.
+Plaintiff also presented facts to support a finding that it was Defendants’
+allegedly deficient conduct which made it reasonably likely the milestones would
+not be achieved. The earnout milestones in this case are achievement of certain ASV
+thresholds.280 These ASV thresholds were calculated based upon the jointly created
+Business Plan, which provided Defendants with nineteen months post-closing to
+implement key portions of the Business Plan before the earnout period even
+began.281
+The earnout milestones were thus calculated under the assumption that certain
+portions of the Business Plan, such as adding 420 feeds or completing certain
+marketing efforts, would be in place when the earnout period began. But because
+
+278
+
+Id. at *2.
+Am. Compl. ¶ 172.
+280
+Id. ¶ 65.
+281
+Id. ¶ 64.
+279
+
+52
+
+Defendants failed to implement several key portions of the Business Plan in these
+nineteen months, the conditions under which ASV began being measured were
+drastically different than the conditions anticipated.282 Phrased differently, many of
+the assumptions upon which ASV milestones were calculated never materialized,
+making it far less realistic milestones could be achieved within the earnout period.283
+Defendants attempt to combat these facts by pointing to remedial measures
+taken following the nineteen-month period. Defendants argue these measures have
+led to year-over-year growth projections for ASV, which show promise that
+milestones will still be achieved.284 While there may be growth in ASV moving
+forward, this growth starts from a smaller starting point because of implementation
+failures. Plaintiff has therefore established a direct connection between Defendants’
+conduct and the low likelihood of milestone achievement moving forward.
+Plaintiff’s claim is therefore ripe for adjudication.
+CONCLUSION
+The Court finds Plaintiff pleads an actionable statement to support a fraud
+claim, properly pleads scienter, and does not impermissibly bootstrap a fraud claim
+to his breach-of-contract claim. The Court also finds Plaintiff states a breach-of-
+
+282
+
+Id. ¶¶ 160-164.
+Id. ¶ 172.
+284
+MTD OB at 1-2, 15-16, 41, 45.
+283
+
+53
+
+contract claim ripe for adjudication. Defendants’ Motion to Dismiss the Amended
+Complaint is therefore DENIED.
+IT IS SO ORDERED.
+
+54
+
+

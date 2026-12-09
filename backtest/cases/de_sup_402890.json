@@ -1,0 +1,89 @@
+{
+  "case_id": "de_sup_402890",
+  "caption": "Quinton Freeman v. H.I.G Capital and Capstone",
+  "citation": "N24C-12-212 PRW",
+  "court": "Delaware Superior Court",
+  "governing_law": "Delaware",
+  "decision_date": "2026-10-30",
+  "posture": "motion_to_dismiss",
+  "source_url": "https://courts.delaware.gov/opinions/download.aspx?id=402890",
+  "selection_note": "Official Delaware State Courts Opinions (courts.delaware.gov/opinions/index.aspx), Court of Chancery and Superior Court Civil, decision dates 2026-01-01 through 2026-12-09 (downloaded 2026-12-09). Funnel: 805 total 2026 Civil opinions -> 88 non-Magistrate written Rule 12(b)(6) motion-to-dismiss opinions (>=8,000 chars) mentioning fraud, implied covenant, or promissory estoppel -> 70 with distinct Background and Analysis section headings -> 52 after mechanical filtering (in: Delaware law where the complaint pleads fraud in the inducement, the implied covenant, or promissory estoppel as a count; out: 12 with no pleaded in-scope count, 3 non-Delaware governing law, 2 duplicate rulings in the same dispute, 1 counterclaim/third-party-only motion; one ruling per dispute). All 246 2026 Delaware Supreme Court Civil opinions checked on 2026-12-09 for reversals: 0 reversed.",
+  "opinion_file": "backtest/opinions/de_sup_402890.txt",
+  "opinion_sha256": "9ef1373a67f35440744b5cfa1e9aec7bd8d0c9238c4dec1b092125b710156a5b",
+  "redactions": [
+    {
+      "find": "Quinton Freeman",
+      "replace": "[PERSON 1]"
+    },
+    {
+      "find": "QUINTON FREEMAN",
+      "replace": "[PERSON 1]"
+    },
+    {
+      "find": "Quinton",
+      "replace": "[PERSON 1]"
+    },
+    {
+      "find": "QUINTON",
+      "replace": "[PERSON 1]"
+    },
+    {
+      "find": "Freeman",
+      "replace": "[PERSON 1]"
+    },
+    {
+      "find": "FREEMAN",
+      "replace": "[PERSON 1]"
+    },
+    {
+      "find": "H.I.G CAPITAL",
+      "replace": "[INVESTOR]"
+    },
+    {
+      "find": "H.I.G. Capital",
+      "replace": "[INVESTOR]"
+    },
+    {
+      "find": "H.I.G.",
+      "replace": "[INVESTOR]"
+    },
+    {
+      "find": "H.I.G",
+      "replace": "[INVESTOR]"
+    },
+    {
+      "find": "Capstone Logistics, LLC",
+      "replace": "[COMPANY]"
+    },
+    {
+      "find": "CAPSTONE LOGISTICS, LLC",
+      "replace": "[COMPANY]"
+    },
+    {
+      "find": "Capstone Logistics",
+      "replace": "[COMPANY]"
+    },
+    {
+      "find": "Capstone",
+      "replace": "[COMPANY]"
+    },
+    {
+      "find": "CAPSTONE",
+      "replace": "[COMPANY]"
+    },
+    {
+      "find": "Captone\u2019s",
+      "replace": "[COMPANY]"
+    },
+    {
+      "find": "Captone",
+      "replace": "[COMPANY]"
+    },
+    {
+      "find": "Priority Express",
+      "replace": "[ENTITY 2]"
+    }
+  ],
+  "facts_start_marker": "I. FACTUAL AND PROCEDURAL BACKGROUND2",
+  "analysis_start_marker": "III. STANDARD OF REVIEW"
+}

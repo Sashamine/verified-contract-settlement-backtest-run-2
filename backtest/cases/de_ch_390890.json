@@ -1,0 +1,49 @@
+{
+  "case_id": "de_ch_390890",
+  "caption": "Calumet v. Victory Park Advisors",
+  "citation": "C.A. No. 2025-0036-JTL",
+  "court": "Delaware Court of Chancery",
+  "governing_law": "Delaware",
+  "decision_date": "2026-01-29",
+  "posture": "motion_to_dismiss",
+  "source_url": "https://courts.delaware.gov/opinions/download.aspx?id=390890",
+  "selection_note": "Official Delaware State Courts Opinions (courts.delaware.gov/opinions/index.aspx), Court of Chancery and Superior Court Civil, decision dates 2026-01-01 through 2026-12-09 (downloaded 2026-12-09). Funnel: 805 total 2026 Civil opinions -> 88 non-Magistrate written Rule 12(b)(6) motion-to-dismiss opinions (>=8,000 chars) mentioning fraud, implied covenant, or promissory estoppel -> 70 with distinct Background and Analysis section headings -> 52 after mechanical filtering (in: Delaware law where the complaint pleads fraud in the inducement, the implied covenant, or promissory estoppel as a count; out: 12 with no pleaded in-scope count, 3 non-Delaware governing law, 2 duplicate rulings in the same dispute, 1 counterclaim/third-party-only motion; one ruling per dispute). All 246 2026 Delaware Supreme Court Civil opinions checked on 2026-12-09 for reversals: 0 reversed.",
+  "opinion_file": "backtest/opinions/de_ch_390890.txt",
+  "opinion_sha256": "db65c702dc20481e3b838f9130a335be7dcdfac5247f2b63fbbd2c7dcb1c745e",
+  "redactions": [
+    {
+      "find": "CALUMET",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "Calumet",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "VICTORY",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "Victory",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "PARK",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "Park",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "ADVISORS",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "Advisors",
+      "replace": "[ENTITY 2]"
+    }
+  ],
+  "facts_start_marker": "I.\n\nFACTUAL BACKGROUND",
+  "analysis_start_marker": "II.\n\nLEGAL ANALYSIS"
+}

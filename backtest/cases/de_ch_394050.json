@@ -1,0 +1,49 @@
+{
+  "case_id": "de_ch_394050",
+  "caption": "Diem-II Diem-III Diem-VIII v. Maisonette",
+  "citation": "C.A. No. 2025-0338-BWD",
+  "court": "Delaware Court of Chancery",
+  "governing_law": "Delaware",
+  "decision_date": "2026-04-06",
+  "posture": "motion_to_dismiss",
+  "source_url": "https://courts.delaware.gov/opinions/download.aspx?id=394050",
+  "selection_note": "Official Delaware State Courts Opinions (courts.delaware.gov/opinions/index.aspx), Court of Chancery and Superior Court Civil, decision dates 2026-01-01 through 2026-12-09 (downloaded 2026-12-09). Funnel: 805 total 2026 Civil opinions -> 88 non-Magistrate written Rule 12(b)(6) motion-to-dismiss opinions (>=8,000 chars) mentioning fraud, implied covenant, or promissory estoppel -> 70 with distinct Background and Analysis section headings -> 52 after mechanical filtering (in: Delaware law where the complaint pleads fraud in the inducement, the implied covenant, or promissory estoppel as a count; out: 12 with no pleaded in-scope count, 3 non-Delaware governing law, 2 duplicate rulings in the same dispute, 1 counterclaim/third-party-only motion; one ruling per dispute). All 246 2026 Delaware Supreme Court Civil opinions checked on 2026-12-09 for reversals: 0 reversed.",
+  "opinion_file": "backtest/opinions/de_ch_394050.txt",
+  "opinion_sha256": "34f9d25b3e4005e75b2e57285f150d509f2792f0a3e2b1454c256d04ae673bcc",
+  "redactions": [
+    {
+      "find": "Diem-II",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "DIEM-II",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "DIEM-III",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "Diem-III",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "DIEM-VIII",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "Diem-VIII",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "Maisonette",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "MAISONETTE",
+      "replace": "[ENTITY 2]"
+    }
+  ],
+  "facts_start_marker": "I.\n\nBACKGROUND1",
+  "analysis_start_marker": "II.\n\nANALYSIS"
+}

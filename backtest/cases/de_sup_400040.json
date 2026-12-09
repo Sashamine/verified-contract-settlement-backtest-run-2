@@ -1,0 +1,41 @@
+{
+  "case_id": "de_sup_400040",
+  "caption": "Pharmland Development v. Chu",
+  "citation": "N25C-12-319 SKR CCLD",
+  "court": "Delaware Superior Court",
+  "governing_law": "Delaware",
+  "decision_date": "2026-08-14",
+  "posture": "motion_to_dismiss",
+  "source_url": "https://courts.delaware.gov/opinions/download.aspx?id=400040",
+  "selection_note": "Official Delaware State Courts Opinions (courts.delaware.gov/opinions/index.aspx), Court of Chancery and Superior Court Civil, decision dates 2026-01-01 through 2026-12-09 (downloaded 2026-12-09). Funnel: 805 total 2026 Civil opinions -> 88 non-Magistrate written Rule 12(b)(6) motion-to-dismiss opinions (>=8,000 chars) mentioning fraud, implied covenant, or promissory estoppel -> 70 with distinct Background and Analysis section headings -> 52 after mechanical filtering (in: Delaware law where the complaint pleads fraud in the inducement, the implied covenant, or promissory estoppel as a count; out: 12 with no pleaded in-scope count, 3 non-Delaware governing law, 2 duplicate rulings in the same dispute, 1 counterclaim/third-party-only motion; one ruling per dispute). All 246 2026 Delaware Supreme Court Civil opinions checked on 2026-12-09 for reversals: 0 reversed.",
+  "opinion_file": "backtest/opinions/de_sup_400040.txt",
+  "opinion_sha256": "cfaff3b32b21ac22950b5349e9b9641fa153843da3968c5939c84cf05faac45e",
+  "redactions": [
+    {
+      "find": "Pharmland",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "PHARMLAND",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "Development",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "DEVELOPMENT",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "Chu",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "CHU",
+      "replace": "[ENTITY 2]"
+    }
+  ],
+  "facts_start_marker": "II.\n\nBACKGROUND 1",
+  "analysis_start_marker": "III.\n\nLEGAL STANDARD"
+}

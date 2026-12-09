@@ -1,0 +1,53 @@
+{
+  "case_id": "de_ch_402350",
+  "caption": "Patrick Flannery v. London Stock PLC",
+  "citation": "2025-0547-MAA",
+  "court": "Delaware Court of Chancery",
+  "governing_law": "Delaware",
+  "decision_date": "2026-10-15",
+  "posture": "motion_to_dismiss",
+  "source_url": "https://courts.delaware.gov/opinions/download.aspx?id=402350",
+  "selection_note": "Official Delaware State Courts Opinions (courts.delaware.gov/opinions/index.aspx), Court of Chancery and Superior Court Civil, decision dates 2026-01-01 through 2026-12-09 (downloaded 2026-12-09). Funnel: 805 total 2026 Civil opinions -> 88 non-Magistrate written Rule 12(b)(6) motion-to-dismiss opinions (>=8,000 chars) mentioning fraud, implied covenant, or promissory estoppel -> 70 with distinct Background and Analysis section headings -> 52 after mechanical filtering (in: Delaware law where the complaint pleads fraud in the inducement, the implied covenant, or promissory estoppel as a count; out: 12 with no pleaded in-scope count, 3 non-Delaware governing law, 2 duplicate rulings in the same dispute, 1 counterclaim/third-party-only motion; one ruling per dispute). All 246 2026 Delaware Supreme Court Civil opinions checked on 2026-12-09 for reversals: 0 reversed.",
+  "opinion_file": "backtest/opinions/de_ch_402350.txt",
+  "opinion_sha256": "b2b3e8069bdd8e80a38166091bd0a6c282f2da8f7de2d72529f4a24246345dcc",
+  "redactions": [
+    {
+      "find": "PATRICK",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "Patrick",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "Flannery",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "FLANNERY",
+      "replace": "[ENTITY 1]"
+    },
+    {
+      "find": "LONDON",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "London",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "Stock",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "STOCK",
+      "replace": "[ENTITY 2]"
+    },
+    {
+      "find": "PLC",
+      "replace": "[ENTITY 2]"
+    }
+  ],
+  "facts_start_marker": "FACTUAL BACKGROUND2",
+  "analysis_start_marker": "STANDARD OF REVIEW"
+}

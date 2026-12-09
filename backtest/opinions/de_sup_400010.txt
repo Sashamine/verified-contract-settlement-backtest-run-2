@@ -1,0 +1,722 @@
+IN THE SUPERIOR COURT OF THE STATE OF DELAWARE
+ALIGNED DENTAL SUPPORT LLC,
+Plaintiff,
+v.
+RISING TIDE DENTAL PARTNERS, LLC,
+et al.,
+Defendants.
+__________________________________
+RISING TIDE DENTAL PARTNERS, LLC,
+Counterclaim and Third-Party
+Plaintiff,
+v.
+ALIGNED DENTAL SUPPORT, LLC,
+Counterclaim-Defendant
+ALESSANDRO GIANNINI, et al.,
+Third-Party Defendants.
+
+)
+)
+)
+) C.A. No. N25C-11-240 EMD CCLD
+)
+)
+)
+)
+)
+)
+)
+)
+)
+)
+)
+)
+)
+)
+)
+)
+)
+)
+)
+)
+)
+)
+
+MEMORANDUM OPINION DENYING MOTION TO DISMISS
+Submitted: June 29, 2026
+Decided: August 18, 2026
+DAVIS, P.J.
+
+I.
+
+INTRODUCTION
+
+This is a civil action assigned to the Complex Commercial Litigation Division of the
+Court. The suit arises from a Business Services Subcontracting Agreement (the “Subcontracting
+Agreement”) between Plaintiff/Counterclaim Defendant Aligned Dental Support LLC (“Aligned
+
+Dental”) and Defendant/Counterclaim Plaintiff Rising Tide Dental Partners, LLC (“Rising
+Tide”). 1
+0F
+
+In Counterclaim Count V, Rising Tide asserts a conversion claim against Aligned Dental
+and its CFO, John Petzold. 2 Aligned Dental moves to dismiss (the “Motion”) Counterclaim
+1F
+
+Count V under Superior Court Civil Rule 12(b)(6) because: (1) Delaware law does not recognize
+a cause of action for the conversion of money; (2) the counterclaim sounds in contract; and (3)
+the counterclaim fails to allege non-conclusory facts as to Mr. Petzold’s individual liability. 3
+2F
+
+Rising Tide opposes the Motion. 4 Aligned Dental and Mr. Petzold replied on March 30, 2026. 5
+3F
+
+4F
+
+The Court held a hearing on June 29, 2026. 6 At the conclusion of the hearing, the Court took the
+5F
+
+Motion under advisement.
+For the reasons set forth below, the Court DENIES the Motion.
+II.
+
+BACKGROUND 7
+6F
+
+A. THE PARTIES
+Rising Tide is a Delaware limited liability company with its principal place of business in
+New York. 8 Aligned Dental is a Delaware limited liability company with its principal place of
+7F
+
+business in Sarasota, Florida. 9
+8F
+
+The Motion involves several third-party defendants. Third-Party Defendant Dr.
+Alessandro Giannini is a Florida resident and is a founder and CEO of Aligned Dental. 10 Third9F
+
+See generally Answer to Compl., Countercls., and Third-Party Compl. [hereinafter “Countercl.”] (D.I. No. 11).
+Id., ¶¶ 223–28.
+3
+D.I. No. 24.
+4
+D.I. No. 30.
+5
+D.I. No. 35.
+6
+D.I. No. 45.
+7
+The facts are drawn from the Countercl. and the documents incorporated into the Countercl.
+8
+Countercl., ¶ 11.
+9
+Id., ¶ 12.
+10
+Id., ¶ 13.
+1
+2
+
+2
+
+Party Defendant Chris McClure is an Ohio resident and is a founder and Chief Growth Officer
+(“CGO”) of Aligned Dental. 11 Third-Party Defendant Mr. Petzold is a Florida resident and is a
+10F
+
+partner and the CFO of Aligned Dental. 12
+11F
+
+B. NATURE OF THE DISPUTE
+In 2023, a group of dentists developed and implemented a business plan to enhance their
+practices and formed Rising Tide to carry out that plan. 13 In October 2024, Aligned Dental and
+12F
+
+Rising Tide entered into the Subcontracting Agreement. 14
+13F
+
+The Subcontracting Agreement obligated Aligned Dental to provide Rising Tide with
+several “remote, off-site back-office assistance” services identified in Exhibit D to the Services
+Agreement (collectively, the “Services”). 15 Aligned Dental needed to perform the Services
+14F
+
+“with the highest standard of care and in a professional manner consistent with industry
+standards and the level of service it provides to other similarly situated businesses.” 16 Under the
+15F
+
+Subcontracting Agreement, Rising Tide would reimburse Aligned Dental for certain expenses
+and pay Aligned Dental monthly fees. 17 Aligned Dental had to issue monthly invoices to Rising
+16F
+
+Tide. 18 Rising Tide could terminate the Subcontracting Agreement if Aligned Dental failed to
+17F
+
+perform its material obligations. 19
+18F
+
+The Subcontracting Agreement also contains a governing law provision that selects
+Delaware law to govern, construe, and enforce the Subcontracting Agreement. 20
+19F
+
+Id., ¶ 14.
+Id., ¶ 15.
+13
+Id., ¶ 19.
+14
+Compl., Ex. 2 [hereinafter the “Subcontracting Agreement”] (D.I. No. 1).
+15
+Subcontracting Agreement §§ 1.1, 2.6, and Exhibit D.
+16
+Id.
+17
+Id., §§ 3.1–3.2.
+18
+Id., § 4.1.
+19
+Id., § 2.2.
+20
+Id., § 10.3.
+11
+12
+
+3
+
+The Subcontracting Agreement provided Aligned Dental with access to Rising Tide’s
+bank account solely to perform Services for Rising Tide, such as managing its financial affairs
+and paying its accounts payable. 21 Aligned Dental always got Rising Tide’s approval before
+20F
+
+issuing any significant payments from Rising Tide’s bank account. 22
+21F
+
+Rising Tide issued a termination notice to Aligned Dental on August 8, 2025, effective
+September 9, 2025. 23 Days after the notice, Mr. Petzold initiated a $225,500 payment from
+22F
+
+Rising Tide’s bank account to Aligned Dental. 24 Mr. Petzold did this without written
+23F
+
+approval. 25 Rising Tide now seeks to recoup the $225,500 through its conversion counterclaim
+24F
+
+(“Count V”) in this action.
+III.
+
+STANDARDS OF REVIEW
+
+A. 12(B)(6) MOTION TO DISMISS FOR FAILURE TO STATE A CLAIM
+Aligned Dental moves under Rule 12(b)(6), seeking dismissal for failing to state a claim
+upon which relief can be granted. The applicable legal standard requires the Court to “(1) accept
+all well pleaded factual allegations as true, (2) accept even vague allegations as ‘well pleaded’ if
+they give the opposing party notice of the claim, [and] (3) draw all reasonable inferences in favor
+of the non-moving party.” 26 The Court need not “accept every strained interpretation of [Rising
+25F
+
+Tide’s] allegations” 27 or conclusory statements “unsupported by allegations of specific facts.” 28
+26F
+
+27F
+
+Countercl., ¶¶ 169, 224–25.
+Id., ¶ 170 n.8.
+23
+Id., ¶ 132.
+24
+Id., ¶¶ 170, 227.
+25
+Id.
+26
+Cent. Mortg. Co. v. Morgan Stanley Mortg. Cap. Hldgs. LLC, 27 A.3d 531, 535 (Del. 2011) (citing Savor, Inc. v.
+FMR Corp., 812 A.2d 894, 896–97 (Del. 2002)).
+27
+Gen. Motors (Hughes) S’holder Litig., 897 A.2d 162, 168 (Del. 2006) (quoting Malpiede v. Townson, 780 A.2d
+1075, 1083 (Del. 2001)).
+28
+In re Lukens Inc. S’holders Litig., 757 A.2d 720, 727 (Del. Ch. 1999), aff’d sub nom., Walker v. Lukens, Inc., 757
+A.2d 1278 (Del. 2000).
+21
+22
+
+4
+
+Dismissal is appropriate only if Rising Tide “would not be entitled to recover under any
+reasonably conceivable set of circumstances susceptible of proof.” 29
+28F
+
+B. CONFLICT OF LAWS
+Delaware follows a three-part test to determine the choice of law. 30 Under this test,
+29F
+
+courts: (1) determine whether the parties made an effective choice of law through their contract;
+(2) if not, determine whether there is an actual conflict between the laws of the states each party
+urges should apply; and (3) if so, analyze which state has the most significant relationship to the
+claims. 31 For the most significant relationship aspect of this test, Delaware looks to the
+30F
+
+Restatement (Second) of Conflict of Laws. 32 The factors considered under the Restatement for
+31F
+
+torts are: (a) the place where the injury occurred; (b) the place where the conduct causing the
+injury occurred; (c) the domicile, residence, nationality, place of incorporation, and place of
+business of the parties; and (d) the place where the relationship, if any, between the parties is
+centered. 33
+32F
+
+IV.
+
+DISCUSSION
+
+The Court cannot engage in a detailed determination on which law applies here. First,
+Subcontracting Agreement Section 10.3 does not provide that Delaware law controls Count V.
+The reason is that Section 10.3 only covers governing, interpreting, and enforcing the
+Subcontracting Agreement. Count V, however, is a tort claim that is broader than governing,
+interpreting, and enforcing the Subcontracting Agreement.
+
+Savor, Inc. v. FMR Corp., 812 A.2d 894, 896–97 (Del. 2002).
+Stillwater Mining Co. v. Nat’l Union Fire Ins. Co. of Pittsburgh, Pa, 289 A.3d 1274, 1283 (Del. 2023).
+31
+Id.
+32
+Certain Underwriters at Lloyds, London v. Chemtura Corp., 160 A.3d 457, 465 (Del. 2017).
+33
+RESTATEMENT (SECOND) OF CONFLICT OF LAWS [hereinafter “Restatement”] § 145 (A.L.I. 1971).
+29
+30
+
+5
+
+Second, the Court cannot discern any true conflict between Delaware, New York, and
+Florida law on whether a conversion claim can be for money. So long as the money is specific
+and identifiable, seeking the recovery of money can support a conversion claim under all three
+jurisdictions. Moreover, Count V is well-pled when using the applicable legal standards in all
+three jurisdictions.
+Third, the Court lacks a sufficient factual record to conduct a full choice-of-law analysis
+under the Restatement even if the law in the three jurisdictions conflict. At this point, the Court
+does not know where the funds were held, and the location of the funds is usually the most
+important factor for conversion claims involving funds withdrawn from a bank account.
+A. SUBCONTRACTING AGREEMENT SECTION 10.3 DOES NOT CAPTURE COUNT V BECAUSE
+IT DOES NOT COVER CLAIMS ARISING OUT OF THE SUBCONTRACTING AGREEMENT.
+Delaware is a contractarian state that supports a parties’ freedom to contract. 34 As such,
+33F
+
+Delaware courts generally prioritize the parties’ intentions contained in the four corners of the
+contract. 35 “In upholding the intentions of the parties, a court must construe the agreement as a
+34F
+
+whole, giving effect to all provisions therein.” 36 “The meaning inferred from a particular
+35F
+
+provision cannot control the meaning of the entire agreement if such an inference conflicts with
+the agreement’s overall scheme or plan.” 37 “Specific language in a contract controls over
+36F
+
+general language, and where specific and general provisions conflict, the specific provision
+ordinarily qualifies the meaning of the general one.” 38 “When construing a contract, and unless
+37F
+
+a contrary intent appears, [courts] will give words their ordinary meaning.” 39
+38F
+
+Thompson St. Capital Partners IV, L.P. v. Sonova United States Hearing Instruments, LLC, 340 A.3d 1151, 1165–
+66 (Del. 2025).
+35
+Paul v. Deloitte & Touche, LLP, 974 A.2d 140, 145 (Del. 2009).
+36
+E.I. du Pont de Nemours and Co., Inc. v. Shell Oil Co., 498 A.2d 1108, 1113 (Del. 1985).
+37
+Riverbend Community, LLC v. Green Stone Engr., LLC, 55 A.3d 330, 334-35 (Del. 2012) (citation omitted).
+38
+Brinckerhoff v. Enbridge Energy Co., Inc., 159 A.3d 242, 256 n. 42 (Del. 2017), as revised (Mar. 28, 2017) (quoting
+DCV Holdings, Inc. v. ConAgra, Inc., 889 A.2d 954, 961 (Del. 2005)).
+39
+Citadel Hldg. Corp. v. Roven, 603 A.2d 818, 824 (Del. 1992).
+34
+
+6
+
+Where the contract’s language is plain and unambiguous, the Court should enforce the
+contract as written. 40 “If a writing is plain and clear on its face, i.e., its language conveys an
+39F
+
+unmistakable meaning, the writing itself is the sole source for gaining an understanding of
+intent.” 41
+40F
+
+In full, Subcontracting Agreement Section 10.3 provides that:
+THIS AGREEMENT SHALL BE GOVERNED BY, AND CONSTRUED,
+ENFORCED AND PERFORMED IN ACCORDANCE WITH, THE LAWS OF
+THE STATE OF DELAWARE, WITHOUT REGARD TO ITS CONFLICTS OF
+LAW PRINCIPLES. To the fullest extent permitted by applicable law, each Party
+agrees: (i) that any claim, action or proceeding by such Party seeking any relief
+arising out of, or in connection with, this Agreement or the transactions
+contemplated hereby shall be brought only in a state or Federal court located in the
+State of Delaware and not in any other State or Federal court; (ii) to submit to the
+exclusive jurisdiction of such courts and waives and agrees not to assert any
+objection that the laying of such venue has been brought in an inconvenient forum;
+and (iii) that a judgment in any such action or proceeding may be enforced in other
+jurisdictions by suit on the judgment or in any other manner provided by applicable
+law. If a Party elects to incur legal expenses to enforce or interpret any provision of
+this Agreement by judicial or arbitral proceedings, the prevailing Party in such
+proceeding will be entitled to recover such legal expenses (including reasonable
+attorneys' fees, costs and disbursements), in addition to any other relief to which
+such Party shall be entitled. EACH OF THE PARTIES KNOWINGLY AND
+VOLUNTARILY WAIVES THE RIGHT TO A TRIAL BY JURY IN RESPECT
+OF ANY LITIGATION BASED ON, ARISING OUT OF, OR RELATING TO
+THIS AGREEMENT OR THE TRANSACTIONS CONTEMPLATED
+HEREBY. 42
+41F
+
+The provision’s choice-of-law clause does not cover litigation arising out of or relating to the
+Subcontracting Agreement. 43 Rather, Delaware law covers only contractual enforcement,
+42F
+
+governance, and interpretation.
+
+Lorillard Tobacco Co. v. Am. Legacy Found., 903 A.2d 728, 740 (Del. 2006); Diner v. Plume Design, Inc., 354 A.3d
+968, 981 (Del. Super. 2026); Jiggy Puzzles, LLC v. Steelhead Acquisition EE, Inc., 2026 WL 465112, at *6 (Del. Super.
+Feb. 18, 2026).
+41
+City Investing Co. Liquidating Tr. v. Cont’l Cas. Co., 624 A.2d 1191, 1198 (Del. 1993).
+42
+Subcontracting Agreement § 10.3.
+43
+Compare id., with SPay, Inc. v. Stack Media Inc., 2021 WL 1109181, at *3–4 (Del. Ch. Mar. 23, 2021).
+40
+
+7
+
+Count V does not involve any of these. The Court need not enforce, interpret, or govern
+the Subcontracting Agreement to determine whether the Aligned Dental Parties wrongfully
+exercised dominion over Rising Tide’s property. Count V falls outside the provision’s reach, as
+conversion is not a breach of contract. 44
+43F
+
+The Parties also agreed that any claim arising out of or in connection with the
+Subcontracting Agreement had to be brought in Delaware. 45 The Parties used the same broad
+44F
+
+language in the jury trial waiver as well. 46 The Parties therefore knew how to draft this broad
+45F
+
+language elsewhere in the same provision. The Court finds that the absence of broader language
+from the first sentence of Section 10.3 demonstrates that Delaware law does not necessarily
+cover tort claims beyond the four corners of the Subcontracting Agreement. 47
+46F
+
+The Aligned Dental Parties cite Abry Partners V, L.P. v. F & W Acquisition LLC 48 to
+47F
+
+argue that Section 10.3 should govern all claims arising under the Subcontracting Agreement.
+There, the Court of Chancery determined that a similarly worded choice-of-law provision
+captured a fraudulent inducement claim relating to the agreement. 49 The Court of Chancery
+48F
+
+recognized that: (1) the Restatement (Second) of Conflict of Laws states that misrepresentation,
+
+See Gloucester Holding Corp. v. U.S. Tape & Sticky Products, LLC, 832 A.2d 116, 124 (Del. Ch. 2003) (holding
+that choice-of-law provision that only covered the parties’ rights derived from the contract did not cover fraud
+claims relating to the transaction); see also Vichi v. Koninklijke Philips Elecs., N.V., 85 A.3d 725, 770 (Del. Ch.
+2014) (deciding that a note’s provision that it shall be governed by and construed in accordance with English law did
+not extend to non-contractual fraud claims); Ramco Asset Mgmt., LLC v. USA Rare Earth, LLC, 2024 WL 1716399,
+at *7–8 (Del. Ch. Apr. 22, 2024), aff’d sub nom. US Trading Co. Metals RE, LLC v. USA Rare Earth, LLC, 2026 WL
+817627 (Del. Mar. 25, 2026), and aff’d sub nom. US Trading Co. Metals RE, LLC v. USA Rare Earth, LLC, 2026
+WL 817627 (Del. Mar. 25, 2026) (ruling that choice-of-law provision stating that the agreement is governed by New
+York law was not broad enough to encompass tort claims relating to contract formation).
+45
+Subcontracting Agreement § 10.3.
+46
+Id.
+47
+See In re Verizon Ins. Coverage Appeals, 222 A.3d 566, 578 (Del. 2019) (finding that referring to a term elsewhere
+in a policy demonstrated that the parties knew how to use that term but intentionally excluded from other
+provisions); see also Active Asset Recovery, Inc. v. Real Est. Asset Recovery Servs., Inc., 1999 WL 743479, at *11
+(Del. Ch. Sept. 10, 1999) (applying the maxim of expressio unius est exclusio alterius to explain that the exclusion
+of one term coupled with the inclusion of other, parallel terms “speaks volumes”).
+48
+891 A.2d 1032 (Del. Ch. 2006).
+49
+Id. at 1050.
+44
+
+8
+
+duress, undue influence, and mistake upon a contract are determined by the law selected by the
+parties; and (2) the agreement provided for remedies for misrepresentations. 50
+49F
+
+But conversion is distinguishable from fraudulent inducement. 51 Fraudulent inducement
+50F
+
+involves the contractual bargaining process, and a potential remedy is contract rescission.
+Fraudulent inducement relates to contract enforcement and governance because the claim can
+void a contract and affect its enforceability and performance. 52 Fraudulent inducement is also a
+51F
+
+contract enforcement defense. 53 Conversion differs. Conversion claims are not related to the
+52F
+
+contractual bargaining process.
+The Court understands that the Parties’ relationship revolved around the Subcontracting
+Agreement. Moreover, Aligned Dental would not have access to Rising Tide’s accounts without
+the Subcontracting Agreement. But an unauthorized transfer of money from an account can be a
+tort separate from the contractual relationship. 54 The Subcontracting Agreement does not
+53F
+
+expressly govern the alleged conduct such as to make a conversion counterclaim a true breachof-contract counterclaim. 55 Accordingly, Section 10.3 is not broad enough to cover Count V.
+54F
+
+Id. at 1047–49.
+See SPay, Inc., 2021 WL 1109181, at *3 (“Claims for fraudulent inducement arise out of the contract the plaintiff
+allegedly was induced to enter.”).
+52
+See Hegarty v. Am. Commonwealths Power Corp., 163 A. 616, 619 (Del. Ch. 1932) (noting that where a party is
+induced to enter an agreement by fraudulent misrepresentation, that party can either: (i) “let the contract stand,
+retaining all that he obtained thereunder, and maintain an action at law to recover damages for fraud” or (ii) “choose
+to regard the contract as never having been entered into and seek relief based on rescission.”).
+53
+Xu Hong Bin v. Heckmann Corp, 2009 WL 3440004, at *9 (Del. Ch. Oct. 26, 2009).
+54
+See Data Mgmt. Internationale, Inc. v. Saraga, 2007 WL 2142848, at *4 (Del. Super. July 25, 2007) (“The
+existence of a contractual relationship between the parties may determine the outcome of DMI’s conversion claim
+by establishing whether or not the personal property was abandoned, but this does not mean that the Lease was the
+source of the duty DMI claims was violated. Rather, the obligation not to misappropriate another’s property arises
+from general common law tort principles and exists independent of any contractual relationship between the
+parties.”).
+55
+See Garber v. Whittaker, 174 A. 34, 36 (Del. Super. 1934) (“In order to constitute a tort there must always be a
+violation of some duty owed to the plaintiff; but generally speaking such a duty must arise by operation of law and
+not by the mere agreement of the parties.”) (quoting Diver v. Miller, 148 A. 291, 293 (Del. Super. 1929).
+50
+51
+
+9
+
+B. THERE IS NO CONFLICT BETWEEN DELAWARE, FLORIDA, AND NEW YORK LAW ON
+CONVERSION FOR MONEY, AND RISING TIDE STATES A REASONABLY CONCEIVABLE
+COUNTERCLAIM FOR CONVERSION.
+Because Subcontracting Agreement Section 10.3 does not necessarily govern the
+conversion claim, the Court must determine whether a true conflict exists between the potentially
+applicable jurisdictions. 56 A true conflict exists if the competing jurisdictions would produce
+55F
+
+different results. 57 Here, the issue is whether Rising Tide can bring a conversion counterclaim
+56F
+
+for money taken from its bank account.
+Aligned Dental cites Schatzman v. Modern Controls, Inc. 58 and several other Delaware
+5 F
+
+trial court decisions, arguing that Delaware law does not recognize a cause of action for the
+conversion of money. 59 The Court notes that those cases dealt with contractually-related
+58F
+
+debts. 60 Count V does not seek only to recoup a payable debt. Court V seeks to recover specific
+59F
+
+funds wrongly transferred from a bank account. 61 The trial court decisions dismissing
+60F
+
+conversion claims largely trace back to Goodrich v. E.F. Hutton Group, Inc. 62 There, the Court
+61F
+
+of Chancery recognized that no Delaware court has recognized a cause of action for conversion
+of money compared to goods. 63 The Court of Chancery, however, still opined that an action for
+62F
+
+Mills Ltd. P’ship v. Liberty Mut. Ins. Co., 2010 WL 8250837, at *4 (Del. Super. Nov. 5, 2010).
+Id.
+58
+2024 WL 4249939 (Del. Super. Sept. 20, 2024).
+59
+Id. at *15; Kuroda v. SPJS Holdings, L.L.C., 971 A.2d 872, 890 (Del. Ch. 2009).
+60
+See Schatzman, 2024 WL 4249939, at *16 (dismissing conversion claim for money plaintiff only was entitled to
+through contract and was never in plaintiff’s possession); see also Kuroda, 971 A.2d at 890 (dismissing conversion
+claim that sought to fulfill a contractual obligation that could be satisfied by the payment of money generally); Xu
+Hong Bin, 2009 WL 3440004, at *13 (dismissing conversion counterclaim that was not based on money that could
+be described or identified as specific chattel and return of the disputed money depended on an analysis of contract
+principles).
+61
+True, the Subcontracting Agreement requires Rising Tide to pay Aligned Dental for its services. But the
+Subcontracting Agreement does not govern how those payments are made, nor does it govern Aligned Dental’s
+transfer of funds to itself from a Rising Tide bank account to which it had access under the Subcontracting
+Agreement. And the Subcontracting Agreement is silent on whether Aligned Dental could pay itself through the
+bank accounts it had access to under the Agreement.
+62
+542 A.2d 1200 (Del. Ch. 1988).
+63
+Id. at 1203.
+56
+57
+
+10
+
+conversion of money will lie where there is an obligation to return the identical money delivered
+by the plaintiff to the defendant. 64 Under Delaware law, a party can state a claim for conversion
+63F
+
+where there is an obligation to return the identical money to the injured party. 65 There is no hard
+64F
+
+rule in Delaware that money itself can never be the basis for a conversion claim. Accordingly,
+Delaware law does not necessarily prohibit conversion claims for specific identifiable lump sums
+of money.
+Under Florida law, a simple debt that the payment of money can discharge generally
+cannot form the basis of a conversion claim. 66 For a conversion claim involving money, there
+65F
+
+must be an obligation to keep intact or deliver the specific money in question, so that the money
+is identifiable. 67 The withdrawal of funds from a bank account can form the basis of a
+66F
+
+conversion claim if the specific money in question can be identified. 68 And money is
+67F
+
+identifiable when it is delivered at one time, by one act, and in one mass. 69
+68F
+
+Similarly, in New York, money can be the basis of a conversion claim if the money is
+specifically identifiable. 70 On top of being specifically identifiable, the money must be subject
+69F
+
+to an obligation to be returned or otherwise treated in a particular manner. 71
+70F
+
+64
+
+Id.
+Goodrich, 542 A.2d at 1203.
+66
+Gasparini v. Pordomingo, 972 So. 2d 1053, 1055 (Fla. Dist. Ct. App. 2008).
+67
+Walker v. Figarola, 59 So. 3d 188, 190 (Fla. Dist. Ct. App. 2011).
+68
+Joseph v. Chanin, 940 So. 2d 483, 486 (Fla. Dist. Ct. App. 2006); Allen v. Gordon, 429 So. 2d 369, 371 (Fla. Dist.
+App. 1983).
+69
+Id.
+70
+Freedom Holding, Inc. v. Haart, 172 N.Y.S.3d 873, 882 (N.Y. Sup. Ct. 2022); Petrone v. Davidoff Hutcher &
+Citron, LLP, 54 N.Y.S.3d 25, 27 (App. Div. 2017); see also Payne v. White, 477 N.Y.S.2d 456, 458 (App. Div. 1984)
+(holding that withdrawal of funds from a specific bank account were identifiable and could support a conversion
+claim).
+71
+Republic of Haiti v. Duvalier, 626 N.Y.S.2d 472, 475 (App. Div. 1995).
+65
+
+11
+
+The Court finds no apparent conflict among the jurisdictions, as all three allow
+conversion claims for specifically identified money. So, the Court need not conduct a choice-oflaw analysis because there is no true conflict on this point.
+The Court also finds that Rising Tide states a reasonably conceivable conversion
+counterclaim. Conversion is an act of dominion wrongfully exerted over another’s property, in
+denial of or inconsistent with the injured party’s rights in the property. 72 The elements are: (1)
+71F
+
+the injured party had a property interest in the converted goods; (2) the injured party had a right
+to possession of the goods; and (3) damages. 73
+72F
+
+Rising Tide alleges that it owned the money in its bank account, Mr. Petzold sent Aligned
+Dental $225,500 from the account, and Rising Tide no longer has this money. 74 Rising Tide had
+73F
+
+a right to possess the funds in the bank account because it owned the account. The
+Subcontracting Agreement does not require Aligned Dental to return the funds, so there is no
+detrimental overlap of Count V and Rising Tide’s breach-of-contract counterclaim. 75 Aligned
+74F
+
+Dental does not identify which Subcontracting Agreement provision covers this conduct, and the
+Subcontracting Agreement lacks any governing provisions addressing authorization of bank
+account use or unauthorized bank account use. 76 Rising Tide alleges specific monies that are
+75F
+
+Drug, Inc. v. Hunt, 168 A. 87, 93 (Del. 1933).
+Goodrich, 542 A.2d at 203.
+74
+The Aligned Dental Parties contend that there are only conclusory facts about Mr. Petzold. But the Counterclaim
+sufficiently alleges that Mr. Petzold transferred the funds and was not authorized to do so. Countercl. ¶¶ 172–74.
+And the Subcontracting Agreement does not state that Mr. Petzold was authorized to do this. So Rising Tide
+sufficiently alleges a wrongful act of dominion.
+75
+See Xu Hong Bin, 2009 WL 3440004, at *13 (dismissing conversion claim where a return of the money depended
+on an analysis of contract principles).
+76
+Also, “[o]ne who is authorized to make a particular use of a chattel, and uses it in a manner exceeding the
+authorization, is subject to liability for conversion to another whose right to control the use of the chattel is thereby
+seriously violated. RESTATEMENT (SECOND) OF TORTS § 228 (A.L.I 1965); see also State ex rel. Jennings v.
+Monsanto Co., 299 A.3d 372, 384 n.73 (Del. 2023) (recognizing that Delaware courts consider the Restatement
+(Second) of Torts as persuasive authority and promotive of humanitarian goals). Even if Mr. Petzold had access to
+the bank account through a contractual arrangement, exceeding the scope of that access can go beyond a breach of
+contract. And the Subcontracting Agreement does not cover this conduct.
+72
+73
+
+12
+
+identifiable. Mr. Petzold sent funds from an identifiable bank account to Aligned Dental without
+permission, and Rising Tide may have a right to recover those exact funds. Rising Tide therefore
+pleads a reasonably conceivable conversion counterclaim in Count V.
+C. ALTERNATIVELY, IF THERE IS A CONFLICT AMONG DELAWARE, NEW YORK, AND
+FLORIDA LAW, THE COURT CANNOT CONDUCT A CHOICE-OF-LAW ANALYSIS UNDER THE
+CURRENT RECORD.
+Even if Delaware law conflicts with the other two jurisdictions, the Court cannot conduct
+a proper choice-of-law analysis at this stage. For tort claims, the Restatement instructs the Court
+to consider: (a) the place where the injury occurred; (b) the place where the conduct causing the
+injury occurred; (c) the domicile, residence, nationality, place of incorporation and place of
+business of the parties; and (d) the place where the relationship, if any, between the parties is
+centered. This fact-intensive inquiry can be inappropriate at the motion-to-dismiss stage. 77
+7 F
+
+For the first factor—often the most important—the Parties have not identified where the
+funds were kept. The place of injury for a conversion claim is usually the state where the
+account is located. 78 The record contains no information as to where the bank account was
+77F
+
+located. Without this, the Court cannot weigh the most important factor.
+The second factor seems to favor Florida, as Mr. Petzold lived there, and Aligned Dental
+has its principal place of business in Florida. If Mr. Petzold transferred the funds while in
+Florida to a Florida-based company, that is likely where the conduct causing the injury occurred.
+Third, the relevant parties span across all three jurisdictions. Rising Tide has its principal
+place of business in New York and is incorporated in Delaware. Rising Tide has its principal
+
+See Barrera v. Monsanto Co., 2016 WL 4938876, at *11 (Del. Super. Sept. 13, 2016); see also Tjahjono v.
+Westinghouse Air Brake Techs. Corp., 2024 WL 1287085, at *5 (W.D. Pa. Mar. 26, 2024).
+78
+Wiggins v. Bank of Am., N. Am., 488 F. Supp. 3d 611, 636 (S.D. Ohio 2020); In re Am. Crop Servs., Inc., 2001 WL
+121767 (Bankr. W.D. Tenn. Feb. 12, 2001).
+77
+
+13
+
+place of business in Florida and is incorporated in Delaware. Mr. Petzold resides in Florida.
+This factor provides little insight into which state has the most substantial relationship.
+Fourth, it is unclear from the current factual record where the relationship was centered.
+Still, New York and Florida seem to outweigh Delaware here. There were only incorporations in
+Delaware, and the relevant locations here are New York and Florida, because those are where the
+Parties acted. 79
+78F
+
+With that, even if there is a conflict between the jurisdictions, the Court cannot conduct a
+proper substantial relationship test without a more fully developed record.
+V.
+
+CONCLUSION
+
+For the above reasons, the Court DENIES the Motion.
+IT IS SO ORDERED.
+August 18, 2026
+Wilmington, Delaware
+
+/s/ Eric M. Davis
+Eric M. Davis, President Judge
+cc:
+
+File&ServeXpress
+
+The fact that parties are incorporated or organized under Delaware law can be a relatively weak factor in a given
+conflict-of-law analysis. See Focus Fin. Partners, LLC v. Holsopple, 250 A.3d 939, 966 (Del. Ch. 2020) (“By
+contrast, under the Restatement test, the fact that Sensus was incorporated in Delaware is the weakest factor for
+purposes of an employment dispute.”).
+79
+
+14
+
+

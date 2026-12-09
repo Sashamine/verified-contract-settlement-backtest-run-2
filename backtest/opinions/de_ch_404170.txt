@@ -1,0 +1,633 @@
+IN THE COURT OF CHANCERY OF THE STATE OF DELAWARE
+SHAREHOLDER REPRESENTATIVE
+SERVICES LLC, in its capacity as
+Representative,
+Plaintiff,
+v.
+EXTREME REACH, INC. AND GCM
+DIGITAL PARENT, INC.,
+Defendants.
+
+)
+)
+)
+) C.A.
+)
+)
+)
+)
+)
+)
+)
+)
+)
+
+No.
+
+2025-1439-KMM
+
+Date Submitted: August 24, 2026
+Date Decided: November 30, 2026
+Upon Defendants’ Motion to Dismiss the Verified Amended Complaint–GRANTED
+in part, DENIED in part.
+MEMORANDUM OPINION
+Christopher P. Quinn, KAHN SWICK & FOTI, LLC, Wilmington, Delaware; Michael
+J. Palestina, KAHN SWICK & FOTI, LLC, New Orleans, Louisiana, Attorneys for
+Plaintiff Shareholder Representative Services LLC.
+Joseph L. Christensen, Anne M. Steadman, Levi Akkerman, CHRISTENSEN LAW
+LLC, Wilmington, Delaware, Attorneys for Defendants Extreme Reach, Inc. and
+GCM Digital Parent, Inc.
+Miller, J.1
+
+1
+
+Sitting as Vice Chancellor by designation.
+
+I. INTRODUCTION
+This action arises from a post-closing payment covenant in a merger
+agreement. Plaintiff Shareholder Representative Services LLC (“SRS”), in its
+capacity as the Representative of the former Equityholders of Defendant Extreme
+Reach, Inc. (“Extreme Reach” or the “Company”), alleges that Extreme Reach and
+Defendant GCM Digital Parent, Inc. (together with Extreme Reach, “Defendants”)
+breached the parties’ Agreement and Plan of Merger (the “Merger Agreement”) by
+refusing to pass through to the Equityholders, funds associated with a Manhattan
+office lease following the lease’s termination. The parties dispute whether the funds
+securing a letter of credit issued in favor of the landlord were a “security deposit,”
+as that term is used in Section 8.5 of the Merger Agreement.
+SRS asserts three claims: breach of contract, breach of the implied covenant
+of good faith and fair dealing, and specific performance. Defendants move to
+dismiss the Verified Amended Complaint under Rule 12(b)(6) (the “Motion”).
+Because Defendants offer no reasonable reading of Section 8.5, the Motion as
+to Count I is DENIED.
+Because Section 8.5 expressly addresses the payment obligation on which the
+implied covenant claim rests, the Motion is GRANTED as to Count II. Specific
+performance is a remedy and not a claim, and it is not available here because SRS
+seeks damages. Therefore, the Motion is GRANTED as to Count III.
+1
+
+II. FACTUAL BACKGROUND 2
+A.
+
+The Lease
+
+Since 2015, Extreme Reach had been the tenant under a December 23, 2011,
+lease for two floors of the building at 1633 Broadway in Manhattan (the “Lease”). 3
+The Lease was set to expire in 2028, but included an early termination option.4
+Article 31 of the Lease provided that the tenant “has deposited with Landlord
+a letter of credit . . . in the amount of $3,000,000.00, as security for the full and
+faithful performance by Tenant,” later reduced to $2,000,000. Further, if the tenant
+complied with the Lease, “the deposit or any balance thereof remaining shall be
+returned to Tenant within sixty (60) days after the date fixed as the end of this
+Lease.”5
+Bank of America issued the letter of credit to the landlord on Extreme Reach’s
+behalf (the “Letter of Credit”), and Extreme Reach “deposited with Bank of America
+funds to collateralize the Letter of Credit…,” which “were recorded in [Extreme
+Reach’s] financial statements as Restricted Cash.” 6
+
+2
+
+The facts are drawn from the Verified Amended Complaint, D.I. 13 (“Am. Comp.”), and the
+documents it incorporates by reference.
+3
+Am. Comp. ¶ 11.
+4
+Id.
+5
+Id. ¶ 12 (emphasis omitted).
+6
+Id. ¶ 13.
+
+2
+
+In March 2022, Extreme Reach elected to terminate the Lease early.
+Litigation with the landlord followed in the United States District Court for the
+Southern District of New York (the “Lease Dispute”).7
+B.
+
+THE MERGER AGREEMENT
+
+While the Lease Dispute was pending, Gamut Capital Management, L.P.
+(“Gamut”) negotiated for the purchase of Extreme Reach through a merger with
+Defendant GCM Digital Parent, Inc., an affiliate of Gamut. The parties executed the
+Merger Agreement as of September 1, 20228 and the merger closed in October 2022,
+with Extreme Reach being the surviving entity.9 SRS is a party to the Merger
+Agreement, authorized “to enforce and protect the rights and interest of the [former]
+Equityholders” of Extreme Reach. 10
+Several provisions of the Merger Agreement are relevant here. First, in
+Section 3.7(b), Extreme Reach represented that the corresponding schedule set forth
+all leased properties. It provided:
+“Schedule 3.7(b) sets forth a true, correct and complete list of the street
+address of each parcel of real property leased by [Extreme Reach] (the
+“Leased Real Property”). The Leased Real Property described on
+Schedule 3.7(b) constitutes all of the real property leased by [Extreme
+Reach]. True, correct and complete copies of all leases, licenses,
+subleases and occupancy agreements with respect to each of the Leased
+
+7
+
+Id. ¶ 14.
+Id. ¶ 15.
+9
+Id. ¶ 36.
+10
+Merger Agreement, § 9.1(a)(iii).
+8
+
+3
+
+Real Properties (the “Real Property Leases”) have been provided to
+[buyer] ….”11
+Schedule 3.7 lists locations for 41 leased properties, including 1633 Broadway
+in Manhattan.
+The parties agreed that for leased locations with a security deposit, at the end
+of the applicable lease, those funds, subject to payment of certain expenses, would
+be paid to the former Extreme Reach Equityholders. Section 8.5 provides in relevant
+part:
+If, at any time prior to the second (2nd) anniversary of the
+Closing Date, any Real Property Lease set forth on
+Schedule 8.5 expires or is terminated and the security
+deposit with respect to such Real Property Lease is
+received by [Extreme Reach] (any such amount, net of any
+costs or expenses, including Taxes, incurred by [buyer] in
+respect of the receipt or payment of such Security Deposit
+Payment, a “Security Deposit Payment”), the Company
+shall promptly pay or cause to be paid an amount equal to
+any such Security Deposit Payment to the Paying Agent by
+wire transfer of immediately available funds (for further
+distribution to each applicable Equityholder in
+accordance with Section 1.9(h) in proportion to such
+Equityholder’s Percentage Interest in accordance with the
+terms of the Paying Agent Agreement).12
+
+11
+12
+
+Id., § 3.7(b).
+Id., § 8.5 (emphasis added); Am. Comp. ¶ 19.
+
+4
+
+Schedule 8.5 lists three leases, including the “Lease, dated as of December 23,
+2011, by and among Paramount Group, Inc. (as agent for PGREF I 1633 Broadway
+Tower, L.P.) and Extreme Reach, Inc.” 13
+Section 1.9(h) entitles each Equityholder to its Percentage Interest of “any
+Security Deposit Payments.”14
+The Merger Agreement acknowledged the on-going Lease Dispute and
+Section 8.7 established a $2 million escrow (the Lease Escrow) from which certain
+costs and expenses (Lease Liabilities) relating to the Lease could be paid.15 The
+balance of the funds in the Lease Escrow, if any, were to be distributed to the
+Equityholders.
+C.
+
+TERMINATION OF THE LEASE AND THE DEMAND FOR
+PAYMENT
+On May 1, 2023, the District Court ruled that Extreme Reach had validly
+
+exercised its early termination right, and the Lease terminated on October 14, 2023.16
+The termination “caused the Letter of Credit [] and the restricted cash securing the
+Letter of Credit Deposit to be released.”17 Thereafter, SRS demanded Defendants
+distribute the $2 million that had been released, pursuant to Section 1.9(h).
+
+13
+
+Merger Agreement Schedule 8.5; Am. Comp. ¶ 20.
+Merger Agreement § 1.9(h); Am. Comp. ¶ 16.
+15
+Merger Agreement §§ 1.10(c)(iii), 8.7(a); Am. Comp. ¶¶ 17-18.
+16
+Am. Comp. ¶¶ 25-26.
+17
+Id. ¶¶ 27, 35. Only $243,179.36 of the Lease Escrow Funds was paid to buyer for Lease
+Liabilities, and the remaining balance was distributed to the Equityholders. Am. Comp. ¶ 28.
+14
+
+5
+
+Defendants refused, asserting that “no security deposit was ever held or returned to
+the Company.”18 This action followed.
+III.
+
+LEGAL STANDARD
+
+On a motion under Court of Chancery Rule 12(b)(6), the court must accept as
+true all well-pleaded factual allegations and draw all reasonable inferences in favor
+of the non-moving party.19 At this stage, the court limits its review to the complaint
+and the documents incorporated into, or integral to, the complaint.20 Dismissal is
+inappropriate unless the plaintiff would not be entitled to recover under any
+reasonably conceivable set of circumstances susceptible of proof. 21
+IV.
+A.
+
+ANALYSIS
+
+COUNT I: Breach of Contract
+Defendants contend that the Letter of Credit is not a “security deposit” and
+
+therefore, SRS is not entitled to the funds that were securing it, and the Amended
+Complaint must be dismissed. Defendants make two arguments in support. First,
+Section 8.5 is triggered when the security deposit “is received” by Extreme Reach.
+The cash securing the Letter of Credit was in an Extreme Reach account, and
+therefore, it did not “receive” those funds when the Lease terminated, as it always
+
+18
+
+Id. ¶¶ 29-30.
+In re Gen. Motors (Hughes) S’holder Litig., 897 A.2d 162, 169 (Del. 2006).
+20
+Id.
+21
+Id. at 168.
+19
+
+6
+
+possessed them. Second, the funds securing the Letter of Credit were categorized as
+“Restricted Cash,” which is a defined term in the Merger Agreement. Had the parties
+intended Section 8.5 to include Restricted Cash, they would have said so.
+SRS counters that the text of Section 8.5, titled “Lease Security Deposits,”
+applies to any lease that appears on Schedule 8.5, which lists only three leases. SRS
+argues that Defendants’ reading would render inclusion of the Lease on Schedule 8.5
+surplusage, making their reading unreasonable. In the alternative, SRS argues that
+even if Defendants’ reading is reasonable, because SRS’s reading is reasonable,
+Section 8.5 is ambiguous. SRS relies on the terms of the Lease and the parties’
+negotiation history and post-dispute communications to show that they understood
+these funds would be paid to the Equityholders. 22
+Defendants respond that SRS cannot rely on parol evidence to create an
+ambiguity and section headings cannot be used to interpret the Merger Agreement,
+as Section 11.6 provides that “headings and subheadings contained in this
+Agreement and the exhibits hereto are solely for the purpose of reference, are not
+part of the agreement of the parties hereto, and shall not in any way affect the
+meaning or interpretation of this Agreement or any Exhibit hereto.” 23
+
+22
+23
+
+Am. Compl., ¶¶ 12, 22-24.
+Merger Agreement, § 11.6.
+
+7
+
+1.
+
+Principles of contract construction
+
+Whether a contract is ambiguous is a determination that “lies within the sole
+province of the court.” 24 Contract interpretation seeks to ascertain the parties’ shared
+intent.25 The court applies an objective standard, asking what a reasonable person
+in the position of the parties would have understood the contractual language to
+mean.26 In doing so, the court is “constrained by a combination of the parties’ words
+and the plain meaning of those words where no special meaning is intended.”27 “The
+Court takes a holistic view, reading the given instrument as a whole, giving effect to
+all of its terms, and reconciling or harmonizing all of its provisions.” 28 Thus, “[a]
+meaning inferred from a particular provision cannot control the agreement if that
+inference conflicts with the agreement’s overall scheme.”29
+A motion to dismiss based on contract interpretation may be granted only
+where the defendant’s construction is the only reasonable interpretation as a matter
+of law.30 Contract language need not be perfectly clear for an interpretation to be
+
+24
+
+US WorldMeds P’rs, LLC v. Supernus Pharms., Inc., 2026 WL 2098302, at *6 (Del. Super. June
+5, 2026) (quoting Osborn ex rel. Osborn v. Kemp, 991 A.2d 1153, 1160 (Del. 2010)).
+25
+MicroStrategy Inc. v. Acacia Research Corp., 2010 WL 5550455, at *5 (Del. Ch. Dec. 30, 2010).
+26
+Rhone-Poulenc Basic Chems. Co. v. Am. Motorists Ins. Co., 616 A.2d 1192, 1196 (Del. 1992).
+27
+Lorillard Tobacco Co. v. Am. Legacy Found., 903 A.2d 728, 739 (Del. 2006).
+28
+Bobcat N. Am., LLC v. Inland Waste Hldgs., LLC, 2019 WL 1877400, at *11 (Del. Super. Apr.
+26, 2019).
+29
+United States v. Sanofi-Aventis U.S. LLC, 226 A.3d 1117, 1129 (Del. 2020) (quoting
+Norton v. K-Sea Transp. P’rs L.P., 67 A.3d 354, 360 (Del. 2013)).
+30
+Magellan Pipeline Co., L.P. v. Suncor Energy (U.S.A.) Inc., 2026 WL 766429, at *9 (Del. Super.
+Feb. 26, 2026).
+
+8
+
+deemed the only reasonable reading. 31 A contract is ambiguous “only when the
+provisions in controversy are reasonably or fairly susceptible of different
+interpretations or may have two or more different meanings.”32 Where a contract is
+ambiguous, a court may not choose between two competing reasonable
+interpretations on a motion to dismiss. 33 However, “‘[c]ourts will not torture
+contractual terms to impart ambiguity where ordinary meaning leaves no room for
+uncertainty.’ And they will not relieve sophisticated parties of contracts they
+willingly accepted.”34
+The mere fact that the parties disagree about a contract’s meaning does not
+render it ambiguous. 35 A reading is unreasonable “if it produces an absurd result or
+a result that no reasonable person would have accepted when entering the
+contract.”36
+
+Still, an interpretation can be at once both “reasonable, though
+
+problematic[.]”37 Accordingly, “although the ‘more natural[ ]’ reading is a factor to
+be considered, it does not conclude the analysis. Even a ‘less natural’ reading of a
+
+31
+
+BitGo Hldgs, Inc. v. Galaxy Digital Holdings, Ltd., 319 A.3d 310, 322 (Del. 2024).
+Samuel J. Heyman 1981 Continuing Tr. for Lazarus S. Heyman v. Ashland LLC, 284 A.3d 714,
+721 (Del. 2022) (quoting Rhone-Poulenc, 616 A.2d at 1196).
+33
+Khushaim v. Tullow Inc., 2016 WL 3594752, at *3 (Del. Super. June 27, 2016).
+34
+Rhone-Poulenc, 616 A.2d at 1196.
+35
+In re Verizon Ins. Coverage Appeals, 222 A.3d 566, 572 (Del. 2019).
+36
+LGM Holdings, LLC v. Schurder, 340 A.3d 1134, 1144 (Del. 2025); Terrell v. Kiromic
+BioPharma, Inc., 338 A.3d 1272, 1277 (Del. 2025).
+37
+BitGo Hldgs.,319 A.3d at 322-23 (quoting Phillips Home Builders, Inc. v. Travelers Ins. Co., 700
+A.2d 127, 130 (Del. 1997)).
+32
+
+9
+
+contract term may be ‘reasonable’ for purposes of an ambiguity inquiry.” 38 Courts
+“do not consider extrinsic evidence unless [the court] find[s] that the text is
+ambiguous.”39
+2.
+
+Defendants’ reading is not reasonable.
+
+Defendants contend that the parties deliberately employed specific
+terminology throughout the Merger Agreement and chose not to include letters of
+credit in Section 8.5, which refers only to a “security deposit.”40 Defendants rely on
+In re Allegiance Telecom, Inc.41 in support.
+In Allegiance Telecom, the buyer purchased certain assets from the bankruptcy
+estate through an asset purchase agreement (the “APA”). Under section 2.2(a) of the
+APA, the parties agreed that “all cash and cash equivalents” were “Excluded
+Assets.”42 After closing, a dispute arose over, among other things, security deposits
+for assumed leases. Section 2.1(e) of the APA defined “Acquired Assets” to include
+“the Assumed Contracts, ... including any related security deposits....” 43 The buyer
+argued that despite the exclusion of cash, this specific provision controlled and it
+entitled the buyer to the cash securing the letters of credit issued for the benefit of
+
+38
+
+Id. at 322-23 (quoting Bank of N.Y. Mellon v. Commerzbank Cap. Funding Tr. II, 65 A.3d 539,
+550 (Del. 2013).
+39
+Id. at 323 (quoting Heyman, 284 A.3d at 721).
+40
+Defendants’ Opening Brief in Support of Their Motion to Dismiss, D.I. 17 (“OB”) at 6-7; Merger
+Agreement, § 8.5.
+41
+In re Allegiance Telecom, 356 B.R. 93 (Bankr. S.D.N.Y. 2006).
+42
+Id. at 99.
+43
+Id. at 112.
+
+10
+
+landlords under assumed leases. The court stated that the buyer did not provide the
+court with the corresponding leases, and on that basis alone, ruled that buyer had not
+sustained its burden of proof.44
+The court went on to note that the landlord did not have a security interest in
+the letter of credit or the cash securing it. 45 The court relied on Section 506 of the
+Bankruptcy Code, which defines a “secured claim” as a claim being secured by the
+property in which the debtor has an interest. 46 The court concluded that the estate
+did not sell the letters of credit and that the cash securing them belonged to the
+estate.47
+This Court agrees that a landlord does not have a security interest in a letter
+of credit or the cash securing it. The Court also agrees, as Defendants argue, that the
+funds securing the Letter of Credit never belonged to the landlord. 48 But, that is not
+the question here. The question is whether Section 8.5’s Security Deposit Payment
+includes the Letter of Credit.
+Section 3.7 represented that Schedule 3.7 included all real property leased by
+Extreme Reach. Section 8.5, and its corresponding Schedule 8.5, identify a subset
+of the real property leases—those with security deposits. While a letter of credit is
+
+44
+
+Id.
+Id.
+46
+Id.
+47
+Id.
+48
+OB at 6.
+45
+
+11
+
+a financial instrument different than paying cash to a landlord to hold during the
+lease term, they serve the functional equivalent in this circumstance; to ensure the
+tenant’s compliance with its lease obligations. As the Second Circuit stated when
+discussing a security deposit and a letter of credit provided as lease security, “[t]he
+difference is purely technical.... [I]n one case the insurance is security put up by the
+tenant himself, while in the other it is the credit standing of a third party procured by
+the tenant.”49
+Defendants do not argue that the Letter of Credit was not security for the Lease
+obligations. Instead, they argue that because Extreme Reach always held the cash,
+it was not “received” by, or paid to, Defendants.50 But if the security deposit in the
+form of a letter of credit was not subject to distribution to the Equityholders, there
+was no reason for the Lease to be on Schedule 8.5. Defendants never offer an
+explanation for its inclusion on Schedule 8.5.
+While Defendants’ “received” argument has some facial appeal, it cannot be
+construed in this context to mean that to be subject to Section 8.5, the funds had to
+have been held by a third party. To do so would produce an absurd result—the Lease
+appeared on Schedule 8.5 for no reason. In context, “received by” means returned
+
+49
+
+In re PPI Enters. (U.S.), Inc. 324 F.3d 197, 210 (3d Cir. 2003) (quoting Oldden v. Tonto Realty
+Corp., 143 F.2d 916, 921 (2d Cir. 1944)). In PPI Enters., the court ultimately determined the letter
+of credit was a security deposit based on the terms of the lease. Id.
+50
+OB at 6.
+
+12
+
+or released to the tenant (as opposed to being applied by the landlord). Thus, while
+problematic, reading Section 8.5 to include all forms of security deposits, including
+letters of credit, is the only reasonable reading. 51
+Defendants’ “Restricted Cash” argument does not change the outcome.
+“Restricted Cash” is used in the Merger Agreement only in the definition of “Closing
+Cash,” which is defined to mean:
+… as of the Measurement Time, all cash and cash equivalents
+(excluding marketable securities and short term investments) held by
+[Extreme Reach] at such time, determined in accordance with the
+Agreed Accounting Principles. Notwithstanding anything to the
+contrary contained herein, “Closing Cash” shall, . . . (iii) be calculated
+net of Restricted Cash . . . .
+“Restricted Cash” is defined in Section 10.1, to mean:
+(i) any cash and cash equivalents, the distribution or use of which is
+subject to restrictions, limitations under applicable Law, Contract or
+otherwise, (ii) any security deposits, earnest deposits, bid, performance,
+lease, utility and other deposits, or any other forms of deposit or
+security, placed by or on behalf of [Extreme Reach] . . .
+Defendants argue that “Restricted Cash” is broader than “security deposit”
+used in Section 8.5.52 They assert that if the parties intended Section 8.5 to include
+letters of credit, they would have used the more expansive “Restricted Cash”
+terminology. This conclusion is bolstered, Defendants argue, by Section 3.4’s
+reference to Schedule 3.4, which are the financial statements. Note 2(d)–“Summary
+
+51
+52
+
+See BitGo Hldgs., at 322-23.
+OB at 7-8.
+
+13
+
+of Significant Accounting Policies”—provides that “[r]estricted cash consists of
+cash collateralized letters of credit held with a high-credit-quality financial
+institution. The letters of credit are related to leased properties and the Company’s
+workers’ compensation insurance policy.”53
+These provisions relate to how the cash used for deposits are treated from an
+accounting standpoint. But, to engraft this accounting term into Section 8.5 would,
+again, produce an absurd result. Under Defendants’ theory, the parties identified
+three leases in Schedule 8.5 that provided security to the landlord, but then excepts
+out the Lease by limiting the meaning of “security deposit” and requiring that the
+funds be “received” by Extreme Reach. If the parties agreed as Defendants urge, the
+Lease simply would not have been included in Schedule 8.5.
+Defendants’ reading of Section 8.5 is not reasonable. 54 Therefore, the Motion
+is DENIED as to Count I.
+B.
+
+COUNT II: Implied Covenant
+The implied covenant of good faith and fair dealing “‘attaches to every
+
+contract.’”55 The implied covenant is to be “surgically” applied and cannot be used
+
+53
+
+Merger Agreement, Schedule 3.4, note 2(d).
+In reaching this conclusion, the Court did not consider the section headings or any parol
+evidence.
+55
+Johnson & Johnson v. Fortis Advisors LLC, 352 A.3d 229, 253 (Del. 2026) (the court may only
+imply terms “‘where obligations can be understood from the text of a written agreement but have
+nevertheless been omitted in the literal sense,’ and only to protect the ‘reasonable expectations’
+that the parties shared at signing.”).
+54
+
+14
+
+to “rewrite the contract to appease a party who later wishes to rewrite a contract [it]
+now believes to have been a bad deal.” 56 “The policy underpinning the implied duty
+of good faith and fair dealing does not extend to post contractual rebalancing of the
+economic benefits flowing to the contracting parties.” 57 “[H]indsight cannot correct
+oversight.”58
+The implied covenant applies in two primary circumstances. The first is when
+“a contract allocates discretionary authority to one party over a central aspect of the
+contract.”59 The second is when “unforeseen developments—contingencies neither
+anticipated nor resolved by the contract—that threaten the parties’ bargained-for
+economic expectations” arise.60
+SRS pleads Count II “in the alternative and to the extent the Court finds that
+the Merger Agreement does not expressly address the circumstances at issue in this
+dispute.”61 Defendants argue that Section 8.5 expressly addresses the subject,
+leaving no gap to fill, and that SRS cannot use parol evidence to bootstrap an implied
+covenant claim. 62 SRS responds that Defendants’ argument “simply assumes that
+
+56
+
+Johnson & Johnson, 352 A.3d at 253 (quoting Nemec v. Shrader, 991 A.2d 1120, 1126 (Del.
+2010) (“Parties have a right to enter into good and bad contracts, the law enforces both.”)).
+57
+Nemec, 991 A.2d at 1128.
+58
+Johnson & Johnson, 352 A.3d at 254; Jiggy Puzzles, LLC, 2026 WL 465112, at *7 (quoting
+Nemec, 991 A.2d at 1127-28) (the covenant does not allow “post contractual rebalancing of the
+economic benefits flowing to the contracting parties.”).
+59
+Johnson & Johnson, 352 A.3d at 253 (citation omitted).
+60
+Id. at 255.
+61
+Am. Comp. ¶ 41.
+62
+OB at 14-17; Defendants’ Reply Brief, D.I. 22, at 12-13.
+
+15
+
+Section 8.5 unambiguously excludes the Lease’s security,” and that, “because
+Defendants’ implied-covenant argument is wholly derivative of their contractinterpretation position, it cannot be resolved on the pleadings.”63
+The implied covenant has no application here. SRS does not allege that the
+Merger Agreement gives Defendants discretion over the Security Deposit Payment.
+Nor did the parties leave lease security deposits unaddressed; Section 8.5 expressly
+governs when that payment is owed. The only contractual “gap” SRS identifies is
+the same interpretive question the Court resolved under Count I. 64 SRS “does not
+plead an unanticipated development or contractual gap; it simply realleges its breach
+of contract claim as an implied covenant claim.”65
+SRS is correct that an implied covenant claim may be pleaded in the
+alternative to a breach of contract claim, but only “in limited circumstances, such as
+when the contract is ambiguous or a factual dispute exists over whether the contract
+governs the complained of conduct.” 66 Neither circumstance exists here. Section
+8.5 expressly governs the challenged conduct, and the Court has found that it is not
+
+63
+
+AB at 19.
+Am. Comp. ¶ 44.
+65
+3M Co. v. Neology, Inc., 2019 WL 2714832, at *11 (Del. Super. June 28, 2019).
+66
+Albertson’s LLC v. Express Scripts, Inc., 2026 WL 2255094, at *7 (Del. Super. Aug. 5, 2026)
+(citing DuPont De Nemours, Inc. v. Hemlock Semiconductor Operations LLC, 2024 WL 3161799,
+at *11-12, 12 n.149 (Del. Super. June 10, 2024) (factual questions regarding the scope and
+interplay, if any, of multiple contracts among the parties precluded dismissal of the implied
+covenant claim, which was pled in the alternative)).
+64
+
+16
+
+ambiguous. As such, the implied covenant claim cannot be pled in the alternative,
+and it must be dismissed.67 The Motion is GRANTED as to Count II.
+B.
+
+COUNT III: Specific Performance
+
+Count III seeks specific performance of Section 8.5. Defendants argue that
+specific performance is a remedy rather than a standalone claim and that, under
+Section 11.13, it is available only “in the event of any breach or threatened breach.”68
+SRS responds that the count survives because it rests on a well-pleaded breach and,
+alternatively, that “the Court may treat the count as a prayer for relief tied to the
+breach claim.”69
+Specific performance is a remedy, not a cause of action. 70 This remedy is not
+available to SRS because it seeks money damages. 71 Accordingly, the Motion is
+GRANTED as to Count III.
+
+67
+
+3M Co., 2019 WL 2714832, at *11 (dismissing implied covenant claim where the agreements
+“squarely address” the challenged conduct because “3M’s conduct either was a breach of those
+obligations or it was not”).
+68
+OB at 17.
+69
+AB at 20.
+70
+HT Holdings LLC v. Envysion, Inc., 2019 WL 5424508, at *3 (Del. Ch. Oct. 22, 2019) (citing
+Addy v. Piedmonte, 2009 WL 707641, at *23 (Del. Ch. Mar. 18, 2009)).
+71
+P-5 GRA, LLC v. Ivankovich, 2025 WL 1483625, at *3 (Del. Ch. May 23, 2025) (citing
+Candlewood Timber Grp., LLC v. Pan Am. Energy, LLC, 859 A.2d 989, 997-98 (Del. 2004)
+(affirming that specific performance is unavailable where money damages are an adequate
+remedy)).
+
+17
+
+V.
+
+CONCLUSION
+
+Defendants fail to show that their interpretation of Section 8.5 is reasonable.
+Because Section 8.5 squarely addresses the conduct at issue, the implied covenant
+cannot supply an additional obligation.
+
+SRS has pled no basis for specific
+
+performance, as it is a remedy that is not available here.
+Accordingly, Defendants’ Motion to Dismiss is GRANTED as to Counts II
+and III and DENIED as to Count I.
+
+18
+
+
