@@ -1,0 +1,5 @@
+{
+  "_how_to_fill": "Add every model used as screener, labeler or formalizer before registering. Everything here is your statement; the kit checks only its form. 'family' is the vendor, one word (models from one vendor share a family). 'command' is the exact command, as a list of words, that reads a prompt on standard input and prints the model's answer; a run made with any other command is not used, and the command is stored in every run record, so never put a key in it. 'tools' says what the model can reach when run that way: it must be \"none\" for a model used as screener or formalizer. Mark the models whose formalizations are scored with \"formalizer\": true. Leave training_cutoff null unless the vendor publishes it; if you set it, cutoff_source must be the URL of the vendor page it was read from. A model with a null cutoff is reported only under cutoff_unknown and never in the headline.",
+  "cutoff_buffer_days": 90,
+  "models": {}
+}
