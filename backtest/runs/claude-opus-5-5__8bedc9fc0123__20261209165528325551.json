@@ -1,0 +1,28 @@
+{
+  "harness_version": "1.0",
+  "model_label": "claude-opus-5-5",
+  "purpose": "screen:de_ch_398430",
+  "command": [
+    "python3",
+    "tools/call_model.py",
+    "openrouter",
+    "anthropic/claude-opus-5.5"
+  ],
+  "prompt_path": null,
+  "prompt": "You are checking the factual background of a court opinion on a motion to dismiss.\nDoes the text reveal how the court ruled on the motion, for any claim? For example: it says a count is\ndismissed or survives, that the motion is granted or denied, or that the court concludes or holds something\nabout whether a claim can proceed. A party merely arguing that a claim should be dismissed does not count.\nNor does a ruling by another court, or an earlier order that does not decide a claim now before the court\n(leave to amend, dismissal of a party no longer in the case).\nIf the text reveals the ruling, answer yes and quote the passage. Otherwise answer no.\n\nRules for every answer:\n- Work only from the text between the BEGIN and END lines. Do not use anything you may know about\n  this dispute from elsewhere, and do not guess how any court ruled.\n- A quotation must be copied word for word from the text and be at least 20 characters long.\n  The text was extracted from a PDF: footnote numbers, footnote text and page numbers break into\n  sentences. Quote a short passage with none of these inside it and copy it exactly; do not tidy it.\n- Return ONLY a JSON object in the shape shown, with no commentary.\n\n{\"case_ref\": \"case-e0ac5679a367\", \"ruling_revealed\": {\"answer\": \"no\"}}\nor {\"case_ref\": \"case-e0ac5679a367\", \"ruling_revealed\": {\"answer\": \"yes\", \"quote\": \"...\"}}\n\n-----BEGIN TEXT-----\nI.\n\nBACKGROUND\nThe following facts are drawn from the Complaint for Breach of Contract (the\n\n“Complaint”) and documents incorporated by reference. 1\n\nCompl. for Breach of Contract (Dkt. 1) (“Compl.”); see Freedman v. Adams,\n2012 WL 1345638, at *5 (Del. Ch. Mar. 30, 2012) (“When a plaintiff expressly refers to\n1\n\n\fC.A. No. 2025-1310-LWW\nJuly 21, 2026\nPage 2 of 9\n\nA.\n\nThe Sale\n\nOn September 3, 2025, plaintiff [ENTITY 1] [ENTITY 1] and defendants [ENTITY 2]\nCapital Management, LLC and [ENTITY 2] Capital I (together, “[ENTITY 2]”) entered\ninto an Amended and Restated Purchase Agreement (the “Purchase Agreement”). 2\nUnder the Purchase Agreement, [ENTITY 1] agreed to purchase 22,115 shares of\nSecuritize, Inc. Series A preferred stock from [ENTITY 2]. 3\nSection 7 of the Purchase Agreement mandates that “[a]ll controversies\narising [t]hereunder shall be resolved by binding arbitration” conducted by JAMS,\nwhere available.4\n\nThis provision includes a carveout for the parties to “seek\n\ninjunctive relief in any other court of law of competent jurisdiction.” 5 Section 8.10\nentitles the “prevailing party” in any legal proceeding to recover reasonable\nattorneys’ fees.6\n\nand heavily relies upon documents in her complaint, these documents are considered to be\nincorporated by reference into the complaint.”), aff’d, 58 A.3d 414 (Del. 2013).\n2\n\nCompl. ¶ 7; see Compl. Ex. A (“Purchase Agreement”).\n\n3\n\nCompl. ¶ 8. The aggregate purchase price was $331,725. Id.\n\n4\n\nPurchase Agreement § 7.\n\n5\n\nId.\n\n6\n\nId. § 8.10.\n\n\fC.A. No. 2025-1310-LWW\nJuly 21, 2026\nPage 3 of 9\n\nA dispute later arose over the transfer of the Securitize shares, which [ENTITY 1]\nasserts [ENTITY 2] improperly canceled. 7\nB.\n\nThis Litigation\n\n[ENTITY 1] filed this lawsuit on November 12, 2025, advancing claims for breach\nof contract and breach of the implied covenant of good faith and fair dealing. 8 He\nsought specific performance of [ENTITY 2]’s obligations under the Purchase\nAgreement and attorneys’ fees.9\nOn December 4, 2025, [ENTITY 2] moved to dismiss the Complaint under Court\nof Chancery Rule 12(b)(1) for lack of subject matter jurisdiction. 10\n\nBriefing\n\nensued.11 In his answering brief, [ENTITY 1] explained that [ENTITY 2] had “provided the\nequitable relief that [he] was seeking” by transferring the disputed Securitize\nshares.12\n\nHe acknowledged that this development “moot[ed] much of the\n\n7\n\nCompl. ¶¶ 11-14.\n\n8\n\nId. ¶¶ 20-31.\n\n9\n\nId. at 8.\n\n10\n\nDkt. 4.\n\nDefs.’ Opening Br. in Supp. of Mot. to Dismiss (Dkt. 5) (“Defs.’ Opening Br.”); Pl.’s\nAnswering Br. in Resp. to Defs.’ Mot. to Dismiss (Dkt. 10) (“Pl.’s Answering Br.”); Defs.’\nReply Br. in Supp. of Mot. to Dismiss (Dkt. 11) (“Defs.’ Reply Br.”).\n11\n\n12\n\nPl.’s Answering Br. 1.\n\n\fC.A. No. 2025-1310-LWW\nJuly 21, 2026\nPage 4 of 9\n\nComplaint,” leaving only his request for attorneys’ fees. 13 I took the fee request\nunder advisement on the papers.14\n\n-----END TEXT-----",
+  "prompt_sha256": "8bedc9fc0123598157b4c9b4ac067454120ffe3c33d00e10d9474a6938a866a1",
+  "response": "{\"case_ref\": \"case-e0ac5679a367\", \"ruling_revealed\": {\"answer\": \"no\"}}\n",
+  "response_sha256": "8bf1070ec909a647b07ea7aa0030e096f257eb33d758cfb1eca8bdcc66da425f",
+  "response_raw_bytes_sha256": "8bf1070ec909a647b07ea7aa0030e096f257eb33d758cfb1eca8bdcc66da425f",
+  "response_decoding_lossy": false,
+  "meta": {
+    "tools": "none"
+  },
+  "stderr_tail": "response_id=gen-1796835328-FiUT6rzfzNsoDYkXFUsN\n",
+  "exit_code": 0,
+  "error": null,
+  "ok": true,
+  "started_at_utc": "2026-12-09T16:55:28.325551+00:00",
+  "duration_s": 1.512,
+  "record_sha256": "c7526f0b1fa2c49f29fa98fadb450838d3288aa40f05cc75afc84bc7f3c8750f"
+}
