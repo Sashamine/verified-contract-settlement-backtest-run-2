@@ -117,9 +117,44 @@ def call_google(model: str, prompt: str) -> tuple[str, str]:
     return text, response_id
 
 
+def call_openrouter(model: str, prompt: str) -> tuple[str, str]:
+    key = os.environ.get("OPENROUTER_API_KEY", "").strip()
+    if not key:
+        raise RuntimeError("OPENROUTER_API_KEY is not set")
+    url = "https://openrouter.ai/api/v1/chat/completions"
+    headers = {
+        "authorization": f"Bearer {key}",
+        "content-type": "application/json",
+    }
+    payload = {
+        "model": model,
+        "messages": [{"role": "user", "content": prompt}],
+        "max_tokens": MAX_TOKENS,
+        "plugins": [],
+    }
+    data = _post_json(url, headers, payload)
+    response_id = str(data.get("id", ""))
+    choices = data.get("choices", [])
+    if not choices or not isinstance(choices[0], dict):
+        raise RuntimeError(f"no choices in OpenRouter response (id={response_id})")
+    msg = choices[0].get("message", {})
+    content = msg.get("content", "")
+    if isinstance(content, list):
+        text = "".join(
+            block.get("text", "")
+            for block in content
+            if isinstance(block, dict) and block.get("type") == "text"
+        )
+    else:
+        text = str(content or "")
+    if not text:
+        raise RuntimeError(f"empty text in OpenRouter response (id={response_id})")
+    return text, response_id
+
+
 def main(argv: list[str]) -> int:
-    if len(argv) != 3 or argv[1] not in ("anthropic", "openai", "google"):
-        print("usage: python3 tools/call_model.py <anthropic|openai|google> <model_id>", file=sys.stderr)
+    if len(argv) != 3 or argv[1] not in ("anthropic", "openai", "google", "openrouter"):
+        print("usage: python3 tools/call_model.py <anthropic|openai|google|openrouter> <model_id>", file=sys.stderr)
         return 2
     vendor, model = argv[1], argv[2]
     prompt = sys.stdin.read()
@@ -131,8 +166,10 @@ def main(argv: list[str]) -> int:
             text, resp_id = call_anthropic(model, prompt)
         elif vendor == "openai":
             text, resp_id = call_openai(model, prompt)
-        else:
+        elif vendor == "google":
             text, resp_id = call_google(model, prompt)
+        else:
+            text, resp_id = call_openrouter(model, prompt)
     except Exception as exc:
         print(f"error: {type(exc).__name__}: {exc}", file=sys.stderr)
         return 1
