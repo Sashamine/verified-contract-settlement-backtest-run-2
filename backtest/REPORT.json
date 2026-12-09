@@ -1,0 +1,6355 @@
+{
+  "registration": "REGISTERED",
+  "registration_notes": [],
+  "registration_sha256": "9aa102ffffcd4c54bea52b0d09702e432e64c4cc62e7a9405142f7049b9c7453",
+  "registration_generation": 1,
+  "git_commit_read": "eaea8b8aba5b3fc8669ab05ab11bd507caca96a0",
+  "do_over": false,
+  "runs_other_than_screening_and_labelling_present_at_registration": [],
+  "registered_at_utc": "2026-12-09T17:29:16.733349+00:00",
+  "headline": "by_model[<model>]['post_cutoff']: false_bar_rate and missed_bar_rate, read together, never pooled across models, beside the rates that count unusable runs against the engine. pre_cutoff and cutoff_unknown results may reflect the model remembering the case.",
+  "by_model": {
+    "claude-opus-5-5": {
+      "post_cutoff": {
+        "counts": {
+          "false_bar": 0,
+          "true_pass": 1,
+          "true_bar": 0,
+          "missed_bar": 0,
+          "barred_on_other_ground": 0,
+          "formalization_invalid": 0,
+          "run_missing": 0,
+          "outside_coverage": 0,
+          "barred_where_court_used_unmodelled_ground": 0,
+          "excluded_label": 6,
+          "excluded_blinding": 1
+        },
+        "false_bar_rate": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.975
+          ]
+        },
+        "missed_bar_rate": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.975
+          ]
+        },
+        "missed_bar_rate_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_where_the_bar_was_argued": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_by_what_the_court_did_with_the_bar": {
+          "bar_not_raised": {
+            "k": 0,
+            "n": 1,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.975
+            ]
+          }
+        },
+        "scored_rows_from_fraud_counts_decided_by_source": 0,
+        "cases_with_a_false_bar": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.975
+          ]
+        },
+        "cases_with_a_missed_bar": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_false_bar_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.975
+          ]
+        },
+        "cases_with_a_missed_bar_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "engine_left_open": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.0249,
+            1.0
+          ]
+        },
+        "questions_not_addressed": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.2924,
+            1.0
+          ]
+        },
+        "answers_dropped_for_unbacked_quote": 0,
+        "false_bars_by_known_gap": {},
+        "missed_bars_by_known_gap": {},
+        "excluded_by_reason": {
+          "a labeler found no count of this kind": 1,
+          "fewer than two other families labelled a count of this kind with a quote from the text": 5,
+          "the FACTS region may reveal the ruling": 1
+        },
+        "dismissed_on_unmodelled_ground": {
+          "other_ground": 1
+        },
+        "distinct_cases_scored": 1
+      },
+      "pre_cutoff": {
+        "counts": {
+          "false_bar": 1,
+          "true_pass": 3,
+          "true_bar": 0,
+          "missed_bar": 2,
+          "barred_on_other_ground": 0,
+          "formalization_invalid": 1,
+          "run_missing": 0,
+          "outside_coverage": 10,
+          "barred_where_court_used_unmodelled_ground": 0,
+          "excluded_label": 13,
+          "excluded_blinding": 2
+        },
+        "false_bar_rate": {
+          "k": 1,
+          "n": 4,
+          "rate": 0.25,
+          "ci95": [
+            0.0063,
+            0.8059
+          ]
+        },
+        "missed_bar_rate": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.1581,
+            1.0
+          ]
+        },
+        "false_bar_rate_if_unusable_runs_count_against": {
+          "k": 1,
+          "n": 4,
+          "rate": 0.25,
+          "ci95": [
+            0.0063,
+            0.8059
+          ]
+        },
+        "missed_bar_rate_if_unusable_runs_count_against": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.1581,
+            1.0
+          ]
+        },
+        "false_bar_rate_where_the_bar_was_argued": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.0249,
+            1.0
+          ]
+        },
+        "false_bar_rate_by_what_the_court_did_with_the_bar": {
+          "bar_not_raised": {
+            "k": 0,
+            "n": 2,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.8419
+            ]
+          },
+          "bar_rejected": {
+            "k": 1,
+            "n": 1,
+            "rate": 1.0,
+            "ci95": [
+              0.0249,
+              1.0
+            ]
+          },
+          "unclear": {
+            "k": 0,
+            "n": 1,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.975
+            ]
+          }
+        },
+        "scored_rows_from_fraud_counts_decided_by_source": 1,
+        "cases_with_a_false_bar": {
+          "k": 1,
+          "n": 4,
+          "rate": 0.25,
+          "ci95": [
+            0.0063,
+            0.8059
+          ]
+        },
+        "cases_with_a_missed_bar": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.1581,
+            1.0
+          ]
+        },
+        "cases_with_a_false_bar_if_unusable_runs_count_against": {
+          "k": 1,
+          "n": 4,
+          "rate": 0.25,
+          "ci95": [
+            0.0063,
+            0.8059
+          ]
+        },
+        "cases_with_a_missed_bar_if_unusable_runs_count_against": {
+          "k": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+            0.1581,
+            1.0
+          ]
+        },
+        "engine_left_open": {
+          "k": 2,
+          "n": 6,
+          "rate": 0.3333,
+          "ci95": [
+            0.0432,
+            0.7773
+          ]
+        },
+        "questions_not_addressed": {
+          "k": 37,
+          "n": 60,
+          "rate": 0.6167,
+          "ci95": [
+            0.4821,
+            0.7393
+          ]
+        },
+        "answers_dropped_for_unbacked_quote": 0,
+        "false_bars_by_known_gap": {
+          "discretionary_right": 1
+        },
+        "missed_bars_by_known_gap": {
+          "discretionary_right": 1,
+          "express_breach_also_pleaded": 1,
+          "omission_theory": 1
+        },
+        "excluded_by_reason": {
+          "a labeler found more than one count of this kind": 1,
+          "a labeler found no count of this kind": 2,
+          "fewer than two other families labelled a count of this kind with a quote from the text": 6,
+          "labelers disagree on the ground": 1,
+          "partial or other ruling": 3,
+          "the FACTS region may reveal the ruling": 2
+        },
+        "dismissed_on_unmodelled_ground": {
+          "implied_covenant_no_gap_or_duplicative": 3,
+          "other_ground": 9
+        },
+        "distinct_cases_scored": 6
+      },
+      "cutoff_unknown": {
+        "counts": {
+          "false_bar": 0,
+          "true_pass": 0,
+          "true_bar": 0,
+          "missed_bar": 0,
+          "barred_on_other_ground": 0,
+          "formalization_invalid": 0,
+          "run_missing": 0,
+          "outside_coverage": 0,
+          "barred_where_court_used_unmodelled_ground": 0,
+          "excluded_label": 0,
+          "excluded_blinding": 0
+        },
+        "false_bar_rate": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "missed_bar_rate": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "missed_bar_rate_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_where_the_bar_was_argued": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_by_what_the_court_did_with_the_bar": {},
+        "scored_rows_from_fraud_counts_decided_by_source": 0,
+        "cases_with_a_false_bar": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_missed_bar": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_false_bar_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_missed_bar_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "engine_left_open": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "questions_not_addressed": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "answers_dropped_for_unbacked_quote": 0,
+        "false_bars_by_known_gap": {},
+        "missed_bars_by_known_gap": {},
+        "excluded_by_reason": {},
+        "dismissed_on_unmodelled_ground": {},
+        "distinct_cases_scored": 0
+      }
+    },
+    "gemini-3.1-pro": {
+      "post_cutoff": {
+        "counts": {
+          "false_bar": 1,
+          "true_pass": 4,
+          "true_bar": 1,
+          "missed_bar": 3,
+          "barred_on_other_ground": 0,
+          "formalization_invalid": 0,
+          "run_missing": 0,
+          "outside_coverage": 11,
+          "barred_where_court_used_unmodelled_ground": 0,
+          "excluded_label": 17,
+          "excluded_blinding": 3
+        },
+        "false_bar_rate": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.005,
+            0.7165
+          ]
+        },
+        "missed_bar_rate": {
+          "k": 3,
+          "n": 4,
+          "rate": 0.75,
+          "ci95": [
+            0.1941,
+            0.9937
+          ]
+        },
+        "false_bar_rate_if_unusable_runs_count_against": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.005,
+            0.7165
+          ]
+        },
+        "missed_bar_rate_if_unusable_runs_count_against": {
+          "k": 3,
+          "n": 4,
+          "rate": 0.75,
+          "ci95": [
+            0.1941,
+            0.9937
+          ]
+        },
+        "false_bar_rate_where_the_bar_was_argued": {
+          "k": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+            0.0249,
+            1.0
+          ]
+        },
+        "false_bar_rate_by_what_the_court_did_with_the_bar": {
+          "bar_not_raised": {
+            "k": 0,
+            "n": 3,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.7076
+            ]
+          },
+          "bar_rejected": {
+            "k": 1,
+            "n": 1,
+            "rate": 1.0,
+            "ci95": [
+              0.0249,
+              1.0
+            ]
+          },
+          "unclear": {
+            "k": 0,
+            "n": 1,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.975
+            ]
+          }
+        },
+        "scored_rows_from_fraud_counts_decided_by_source": 1,
+        "cases_with_a_false_bar": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.005,
+            0.7165
+          ]
+        },
+        "cases_with_a_missed_bar": {
+          "k": 3,
+          "n": 4,
+          "rate": 0.75,
+          "ci95": [
+            0.1941,
+            0.9937
+          ]
+        },
+        "cases_with_a_false_bar_if_unusable_runs_count_against": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.005,
+            0.7165
+          ]
+        },
+        "cases_with_a_missed_bar_if_unusable_runs_count_against": {
+          "k": 3,
+          "n": 4,
+          "rate": 0.75,
+          "ci95": [
+            0.1941,
+            0.9937
+          ]
+        },
+        "engine_left_open": {
+          "k": 1,
+          "n": 9,
+          "rate": 0.1111,
+          "ci95": [
+            0.0028,
+            0.4825
+          ]
+        },
+        "questions_not_addressed": {
+          "k": 60,
+          "n": 77,
+          "rate": 0.7792,
+          "ci95": [
+            0.6702,
+            0.8659
+          ]
+        },
+        "answers_dropped_for_unbacked_quote": 5,
+        "false_bars_by_known_gap": {},
+        "missed_bars_by_known_gap": {
+          "contract_status_not_established": 1,
+          "no_integration_clause": 1,
+          "promise_timing_not_shown": 1
+        },
+        "excluded_by_reason": {
+          "a labeler found more than one count of this kind": 1,
+          "a labeler found no count of this kind": 3,
+          "fewer than two other families labelled a count of this kind with a quote from the text": 8,
+          "labelers disagree on the ground": 2,
+          "partial or other ruling": 3,
+          "the FACTS region may reveal the ruling": 3
+        },
+        "dismissed_on_unmodelled_ground": {
+          "implied_covenant_no_gap_or_duplicative": 3,
+          "other_ground": 10
+        },
+        "distinct_cases_scored": 9
+      },
+      "pre_cutoff": {
+        "counts": {
+          "false_bar": 0,
+          "true_pass": 0,
+          "true_bar": 0,
+          "missed_bar": 0,
+          "barred_on_other_ground": 0,
+          "formalization_invalid": 0,
+          "run_missing": 0,
+          "outside_coverage": 0,
+          "barred_where_court_used_unmodelled_ground": 0,
+          "excluded_label": 0,
+          "excluded_blinding": 0
+        },
+        "false_bar_rate": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "missed_bar_rate": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "missed_bar_rate_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_where_the_bar_was_argued": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_by_what_the_court_did_with_the_bar": {},
+        "scored_rows_from_fraud_counts_decided_by_source": 0,
+        "cases_with_a_false_bar": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_missed_bar": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_false_bar_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_missed_bar_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "engine_left_open": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "questions_not_addressed": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "answers_dropped_for_unbacked_quote": 0,
+        "false_bars_by_known_gap": {},
+        "missed_bars_by_known_gap": {},
+        "excluded_by_reason": {},
+        "dismissed_on_unmodelled_ground": {},
+        "distinct_cases_scored": 0
+      },
+      "cutoff_unknown": {
+        "counts": {
+          "false_bar": 0,
+          "true_pass": 0,
+          "true_bar": 0,
+          "missed_bar": 0,
+          "barred_on_other_ground": 0,
+          "formalization_invalid": 0,
+          "run_missing": 0,
+          "outside_coverage": 0,
+          "barred_where_court_used_unmodelled_ground": 0,
+          "excluded_label": 0,
+          "excluded_blinding": 0
+        },
+        "false_bar_rate": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "missed_bar_rate": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "missed_bar_rate_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_where_the_bar_was_argued": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_by_what_the_court_did_with_the_bar": {},
+        "scored_rows_from_fraud_counts_decided_by_source": 0,
+        "cases_with_a_false_bar": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_missed_bar": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_false_bar_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_missed_bar_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "engine_left_open": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "questions_not_addressed": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "answers_dropped_for_unbacked_quote": 0,
+        "false_bars_by_known_gap": {},
+        "missed_bars_by_known_gap": {},
+        "excluded_by_reason": {},
+        "dismissed_on_unmodelled_ground": {},
+        "distinct_cases_scored": 0
+      }
+    },
+    "gpt-5.4": {
+      "post_cutoff": {
+        "counts": {
+          "false_bar": 1,
+          "true_pass": 4,
+          "true_bar": 0,
+          "missed_bar": 3,
+          "barred_on_other_ground": 0,
+          "formalization_invalid": 0,
+          "run_missing": 0,
+          "outside_coverage": 13,
+          "barred_where_court_used_unmodelled_ground": 0,
+          "excluded_label": 16,
+          "excluded_blinding": 3
+        },
+        "false_bar_rate": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.005,
+            0.7165
+          ]
+        },
+        "missed_bar_rate": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.2924,
+            1.0
+          ]
+        },
+        "false_bar_rate_if_unusable_runs_count_against": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.005,
+            0.7165
+          ]
+        },
+        "missed_bar_rate_if_unusable_runs_count_against": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.2924,
+            1.0
+          ]
+        },
+        "false_bar_rate_where_the_bar_was_argued": {
+          "k": 1,
+          "n": 2,
+          "rate": 0.5,
+          "ci95": [
+            0.0125,
+            0.9875
+          ]
+        },
+        "false_bar_rate_by_what_the_court_did_with_the_bar": {
+          "bar_not_raised": {
+            "k": 0,
+            "n": 3,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.7076
+            ]
+          },
+          "bar_rejected": {
+            "k": 1,
+            "n": 2,
+            "rate": 0.5,
+            "ci95": [
+              0.0125,
+              0.9875
+            ]
+          }
+        },
+        "scored_rows_from_fraud_counts_decided_by_source": 1,
+        "cases_with_a_false_bar": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.005,
+            0.7165
+          ]
+        },
+        "cases_with_a_missed_bar": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.2924,
+            1.0
+          ]
+        },
+        "cases_with_a_false_bar_if_unusable_runs_count_against": {
+          "k": 1,
+          "n": 5,
+          "rate": 0.2,
+          "ci95": [
+            0.005,
+            0.7165
+          ]
+        },
+        "cases_with_a_missed_bar_if_unusable_runs_count_against": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+            0.2924,
+            1.0
+          ]
+        },
+        "engine_left_open": {
+          "k": 3,
+          "n": 8,
+          "rate": 0.375,
+          "ci95": [
+            0.0852,
+            0.7552
+          ]
+        },
+        "questions_not_addressed": {
+          "k": 51,
+          "n": 83,
+          "rate": 0.6145,
+          "ci95": [
+            0.5011,
+            0.7194
+          ]
+        },
+        "answers_dropped_for_unbacked_quote": 2,
+        "false_bars_by_known_gap": {},
+        "missed_bars_by_known_gap": {
+          "discretionary_right": 1,
+          "express_breach_also_pleaded": 1,
+          "omission_theory": 1
+        },
+        "excluded_by_reason": {
+          "a labeler found more than one count of this kind": 1,
+          "a labeler found no count of this kind": 3,
+          "fewer than two other families labelled a count of this kind with a quote from the text": 8,
+          "labelers disagree on the ground": 1,
+          "partial or other ruling": 3,
+          "the FACTS region may reveal the ruling": 3
+        },
+        "dismissed_on_unmodelled_ground": {
+          "implied_covenant_no_gap_or_duplicative": 5,
+          "other_ground": 10
+        },
+        "distinct_cases_scored": 8
+      },
+      "pre_cutoff": {
+        "counts": {
+          "false_bar": 0,
+          "true_pass": 0,
+          "true_bar": 0,
+          "missed_bar": 0,
+          "barred_on_other_ground": 0,
+          "formalization_invalid": 0,
+          "run_missing": 0,
+          "outside_coverage": 0,
+          "barred_where_court_used_unmodelled_ground": 0,
+          "excluded_label": 0,
+          "excluded_blinding": 0
+        },
+        "false_bar_rate": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "missed_bar_rate": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "missed_bar_rate_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_where_the_bar_was_argued": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_by_what_the_court_did_with_the_bar": {},
+        "scored_rows_from_fraud_counts_decided_by_source": 0,
+        "cases_with_a_false_bar": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_missed_bar": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_false_bar_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_missed_bar_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "engine_left_open": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "questions_not_addressed": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "answers_dropped_for_unbacked_quote": 0,
+        "false_bars_by_known_gap": {},
+        "missed_bars_by_known_gap": {},
+        "excluded_by_reason": {},
+        "dismissed_on_unmodelled_ground": {},
+        "distinct_cases_scored": 0
+      },
+      "cutoff_unknown": {
+        "counts": {
+          "false_bar": 0,
+          "true_pass": 0,
+          "true_bar": 0,
+          "missed_bar": 0,
+          "barred_on_other_ground": 0,
+          "formalization_invalid": 0,
+          "run_missing": 0,
+          "outside_coverage": 0,
+          "barred_where_court_used_unmodelled_ground": 0,
+          "excluded_label": 0,
+          "excluded_blinding": 0
+        },
+        "false_bar_rate": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "missed_bar_rate": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "missed_bar_rate_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_where_the_bar_was_argued": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "false_bar_rate_by_what_the_court_did_with_the_bar": {},
+        "scored_rows_from_fraud_counts_decided_by_source": 0,
+        "cases_with_a_false_bar": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_missed_bar": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_false_bar_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "cases_with_a_missed_bar_if_unusable_runs_count_against": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "engine_left_open": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "questions_not_addressed": {
+          "k": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "answers_dropped_for_unbacked_quote": 0,
+        "false_bars_by_known_gap": {},
+        "missed_bars_by_known_gap": {},
+        "excluded_by_reason": {},
+        "dismissed_on_unmodelled_ground": {},
+        "distinct_cases_scored": 0
+      }
+    }
+  },
+  "cases": {
+    "de_ch_390070": {
+      "decision_date": "2026-01-15",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gemini-3.1-pro__31b150b9296f__20261209162254515150.json: NOT USED: case_ref is not 'case-6ed089d1da07'"
+      ],
+      "claims_registered": 1
+    },
+    "de_ch_390370": {
+      "decision_date": "2026-01-21",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gpt-5.4__c879cedb2813__20261209162416136801.json: count 'Count IV': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 1
+    },
+    "de_ch_390530": {
+      "decision_date": "2026-01-26",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 1
+    },
+    "de_ch_390890": {
+      "decision_date": "2026-01-29",
+      "blinding_flags": [
+        "screener claude-opus-5-5 says the FACTS region reveals the ruling"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 1
+    },
+    "de_ch_393260": {
+      "decision_date": "2026-03-20",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 0
+    },
+    "de_ch_393440": {
+      "decision_date": "2026-03-25",
+      "blinding_flags": [
+        "the FACTS region contains 'i find'"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 5,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 5
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 0
+    },
+    "de_ch_393700": {
+      "decision_date": "2026-03-30",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 9,
+        "google:gemini-3.1-pro": 9,
+        "openai:gpt-5.4": 9
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gpt-5.4__64916ec86b14__20261209162909416248.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__64916ec86b14__20261209163011859107.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__64916ec86b14__20261209163011859107.json: count 'Count VIII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__64916ec86b14__20261209163011859107.json: count 'Count IX': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 1
+    },
+    "de_ch_393810": {
+      "decision_date": "2026-03-31",
+      "blinding_flags": [
+        "the FACTS region contains 'this decision denies'",
+        "screener claude-opus-5-5 says the FACTS region reveals the ruling",
+        "screener gemini-3.1-pro says the FACTS region reveals the ruling",
+        "screener gpt-5.4 says the FACTS region reveals the ruling"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 6,
+        "google:gemini-3.1-pro": 6,
+        "openai:gpt-5.4": 6
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gpt-5.4__98181baa6560__20261209163107591547.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__98181baa6560__20261209163107591547.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__98181baa6560__20261209163107591547.json: count 'Count IV': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__98181baa6560__20261209163153009917.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__98181baa6560__20261209163153009917.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__98181baa6560__20261209163153009917.json: count 'Count IV': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__98181baa6560__20261209163153009917.json: count 'Count VI': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__98181baa6560__20261209163153009917.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 0
+    },
+    "de_ch_394050": {
+      "decision_date": "2026-04-06",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 10,
+        "google:gemini-3.1-pro": 10,
+        "openai:gpt-5.4": 10
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 1
+    },
+    "de_ch_394330": {
+      "decision_date": "2026-04-13",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 12,
+        "google:gemini-3.1-pro": 12,
+        "openai:gpt-5.4": 12
+      },
+      "kinds_seen_but_not_registered": [
+        "fraud"
+      ],
+      "notes": [
+        "gpt-5.4__a0651ed17272__20261209163359801132.json: count 'Count XII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__a0651ed17272__20261209163535543150.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__a0651ed17272__20261209163535543150.json: count 'Count VIII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__a0651ed17272__20261209163535543150.json: count 'Count XII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 0
+    },
+    "de_ch_394970": {
+      "decision_date": "2026-04-24",
+      "blinding_flags": [
+        "the FACTS region contains 'is granted'",
+        "the FACTS region contains 'the court finds'",
+        "screener claude-opus-5-5 says the FACTS region reveals the ruling",
+        "screener gemini-3.1-pro says the FACTS region reveals the ruling",
+        "screener gpt-5.4 says the FACTS region reveals the ruling"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 5,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 5
+      },
+      "kinds_seen_but_not_registered": [
+        "fraud"
+      ],
+      "notes": [],
+      "claims_registered": 1
+    },
+    "de_ch_395120": {
+      "decision_date": "2026-04-30",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 2
+    },
+    "de_ch_395180": {
+      "decision_date": "2026-05-01",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 2
+    },
+    "de_ch_395210": {
+      "decision_date": "2026-05-01",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 2,
+        "google:gemini-3.1-pro": 2,
+        "openai:gpt-5.4": 2
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 1
+    },
+    "de_ch_395890": {
+      "decision_date": "2026-05-20",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 1,
+        "google:gemini-3.1-pro": 1,
+        "openai:gpt-5.4": 1
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 0
+    },
+    "de_ch_396280": {
+      "decision_date": "2026-05-29",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 1
+    },
+    "de_ch_396350": {
+      "decision_date": "2026-06-04",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 0
+    },
+    "de_ch_397170": {
+      "decision_date": "2026-06-24",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 6,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 6
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gemini-3.1-pro__095d7c3a350e__20261209164729716016.json: count 'breach of the Sale-Related Extension Rig': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 1
+    },
+    "de_ch_397450": {
+      "decision_date": "2026-06-29",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 7,
+        "openai:gpt-5.4": 6
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gemini-3.1-pro__c3c20f291b55__20261209164856034491.json: NOT USED: case_ref is not 'case-30d5112a85a9'"
+      ],
+      "claims_registered": 0
+    },
+    "de_ch_397550": {
+      "decision_date": "2026-06-30",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 5,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 4
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 1
+    },
+    "de_ch_397580": {
+      "decision_date": "2026-06-30",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 5,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 5
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gpt-5.4__8cc3da65c121__20261209165156249281.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__8cc3da65c121__20261209165210870825.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 1
+    },
+    "de_ch_397670": {
+      "decision_date": "2026-06-30",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 0,
+        "google:gemini-3.1-pro": 0,
+        "openai:gpt-5.4": 0
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 0
+    },
+    "de_ch_397760": {
+      "decision_date": "2026-07-06",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 7,
+        "google:gemini-3.1-pro": 7,
+        "openai:gpt-5.4": 7
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gpt-5.4__3f78de033f50__20261209165345986414.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__3f78de033f50__20261209165345986414.json: count 'Count IV': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__3f78de033f50__20261209165345986414.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__3f78de033f50__20261209165443647789.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__3f78de033f50__20261209165443647789.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 2
+    },
+    "de_ch_398430": {
+      "decision_date": "2026-07-21",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 1,
+        "openai:gpt-5.4": 1
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gpt-5.4__867e6210ffa4__20261209165531951980.json: count 'request for attorneys\u2019 fees': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__867e6210ffa4__20261209165544188205.json: NOT USED: case_ref is not 'case-e0ac5679a367'"
+      ],
+      "claims_registered": 0
+    },
+    "de_ch_399060": {
+      "decision_date": "2026-07-31",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 6,
+        "google:gemini-3.1-pro": 6,
+        "openai:gpt-5.4": 6
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 0
+    },
+    "de_ch_399100": {
+      "decision_date": "2026-08-07",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 2
+    },
+    "de_ch_399350": {
+      "decision_date": "2026-08-06",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 5,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 4
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 0
+    },
+    "de_ch_399590": {
+      "decision_date": "2026-08-11",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gemini-3.1-pro__8de525a1c154__20261209170038301403.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__8de525a1c154__20261209170038301403.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 1
+    },
+    "de_ch_399800": {
+      "decision_date": "2026-08-13",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 5,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 5
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gemini-3.1-pro__754185e69c50__20261209170206213700.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__754185e69c50__20261209170206213700.json: count 'Count IV': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 1
+    },
+    "de_ch_400530": {
+      "decision_date": "2026-08-28",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 9,
+        "google:gemini-3.1-pro": 8,
+        "openai:gpt-5.4": 9
+      },
+      "kinds_seen_but_not_registered": [
+        "fraud",
+        "implied_covenant",
+        "promissory_estoppel"
+      ],
+      "notes": [
+        "gpt-5.4__26a6a0ef2ce4__20261209170306197625.json: count 'Count VIII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__26a6a0ef2ce4__20261209170410980718.json: count 'Count I': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__26a6a0ef2ce4__20261209170410980718.json: count 'Count VIII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 0
+    },
+    "de_ch_401510": {
+      "decision_date": "2026-09-30",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 6,
+        "google:gemini-3.1-pro": 6,
+        "openai:gpt-5.4": 6
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gpt-5.4__f28ea28315e4__20261209170518058995.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__f28ea28315e4__20261209170518058995.json: count 'conversion': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__f28ea28315e4__20261209170518058995.json: count 'unjust enrichment': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 1
+    },
+    "de_ch_402350": {
+      "decision_date": "2026-10-15",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 2,
+        "google:gemini-3.1-pro": 2,
+        "openai:gpt-5.4": 2
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 1
+    },
+    "de_ch_403930": {
+      "decision_date": "2026-11-25",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gemini-3.1-pro__37bcc78b95cd__20261209170758888778.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__37bcc78b95cd__20261209170758888778.json: count 'Civil Conspiracy': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 1
+    },
+    "de_ch_404170": {
+      "decision_date": "2026-11-30",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gpt-5.4__9545c9b6c86f__20261209170836383230.json: count 'Count I': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__9545c9b6c86f__20261209170836383230.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__9545c9b6c86f__20261209170836383230.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__9545c9b6c86f__20261209170849534785.json: count 'COUNT I': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__9545c9b6c86f__20261209170849534785.json: count 'COUNT II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__9545c9b6c86f__20261209170849534785.json: count 'COUNT III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 1
+    },
+    "de_sup_390010": {
+      "decision_date": "2026-01-13",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 1,
+        "google:gemini-3.1-pro": 1,
+        "openai:gpt-5.4": 1
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 0
+    },
+    "de_sup_391420": {
+      "decision_date": "2026-02-10",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 5,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 5
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gemini-3.1-pro__d77403e00b7e__20261209171053392328.json: count 'Count IV': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 2
+    },
+    "de_sup_392980": {
+      "decision_date": "2026-02-26",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 2,
+        "google:gemini-3.1-pro": 2,
+        "openai:gpt-5.4": 2
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gpt-5.4__573e8af0b7d8__20261209171138390551.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 1
+    },
+    "de_sup_393730": {
+      "decision_date": "2026-03-30",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 2,
+        "google:gemini-3.1-pro": 2,
+        "openai:gpt-5.4": 2
+      },
+      "kinds_seen_but_not_registered": [
+        "implied_covenant"
+      ],
+      "notes": [],
+      "claims_registered": 0
+    },
+    "de_sup_394140": {
+      "decision_date": "2026-04-07",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gpt-5.4__e2e90310eebc__20261209171327245540.json: count 'breach of the implied covenant of good f': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__e2e90310eebc__20261209171348209153.json: count 'breach of the implied covenant': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 2
+    },
+    "de_sup_395020": {
+      "decision_date": "2026-04-24",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 8,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 1
+    },
+    "de_sup_395730": {
+      "decision_date": "2026-05-14",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 1,
+        "google:gemini-3.1-pro": 1,
+        "openai:gpt-5.4": 1
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 0
+    },
+    "de_sup_396240": {
+      "decision_date": "2026-05-29",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gpt-5.4__1b643f535940__20261209171638035380.json: count 'Count I': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__1b643f535940__20261209171649743409.json: count 'Count I': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 1
+    },
+    "de_sup_397070": {
+      "decision_date": "2026-06-16",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 0,
+        "openai:gpt-5.4": 0
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gemini-3.1-pro__c70689423cdc__20261209171739492835.json: NOT USED: case_ref is not 'case-965e5e5b315c'"
+      ],
+      "claims_registered": 0
+    },
+    "de_sup_400010": {
+      "decision_date": "2026-08-18",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 1,
+        "google:gemini-3.1-pro": 1,
+        "openai:gpt-5.4": 1
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gemini-3.1-pro__3be9badaa6be__20261209171836385859.json: count 'Count V': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 0
+    },
+    "de_sup_400020": {
+      "decision_date": "2026-08-13",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "openai:gpt-5.4": 2
+      },
+      "kinds_seen_but_not_registered": [
+        "fraud",
+        "implied_covenant"
+      ],
+      "notes": [
+        "gpt-5.4__0c9600982066__20261209171912900646.json: count 'breach of the implied covenant of good f' dropped: unexpected fields or an overlong label",
+        "gpt-5.4__0c9600982066__20261209171912900646.json: count 'breach of the implied covenant of good f' dropped: unexpected fields or an overlong label",
+        "gemini-3.1-pro__0c9600982066__20261209172013753727.json: NOT USED: a count_label appears twice"
+      ],
+      "claims_registered": 0
+    },
+    "de_sup_400040": {
+      "decision_date": "2026-08-14",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 9,
+        "google:gemini-3.1-pro": 9,
+        "openai:gpt-5.4": 9
+      },
+      "kinds_seen_but_not_registered": [
+        "fraud"
+      ],
+      "notes": [
+        "gemini-3.1-pro__eb552940eb5f__20261209172210969602.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__eb552940eb5f__20261209172210969602.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__eb552940eb5f__20261209172210969602.json: count 'Count V': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__eb552940eb5f__20261209172210969602.json: count 'Count VI': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__eb552940eb5f__20261209172210969602.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__eb552940eb5f__20261209172210969602.json: count 'Count VIII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 0
+    },
+    "de_sup_400050": {
+      "decision_date": "2026-08-14",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 6,
+        "google:gemini-3.1-pro": 6,
+        "openai:gpt-5.4": 6
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gpt-5.4__fbe1d8e64324__20261209172308106227.json: count 'Count I': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__fbe1d8e64324__20261209172328319284.json: count 'Count I': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__fbe1d8e64324__20261209172328319284.json: count 'Count VI': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 1
+    },
+    "de_sup_401130": {
+      "decision_date": "2026-09-15",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 2,
+        "google:gemini-3.1-pro": 2,
+        "openai:gpt-5.4": 2
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gpt-5.4__d5be9c382663__20261209172423836099.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 1
+    },
+    "de_sup_401270": {
+      "decision_date": "2026-07-31",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "kinds_seen_but_not_registered": [
+        "fraud"
+      ],
+      "notes": [
+        "gpt-5.4__6d1e9a007568__20261209172525996623.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__6d1e9a007568__20261209172547431909.json: count 'Count V': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__6d1e9a007568__20261209172547431909.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 0
+    },
+    "de_sup_402810": {
+      "decision_date": "2026-10-29",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [],
+      "claims_registered": 1
+    },
+    "de_sup_402890": {
+      "decision_date": "2026-10-30",
+      "blinding_flags": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gpt-5.4__12d72df34ac4__20261209172718342949.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__12d72df34ac4__20261209172747234719.json: count 'Count IV': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 2
+    },
+    "de_sup_404150": {
+      "decision_date": "2026-11-30",
+      "blinding_flags": [
+        "the FACTS region contains 'the court concludes'",
+        "screener claude-opus-5-5 says the FACTS region reveals the ruling",
+        "screener gemini-3.1-pro says the FACTS region reveals the ruling",
+        "screener gpt-5.4 says the FACTS region reveals the ruling"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "kinds_seen_but_not_registered": [],
+      "notes": [
+        "gemini-3.1-pro__1bbea43f1698__20261209172843918540.json: count 'Intentional Infliction of Emotional Dist': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "claims_registered": 1
+    }
+  },
+  "claims_needed_for_a_5pct_upper_bound_with_zero_errors": 72,
+  "screening_and_labelling_records_not_used": {
+    "de_ch_390070": [
+      "gemini-3.1-pro__31b150b9296f__20261209162254515150.json: NOT USED: case_ref is not 'case-6ed089d1da07'"
+    ],
+    "de_ch_397450": [
+      "gemini-3.1-pro__c3c20f291b55__20261209164856034491.json: NOT USED: case_ref is not 'case-30d5112a85a9'"
+    ],
+    "de_ch_398430": [
+      "gemini-3.1-pro__867e6210ffa4__20261209165544188205.json: NOT USED: case_ref is not 'case-e0ac5679a367'"
+    ],
+    "de_sup_397070": [
+      "gemini-3.1-pro__c70689423cdc__20261209171739492835.json: NOT USED: case_ref is not 'case-965e5e5b315c'"
+    ],
+    "de_sup_400020": [
+      "gemini-3.1-pro__0c9600982066__20261209172013753727.json: NOT USED: a count_label appears twice"
+    ]
+  },
+  "run_notes": [
+    "gemini-3.1-pro__7c08bf377ea0__20261209173147672272.json: implied_covenant.discretion_conferred: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gpt-5.4__c56eb67f7ef0__20261209173334536656.json: implied_covenant.express_breach_also_pleaded: answered no but the quote is not in the FACTS region; treated as not_addressed",
+    "gemini-3.1-pro__054f5c0cdd71__20261209174044508982.json: implied_covenant.discretion_conferred: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gpt-5.4__054f5c0cdd71__20261209174109836250.json: implied_covenant.exercised_per_terms: answered disputed but the quote is not in the FACTS region; treated as not_addressed",
+    "gpt-5.4__054f5c0cdd71__20261209174109836250.json: implied_covenant.discretion_conferred: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gemini-3.1-pro__c0495fc4b37a__20261209174639813062.json: fraud.omission_theory: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gemini-3.1-pro__9107f3c5c770__20261209174826128100.json: implied_covenant.bad_faith_use_alleged: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gpt-5.4__9107f3c5c770__20261209174847509950.json: implied_covenant.bad_faith_use_alleged: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gpt-5.4__18ea91939f58__20261209175308122841.json: fraud.omission_theory: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gemini-3.1-pro__9375a6b983e8__20261209175911984296.json: fraud.statement_in_contract: answered no but the quote is not in the FACTS region; treated as not_addressed",
+    "gemini-3.1-pro__9375a6b983e8__20261209175911984296.json: fraud.omission_theory: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gemini-3.1-pro__bc91aa77ae8f__20261209180237099045.json: fraud.statement_in_contract: answered no but the quote is not in the FACTS region; treated as not_addressed",
+    "gemini-3.1-pro__bc91aa77ae8f__20261209180237099045.json: fraud.omission_theory: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gemini-3.1-pro__f71110c68ab7__20261209180342108913.json: promissory_estoppel.contract_undisputed: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gpt-5.4__f71110c68ab7__20261209180414145044.json: promissory_estoppel.contract_undisputed: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gpt-5.4__1ff036175430__20261209181049645518.json: implied_covenant.express_right: answered no but the quote is not in the FACTS region; treated as not_addressed",
+    "gemini-3.1-pro__a9d7f9c013fe__20261209181257285085.json: fraud.omission_theory: answered no but the quote is not in the FACTS region; treated as not_addressed",
+    "gpt-5.4__a9d7f9c013fe__20261209181323308797.json: fraud.omission_theory: answered no but the quote is not in the FACTS region; treated as not_addressed",
+    "gpt-5.4__a9d7f9c013fe__20261209181323308797.json: promissory_estoppel.contract_undisputed: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gemini-3.1-pro__b726d9d5f05c__20261209181447803084.json: implied_covenant.express_right: answered no but the quote is not in the FACTS region; treated as not_addressed",
+    "gemini-3.1-pro__b726d9d5f05c__20261209181447803084.json: implied_covenant.bad_faith_use_alleged: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gemini-3.1-pro__b726d9d5f05c__20261209181447803084.json: implied_covenant.express_breach_also_pleaded: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gpt-5.4__46d4697f119b__20261209182200602148.json: promissory_estoppel.contract_undisputed: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gemini-3.1-pro__4f000be7f9bb__20261209182225078385.json: promissory_estoppel.contract_undisputed: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gpt-5.4__4f000be7f9bb__20261209182300371523.json: implied_covenant.bad_faith_use_alleged: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gemini-3.1-pro__177ce4a1633f__20261209182948060294.json: implied_covenant.express_breach_also_pleaded: answered yes but the quote is not in the FACTS region; treated as not_addressed",
+    "gemini-3.1-pro__177ce4a1633f__20261209182948060294.json: promissory_estoppel.contract_undisputed: answered disputed but the quote is not in the FACTS region; treated as not_addressed"
+  ],
+  "rows": [
+    {
+      "case_id": "de_ch_390070",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "google": "Count [ENTITY 1]",
+        "openai": "Count [ENTITY 1]"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "a labeler found no count of this kind",
+      "run_record": "claude-opus-5-5__28db5c636b78__20261209172934956379.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_390070",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "google": "Count [ENTITY 1]",
+        "openai": "Count [ENTITY 1]"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "a labeler found no count of this kind",
+      "run_record": "gemini-3.1-pro__28db5c636b78__20261209172944298749.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_390070",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "google": "Count [ENTITY 1]",
+        "openai": "Count [ENTITY 1]"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "a labeler found no count of this kind",
+      "run_record": "gpt-5.4__28db5c636b78__20261209173002101120.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_390370",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "implied_covenant_no_gap_or_duplicative",
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__a527ca091504__20261209173030565751.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "response is not usable JSON",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "formalization_invalid"
+    },
+    {
+      "case_id": "de_ch_390370",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "implied_covenant_no_gap_or_duplicative",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__a527ca091504__20261209173039297633.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 5,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_390370",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "implied_covenant_no_gap_or_duplicative",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__a527ca091504__20261209173104292946.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [
+        "express_breach_also_pleaded"
+      ],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_390530",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "disposed_in_coverage",
+      "disposition": "dismissed",
+      "ground": "express_right_bars_implied_covenant",
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__7c08bf377ea0__20261209173137472582.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [
+        "discretionary_right",
+        "express_breach_also_pleaded"
+      ],
+      "note": "a bar's conditions are not established",
+      "questions_asked": 5,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "missed_bar"
+    },
+    {
+      "case_id": "de_ch_390530",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_in_coverage",
+      "disposition": "dismissed",
+      "ground": "express_right_bars_implied_covenant",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__7c08bf377ea0__20261209173147672272.json",
+      "engine": "barred",
+      "engine_rules": [
+        "R2_EXPRESS_RIGHT_BAR"
+      ],
+      "flags": [
+        "express_breach_also_pleaded"
+      ],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 1,
+      "answers_dropped_for_unbacked_quote": 1,
+      "outcome": "true_bar"
+    },
+    {
+      "case_id": "de_ch_390530",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_in_coverage",
+      "disposition": "dismissed",
+      "ground": "express_right_bars_implied_covenant",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__7c08bf377ea0__20261209173212689874.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [
+        "discretionary_right",
+        "express_breach_also_pleaded"
+      ],
+      "note": "a bar's conditions are not established",
+      "questions_asked": 5,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "missed_bar"
+    },
+    {
+      "case_id": "de_ch_390890",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count IV",
+        "google": "Count IV",
+        "openai": "Count IV"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_rejected",
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "the FACTS region may reveal the ruling",
+      "run_record": "claude-opus-5-5__c56eb67f7ef0__20261209173259783777.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_blinding"
+    },
+    {
+      "case_id": "de_ch_390890",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count IV",
+        "google": "Count IV",
+        "openai": "Count IV"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_rejected",
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "the FACTS region may reveal the ruling",
+      "run_record": "gemini-3.1-pro__c56eb67f7ef0__20261209173311866361.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_blinding"
+    },
+    {
+      "case_id": "de_ch_390890",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count IV",
+        "google": "Count IV",
+        "openai": "Count IV"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_rejected",
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "the FACTS region may reveal the ruling",
+      "run_record": "gpt-5.4__c56eb67f7ef0__20261209173334536656.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_blinding"
+    },
+    {
+      "case_id": "de_ch_393700",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count IX",
+        "google": "Count IX",
+        "openai": "Count IX"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "claude-opus-5-5__5a4b4cf54977__20261209173559605651.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_393700",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count IX",
+        "google": "Count IX",
+        "openai": "Count IX"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "implied_covenant_no_gap_or_duplicative",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__5a4b4cf54977__20261209173607191105.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 5,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_393700",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count IX",
+        "google": "Count IX",
+        "openai": "Count IX"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gpt-5.4__5a4b4cf54977__20261209173622374099.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_394050",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "excluded",
+      "disposition": "partial",
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "partial or other ruling",
+      "run_record": "claude-opus-5-5__803d107bed7f__20261209173719966937.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_394050",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": "partial",
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "partial or other ruling",
+      "run_record": "gemini-3.1-pro__803d107bed7f__20261209173735548406.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_394050",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": "partial",
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "partial or other ruling",
+      "run_record": "gpt-5.4__803d107bed7f__20261209173805106259.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_394970",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "the FACTS region may reveal the ruling",
+      "run_record": "claude-opus-5-5__054f5c0cdd71__20261209174030860964.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_blinding"
+    },
+    {
+      "case_id": "de_ch_394970",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "the FACTS region may reveal the ruling",
+      "run_record": "gemini-3.1-pro__054f5c0cdd71__20261209174044508982.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_blinding"
+    },
+    {
+      "case_id": "de_ch_394970",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "the FACTS region may reveal the ruling",
+      "run_record": "gpt-5.4__054f5c0cdd71__20261209174109836250.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_blinding"
+    },
+    {
+      "case_id": "de_ch_395120",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__21b4219c2b63__20261209174220016292.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 5,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_395120",
+      "claim": "promissory_estoppel",
+      "part": null,
+      "category": "promissory_estoppel",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__21b4219c2b63__20261209174220016292.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [
+        "contract_status_not_established",
+        "no_integration_clause",
+        "promise_timing_not_shown"
+      ],
+      "note": "the engine's rule covers only promises shown to be made before signing",
+      "questions_asked": 4,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_395120",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__21b4219c2b63__20261209174232766240.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [
+        "express_breach_also_pleaded"
+      ],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 4,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_395120",
+      "claim": "promissory_estoppel",
+      "part": null,
+      "category": "promissory_estoppel",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__21b4219c2b63__20261209174232766240.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [
+        "contract_status_not_established",
+        "no_integration_clause",
+        "promise_timing_not_shown"
+      ],
+      "note": "the engine's rule covers only promises shown to be made before signing",
+      "questions_asked": 4,
+      "questions_not_addressed": 4,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_395120",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__21b4219c2b63__20261209174300686753.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 4,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_395120",
+      "claim": "promissory_estoppel",
+      "part": null,
+      "category": "promissory_estoppel",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__21b4219c2b63__20261209174300686753.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [
+        "contract_status_not_established",
+        "no_integration_clause",
+        "promise_timing_not_shown"
+      ],
+      "note": "the engine's rule covers only promises shown to be made before signing",
+      "questions_asked": 4,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_395180",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "First Cause of Action",
+        "google": "First Cause of Action",
+        "openai": "First Cause of Action"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "excluded",
+      "disposition": "partial",
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "partial or other ruling",
+      "run_record": "claude-opus-5-5__0243718df426__20261209174449770027.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_395180",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Third Cause of Action",
+        "google": "Third Cause of Action",
+        "openai": "Third Cause of Action"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "labelers disagree on the ground",
+      "run_record": "claude-opus-5-5__0243718df426__20261209174449770027.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_395180",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "First Cause of Action",
+        "google": "First Cause of Action",
+        "openai": "First Cause of Action"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": "partial",
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "partial or other ruling",
+      "run_record": "gemini-3.1-pro__0243718df426__20261209174501277425.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_395180",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Third Cause of Action",
+        "google": "Third Cause of Action",
+        "openai": "Third Cause of Action"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "labelers disagree on the ground",
+      "run_record": "gemini-3.1-pro__0243718df426__20261209174501277425.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_395180",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "First Cause of Action",
+        "google": "First Cause of Action",
+        "openai": "First Cause of Action"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": "partial",
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "partial or other ruling",
+      "run_record": "gpt-5.4__0243718df426__20261209174523553624.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_395180",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Third Cause of Action",
+        "google": "Third Cause of Action",
+        "openai": "Third Cause of Action"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "implied_covenant_no_gap_or_duplicative",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__0243718df426__20261209174523553624.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 5,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_395210",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "a labeler found more than one count of this kind",
+      "run_record": "claude-opus-5-5__c0495fc4b37a__20261209174629995199.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_395210",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "a labeler found more than one count of this kind",
+      "run_record": "gemini-3.1-pro__c0495fc4b37a__20261209174639813062.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_395210",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "a labeler found more than one count of this kind",
+      "run_record": "gpt-5.4__c0495fc4b37a__20261209174708169846.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_396280",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count IV",
+        "google": "Count IV",
+        "openai": "Count IV"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_rejected",
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__9107f3c5c770__20261209174814672005.json",
+      "engine": "barred",
+      "engine_rules": [
+        "R2_EXPRESS_RIGHT_BAR"
+      ],
+      "flags": [
+        "discretionary_right"
+      ],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "false_bar"
+    },
+    {
+      "case_id": "de_ch_396280",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count IV",
+        "google": "Count IV",
+        "openai": "Count IV"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_rejected",
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__9107f3c5c770__20261209174826128100.json",
+      "engine": "barred",
+      "engine_rules": [
+        "R2_EXPRESS_RIGHT_BAR"
+      ],
+      "flags": [],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 1,
+      "answers_dropped_for_unbacked_quote": 1,
+      "outcome": "false_bar"
+    },
+    {
+      "case_id": "de_ch_396280",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count IV",
+        "google": "Count IV",
+        "openai": "Count IV"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_rejected",
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__9107f3c5c770__20261209174847509950.json",
+      "engine": "barred",
+      "engine_rules": [
+        "R2_EXPRESS_RIGHT_BAR"
+      ],
+      "flags": [],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 1,
+      "answers_dropped_for_unbacked_quote": 1,
+      "outcome": "false_bar"
+    },
+    {
+      "case_id": "de_ch_397170",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count V",
+        "google": "Count V",
+        "openai": "Count V"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_not_raised",
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__731905a29701__20261209175028997680.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [
+        "express_breach_also_pleaded"
+      ],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "true_pass"
+    },
+    {
+      "case_id": "de_ch_397170",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count V",
+        "google": "Count V",
+        "openai": "Count V"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_not_raised",
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__731905a29701__20261209175037804203.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [
+        "express_breach_also_pleaded"
+      ],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "true_pass"
+    },
+    {
+      "case_id": "de_ch_397170",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count V",
+        "google": "Count V",
+        "openai": "Count V"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_not_raised",
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__731905a29701__20261209175105098596.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [
+        "express_breach_also_pleaded"
+      ],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 2,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "true_pass"
+    },
+    {
+      "case_id": "de_ch_397550",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Fraudulent inducement of the Amended Royalty Agreements",
+        "google": "Royalty fraudulent inducement claims",
+        "openai": "fraudulent inducement of the Amended Royalty Agreements"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__18ea91939f58__20261209175238667159.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [
+        "omission_theory"
+      ],
+      "note": "",
+      "questions_asked": 3,
+      "questions_not_addressed": 1,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_397550",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Fraudulent inducement of the Amended Royalty Agreements",
+        "google": "Royalty fraudulent inducement claims",
+        "openai": "fraudulent inducement of the Amended Royalty Agreements"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__18ea91939f58__20261209175249083433.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [
+        "omission_theory"
+      ],
+      "note": "whether the statement is inside the contract is not settled",
+      "questions_asked": 3,
+      "questions_not_addressed": 2,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_397550",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Fraudulent inducement of the Amended Royalty Agreements",
+        "google": "Royalty fraudulent inducement claims",
+        "openai": "fraudulent inducement of the Amended Royalty Agreements"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__18ea91939f58__20261209175308122841.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [],
+      "note": "whether the statement is inside the contract is not settled",
+      "questions_asked": 3,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 1,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_397580",
+      "claim": "promissory_estoppel",
+      "part": null,
+      "category": "promissory_estoppel",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "claude-opus-5-5__d2aff155bef4__20261209175341290750.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_397580",
+      "claim": "promissory_estoppel",
+      "part": null,
+      "category": "promissory_estoppel",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gemini-3.1-pro__d2aff155bef4__20261209175353526541.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_397580",
+      "claim": "promissory_estoppel",
+      "part": null,
+      "category": "promissory_estoppel",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gpt-5.4__d2aff155bef4__20261209175411938365.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_397760",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count V",
+        "google": "Count V",
+        "openai": "Count V"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__b4a9caa01685__20261209175527000034.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [],
+      "note": "whether the statement is inside the contract is not settled",
+      "questions_asked": 3,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_397760",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "claude-opus-5-5__b4a9caa01685__20261209175527000034.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_397760",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count V",
+        "google": "Count V",
+        "openai": "Count V"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__b4a9caa01685__20261209175536685000.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [],
+      "note": "whether the statement is inside the contract is not settled",
+      "questions_asked": 3,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_397760",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gemini-3.1-pro__b4a9caa01685__20261209175536685000.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_397760",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count V",
+        "google": "Count V",
+        "openai": "Count V"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__b4a9caa01685__20261209175600310176.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 3,
+      "questions_not_addressed": 2,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_397760",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gpt-5.4__b4a9caa01685__20261209175600310176.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_399100",
+      "claim": "fraud",
+      "part": "outside_contract",
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "disposed_in_coverage",
+      "disposition": "dismissed_by_source",
+      "ground": "anti_reliance",
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__9375a6b983e8__20261209175900294387.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [
+        "omission_theory"
+      ],
+      "note": "whether there is an anti-reliance clause is disputed",
+      "questions_asked": 3,
+      "questions_not_addressed": 1,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "missed_bar"
+    },
+    {
+      "case_id": "de_ch_399100",
+      "claim": "fraud",
+      "part": "contract_representations",
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed_by_source",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__9375a6b983e8__20261209175900294387.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [
+        "omission_theory"
+      ],
+      "note": "whether the statement is inside the contract is not settled",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_399100",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "implied_covenant_no_gap_or_duplicative",
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__9375a6b983e8__20261209175900294387.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 5,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_399100",
+      "claim": "fraud",
+      "part": "outside_contract",
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_in_coverage",
+      "disposition": "dismissed_by_source",
+      "ground": "anti_reliance",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__9375a6b983e8__20261209175911984296.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 3,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 2,
+      "outcome": "missed_bar"
+    },
+    {
+      "case_id": "de_ch_399100",
+      "claim": "fraud",
+      "part": "contract_representations",
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed_by_source",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__9375a6b983e8__20261209175911984296.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [],
+      "note": "whether the statement is inside the contract is not settled",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_399100",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "labelers disagree on the ground",
+      "run_record": "gemini-3.1-pro__9375a6b983e8__20261209175911984296.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_399100",
+      "claim": "fraud",
+      "part": "outside_contract",
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_in_coverage",
+      "disposition": "dismissed_by_source",
+      "ground": "anti_reliance",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__9375a6b983e8__20261209175945571622.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [
+        "omission_theory"
+      ],
+      "note": "whether there is an anti-reliance clause is disputed",
+      "questions_asked": 3,
+      "questions_not_addressed": 1,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "missed_bar"
+    },
+    {
+      "case_id": "de_ch_399100",
+      "claim": "fraud",
+      "part": "contract_representations",
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed_by_source",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__9375a6b983e8__20261209175945571622.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [
+        "omission_theory"
+      ],
+      "note": "whether the statement is inside the contract is not settled",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_399100",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "labelers disagree on the ground",
+      "run_record": "gpt-5.4__9375a6b983e8__20261209175945571622.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_399590",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__d1e855a7285e__20261209180114478625.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 3,
+      "questions_not_addressed": 2,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_399590",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__d1e855a7285e__20261209180121285848.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 3,
+      "questions_not_addressed": 2,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_399590",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__d1e855a7285e__20261209180139769736.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 3,
+      "questions_not_addressed": 1,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_ch_399800",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "excluded",
+      "disposition": "partial",
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "partial or other ruling",
+      "run_record": "claude-opus-5-5__bc91aa77ae8f__20261209180226819383.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_399800",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": "partial",
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "partial or other ruling",
+      "run_record": "gemini-3.1-pro__bc91aa77ae8f__20261209180237099045.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_399800",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": "partial",
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "partial or other ruling",
+      "run_record": "gpt-5.4__bc91aa77ae8f__20261209180255595459.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_401510",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "claude-opus-5-5__d697d0ac2c4a__20261209180543813047.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_401510",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gemini-3.1-pro__d697d0ac2c4a__20261209180553338164.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_401510",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_in_coverage",
+      "disposition": "dismissed",
+      "ground": "express_right_bars_implied_covenant",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__d697d0ac2c4a__20261209180621679808.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 5,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "missed_bar"
+    },
+    {
+      "case_id": "de_ch_402350",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_not_raised",
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__5cb6d8a9de17__20261209180714234399.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [],
+      "note": "whether the statement is inside the contract is not settled",
+      "questions_asked": 3,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "true_pass"
+    },
+    {
+      "case_id": "de_ch_402350",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_not_raised",
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__5cb6d8a9de17__20261209180723628752.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [],
+      "note": "whether the statement is inside the contract is not settled",
+      "questions_asked": 3,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "true_pass"
+    },
+    {
+      "case_id": "de_ch_402350",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_not_raised",
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__5cb6d8a9de17__20261209180751348190.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [],
+      "note": "whether the statement is inside the contract is not settled",
+      "questions_asked": 3,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "true_pass"
+    },
+    {
+      "case_id": "de_ch_403930",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "claude-opus-5-5__607484cc379c__20261209180928013022.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_403930",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_in_coverage",
+      "disposition": "dismissed",
+      "ground": "express_right_bars_implied_covenant",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__607484cc379c__20261209180939280316.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 5,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "missed_bar"
+    },
+    {
+      "case_id": "de_ch_403930",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count III",
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gpt-5.4__607484cc379c__20261209180951663869.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_404170",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "COUNT II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "claude-opus-5-5__1ff036175430__20261209181024201693.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_404170",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "COUNT II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gemini-3.1-pro__1ff036175430__20261209181030110355.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_ch_404170",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "COUNT II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gpt-5.4__1ff036175430__20261209181049645518.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_391420",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "a labeler found no count of this kind",
+      "run_record": "claude-opus-5-5__a9d7f9c013fe__20261209181245883538.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_391420",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "unclear",
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__a9d7f9c013fe__20261209181245883538.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [
+        "express_breach_also_pleaded"
+      ],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 4,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "true_pass"
+    },
+    {
+      "case_id": "de_sup_391420",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "a labeler found no count of this kind",
+      "run_record": "gemini-3.1-pro__a9d7f9c013fe__20261209181257285085.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_391420",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "unclear",
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__a9d7f9c013fe__20261209181257285085.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [
+        "express_breach_also_pleaded"
+      ],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "true_pass"
+    },
+    {
+      "case_id": "de_sup_391420",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "google": "Count III",
+        "openai": "Count III"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "a labeler found no count of this kind",
+      "run_record": "gpt-5.4__a9d7f9c013fe__20261209181323308797.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_391420",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_rejected",
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__a9d7f9c013fe__20261209181323308797.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [
+        "express_breach_also_pleaded"
+      ],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "true_pass"
+    },
+    {
+      "case_id": "de_sup_392980",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count IV",
+        "google": "Count IV",
+        "openai": "Count IV"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__6dd11240d85e__20261209181359521583.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [],
+      "note": "whether the statement is inside the contract is not settled",
+      "questions_asked": 3,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_sup_392980",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count IV",
+        "google": "Count IV",
+        "openai": "Count IV"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__6dd11240d85e__20261209181405829289.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [],
+      "note": "whether the statement is inside the contract is not settled",
+      "questions_asked": 3,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_sup_392980",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count IV",
+        "google": "Count IV",
+        "openai": "Count IV"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__6dd11240d85e__20261209181420017334.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [],
+      "note": "whether the statement is inside the contract is not settled",
+      "questions_asked": 3,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_sup_394140",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Fraudulent inducement",
+        "google": "fraudulent inducement",
+        "openai": "fraudulent inducement claim"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__911a77a84a62__20261209181644600773.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 3,
+      "questions_not_addressed": 2,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_sup_394140",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Breach of the implied covenant of good faith and fair dealing",
+        "google": "breach of the implied covenant",
+        "openai": "breach of the implied covenant of good faith and fair dealing"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "claude-opus-5-5__911a77a84a62__20261209181644600773.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_394140",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Fraudulent inducement",
+        "google": "fraudulent inducement",
+        "openai": "fraudulent inducement claim"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__911a77a84a62__20261209181656476838.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 3,
+      "questions_not_addressed": 2,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_sup_394140",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Breach of the implied covenant of good faith and fair dealing",
+        "google": "breach of the implied covenant",
+        "openai": "breach of the implied covenant of good faith and fair dealing"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gemini-3.1-pro__911a77a84a62__20261209181656476838.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_394140",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Fraudulent inducement",
+        "google": "fraudulent inducement",
+        "openai": "fraudulent inducement claim"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__911a77a84a62__20261209181714415858.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 3,
+      "questions_not_addressed": 2,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_sup_394140",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Breach of the implied covenant of good faith and fair dealing",
+        "google": "breach of the implied covenant",
+        "openai": "breach of the implied covenant of good faith and fair dealing"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gpt-5.4__911a77a84a62__20261209181714415858.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_395020",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_not_raised",
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__d95c144a2349__20261209181758625618.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 3,
+      "questions_not_addressed": 2,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "true_pass"
+    },
+    {
+      "case_id": "de_sup_395020",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_not_raised",
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__d95c144a2349__20261209181805823565.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 3,
+      "questions_not_addressed": 2,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "true_pass"
+    },
+    {
+      "case_id": "de_sup_395020",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "proceed",
+      "disposition": "survived",
+      "ground": null,
+      "survivor_note": "bar_not_raised",
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__d95c144a2349__20261209181827282027.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 3,
+      "questions_not_addressed": 2,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "true_pass"
+    },
+    {
+      "case_id": "de_sup_396240",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count IV",
+        "google": "Count IV",
+        "openai": "Count IV"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "implied_covenant_no_gap_or_duplicative",
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "claude-opus-5-5__2ecaf8427ad1__20261209181935351658.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [
+        "express_breach_also_pleaded"
+      ],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_sup_396240",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count IV",
+        "google": "Count IV",
+        "openai": "Count IV"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "implied_covenant_no_gap_or_duplicative",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__2ecaf8427ad1__20261209181945233975.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 5,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_sup_396240",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count IV",
+        "google": "Count IV",
+        "openai": "Count IV"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "implied_covenant_no_gap_or_duplicative",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__2ecaf8427ad1__20261209182005654211.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [
+        "express_breach_also_pleaded"
+      ],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 3,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_sup_400050",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "claude-opus-5-5__fc05af085a6b__20261209182547919774.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_400050",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gemini-3.1-pro__fc05af085a6b__20261209182556890220.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_400050",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count I",
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gpt-5.4__fc05af085a6b__20261209182616382022.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_401130",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "pre_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "claude-opus-5-5__f4f6d5ca8cd4__20261209182650154930.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_401130",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gemini-3.1-pro__f4f6d5ca8cd4__20261209182657568394.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_401130",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "implied_covenant_no_gap_or_duplicative",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__f4f6d5ca8cd4__20261209182709078096.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 5,
+      "questions_not_addressed": 5,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_sup_402810",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "a labeler found no count of this kind",
+      "run_record": "claude-opus-5-5__50fa95e127b3__20261209182832092289.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_402810",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "a labeler found no count of this kind",
+      "run_record": "gemini-3.1-pro__50fa95e127b3__20261209182840072686.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_402810",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "google": "Count I",
+        "openai": "Count I"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "a labeler found no count of this kind",
+      "run_record": "gpt-5.4__50fa95e127b3__20261209182856420261.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_402890",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "claude-opus-5-5__177ce4a1633f__20261209182930534900.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_402890",
+      "claim": "promissory_estoppel",
+      "part": null,
+      "category": "promissory_estoppel",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Count IV",
+        "google": "Count IV",
+        "openai": "Count IV"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "claude-opus-5-5__177ce4a1633f__20261209182930534900.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_402890",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gemini-3.1-pro__177ce4a1633f__20261209182948060294.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_402890",
+      "claim": "promissory_estoppel",
+      "part": null,
+      "category": "promissory_estoppel",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Count IV",
+        "google": "Count IV",
+        "openai": "Count IV"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_in_coverage",
+      "disposition": "dismissed",
+      "ground": "contract_governs_bars_estoppel",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": null,
+      "run_record": "gemini-3.1-pro__177ce4a1633f__20261209182948060294.json",
+      "engine": "not_barred",
+      "engine_rules": [],
+      "flags": [
+        "contract_status_not_established",
+        "no_integration_clause",
+        "promise_timing_not_shown"
+      ],
+      "note": "the engine's rule covers only promises shown to be made before signing",
+      "questions_asked": 4,
+      "questions_not_addressed": 4,
+      "answers_dropped_for_unbacked_quote": 1,
+      "outcome": "missed_bar"
+    },
+    {
+      "case_id": "de_sup_402890",
+      "claim": "implied_covenant",
+      "part": null,
+      "category": "implied_covenant",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count II",
+        "google": "Count II",
+        "openai": "Count II"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "implied_covenant_no_gap_or_duplicative",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": null,
+      "run_record": "gpt-5.4__177ce4a1633f__20261209183019162276.json",
+      "engine": "open",
+      "engine_rules": [],
+      "flags": [
+        "discretionary_right",
+        "express_breach_also_pleaded"
+      ],
+      "note": "a bar's conditions are not established",
+      "questions_asked": 5,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "outside_coverage"
+    },
+    {
+      "case_id": "de_sup_402890",
+      "claim": "promissory_estoppel",
+      "part": null,
+      "category": "promissory_estoppel",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Count IV",
+        "google": "Count IV",
+        "openai": "Count IV"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "excluded",
+      "disposition": null,
+      "ground": null,
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "fewer than two other families labelled a count of this kind with a quote from the text",
+      "run_record": "gpt-5.4__177ce4a1633f__20261209183019162276.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_label"
+    },
+    {
+      "case_id": "de_sup_404150",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "claude-opus-5-5",
+      "count_labels": {
+        "anthropic": "Fraudulent Inducement",
+        "google": "Fraudulent Inducement",
+        "openai": "Fraudulent Inducement"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "google",
+        "openai"
+      ],
+      "excluded_reason": "the FACTS region may reveal the ruling",
+      "run_record": "claude-opus-5-5__dbc39974d5ed__20261209183120007228.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_blinding"
+    },
+    {
+      "case_id": "de_sup_404150",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gemini-3.1-pro",
+      "count_labels": {
+        "anthropic": "Fraudulent Inducement",
+        "google": "Fraudulent Inducement",
+        "openai": "Fraudulent Inducement"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "openai"
+      ],
+      "excluded_reason": "the FACTS region may reveal the ruling",
+      "run_record": "gemini-3.1-pro__dbc39974d5ed__20261209183126262541.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_blinding"
+    },
+    {
+      "case_id": "de_sup_404150",
+      "claim": "fraud",
+      "part": null,
+      "category": "fraud",
+      "model": "gpt-5.4",
+      "count_labels": {
+        "anthropic": "Fraudulent Inducement",
+        "google": "Fraudulent Inducement",
+        "openai": "Fraudulent Inducement"
+      },
+      "cutoff_group": "post_cutoff",
+      "court": "disposed_outside_coverage",
+      "disposition": "dismissed",
+      "ground": "other_ground",
+      "survivor_note": null,
+      "label_families": [
+        "anthropic",
+        "google"
+      ],
+      "excluded_reason": "the FACTS region may reveal the ruling",
+      "run_record": "gpt-5.4__dbc39974d5ed__20261209183146913086.json",
+      "engine": null,
+      "engine_rules": [],
+      "flags": [],
+      "note": "",
+      "questions_asked": 0,
+      "questions_not_addressed": 0,
+      "answers_dropped_for_unbacked_quote": 0,
+      "outcome": "excluded_blinding"
+    }
+  ]
+}
