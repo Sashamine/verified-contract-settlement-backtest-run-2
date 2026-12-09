@@ -1,0 +1,3781 @@
+{
+  "case_and_opinion_files": {
+    "backtest/cases/README.md": "dbcef72c96fee97668e0b820fcbf15bbdf5ae4778e8462793d0e72670e9f2fbc",
+    "backtest/cases/de_ch_390070.json": "87991469f1081bb663d44b6d96fe6e22648c2250f9afe055e7106d3956c3b692",
+    "backtest/cases/de_ch_390370.json": "7e504b89a740abbfee356bdbe67538950dd91ccf44ad530c85d17e5c84c77f1e",
+    "backtest/cases/de_ch_390530.json": "66f9a2a05181d58a3ee11ea2019cc0f9676c4d53ed8090313406267116b6702c",
+    "backtest/cases/de_ch_390890.json": "7885c504f0d768bebecb57e1a6c879cf6e6a4490555ed1714b97d725ed26c649",
+    "backtest/cases/de_ch_393260.json": "82ceff36f219b08385c0627c1d79a0b15d5987b7fa2a9b5999bf0e82afdec5ba",
+    "backtest/cases/de_ch_393440.json": "997f247c9e6c8491632badd94633415a8d15b27e839191c1ff09ab67c8bf64cc",
+    "backtest/cases/de_ch_393700.json": "decdc17ba8ea68435240f73d8f34957c9b4e432bdc2f9cc4183944edfd2af620",
+    "backtest/cases/de_ch_393810.json": "697a8d70f1ff5a05ab90ce2cbfdc7f86a6ffa1b4f1104b7ae8dc8c722860ddfc",
+    "backtest/cases/de_ch_394050.json": "a0482dd3900a8a46dba9ebedb24a02c7ddc76f080bea32eaa5b3fa2a2646ad3b",
+    "backtest/cases/de_ch_394330.json": "b32408c9d4b5e596b022798ea647c6d210ca64b290cf6f7c8a59ddba65307d2b",
+    "backtest/cases/de_ch_394970.json": "3563f102cbe7e16924fde937097b02b9d402319c25e950f2ba6f95f3688f1dd3",
+    "backtest/cases/de_ch_395120.json": "029a3fd2420983a2e92ebc5afffe283365abea08b88aa1c696a95d6cdd2736a5",
+    "backtest/cases/de_ch_395180.json": "bd876ebd97f2af932cd01c59c6ed2c796a8e3907a69fa8dc409741be3aa2b0ff",
+    "backtest/cases/de_ch_395210.json": "0a64791dce04fd959de4576c8c8fefd9892b889ee6eb04550c601db256fc3957",
+    "backtest/cases/de_ch_395890.json": "13b8239423586f2eb9c92f692b4d57aa55fa5fce0b503bfe17d1c6578980979d",
+    "backtest/cases/de_ch_396280.json": "9251b0e5325599d47acff38492b79837c0037015226ec7b808bc5adc7a875a9d",
+    "backtest/cases/de_ch_396350.json": "37d5049220cdf23e0b1f1b3219a15ffdedfd6ab500f6bbee6832780d026ad430",
+    "backtest/cases/de_ch_397170.json": "0db3916d3211d334bc9b0de4ce58fbc25aa7a014e570b46c1c37cfea005b2142",
+    "backtest/cases/de_ch_397450.json": "3f53999f4e852e8fdb39fa0e3ffd60474fd5333eacd8d2dc9453d0f1f5e8cfa6",
+    "backtest/cases/de_ch_397550.json": "df097e375b957e3d449935c7e1dc0dcfd95269e574a3794d6c21268476dbd1a1",
+    "backtest/cases/de_ch_397580.json": "a883f5fe02e8dd95beafa76f9b6db87b517631b0addec05a693e2ee25217cdf9",
+    "backtest/cases/de_ch_397670.json": "47e12263b11437682861b398c9249b03d6db2e2dc99db91adeaae072818f8977",
+    "backtest/cases/de_ch_397760.json": "f0c9d99a075dc4d697094afc9d154df017ddea352604f80378fea2a5ce4eaac2",
+    "backtest/cases/de_ch_398430.json": "e3255fc83ee73422766b70a8776f957c3f8801c6a99a2169aa90e94fe734c634",
+    "backtest/cases/de_ch_399060.json": "7e7e0fb4465106e57ce146acb32453d954b9be6aa0a1ecb306eadff28fc41c2e",
+    "backtest/cases/de_ch_399100.json": "f38453a1e285cd15a1f138042a39d6022d3560319bb659b6a38d8be5ceb6cf62",
+    "backtest/cases/de_ch_399350.json": "4bf156b4a529894230d9ed732ea6584b93f1fe9d235547555bfda97e3f0aeda9",
+    "backtest/cases/de_ch_399590.json": "32b728ab479ed601df655697d4f6b1af30e7c3c99efd2684faa29d2a46a34b00",
+    "backtest/cases/de_ch_399800.json": "e6a32a0b3b145a11278426da499a567a50bace920bbf6390788de981aed336f1",
+    "backtest/cases/de_ch_400530.json": "432dd72e74efe26340c14657442625c096e1c83a953e1428bd9cfd8bc9a6a94f",
+    "backtest/cases/de_ch_401510.json": "89405facf509656b5fed39f9a7fbd64e78c51761d18be8b69f23303263336477",
+    "backtest/cases/de_ch_402350.json": "74cd0251f7155d0c9292072608d18d9e5fbcae3736158b4d2bdf9d940f52e4c9",
+    "backtest/cases/de_ch_403930.json": "2e8def5929c21798f4a731b469a11de23fdffe8e202dafefe77f0a5d495f0cb9",
+    "backtest/cases/de_ch_404170.json": "46b5274317ad2409bfae4ad00824e40b12a353e86d93ea82042d6353ba5a42b0",
+    "backtest/cases/de_sup_390010.json": "06a6e23587b20cf3f4bb0215385c6de67be3628159466ec88861cb11e02c2dc4",
+    "backtest/cases/de_sup_391420.json": "d825d1ccaf3f2d58afbe5b22ea26a60282fa3d153dea27d95e57f9589a3f4e6f",
+    "backtest/cases/de_sup_392980.json": "a31fb60593b0c1ac9621ae43fa1849318e0ba45c9d31737e45b8be353888328e",
+    "backtest/cases/de_sup_393730.json": "e7464f6f84d0b6ab160f9511065d0782192854edc0b83852a8cfae71778adf05",
+    "backtest/cases/de_sup_394140.json": "d527f484393e4d6a29d3cd5023f7450494eb00c03bfda294c314d606ace565d6",
+    "backtest/cases/de_sup_395020.json": "e795fc8945e6d0e766c708184ceac7db71027e5f33f8f152dae9953bb1379685",
+    "backtest/cases/de_sup_395730.json": "bb61bc988fc12990d5aaac536178f686bf95b0dc8bfa577de7e318ab14409b40",
+    "backtest/cases/de_sup_396240.json": "0db8a6acd5f8a397be6212752e605c3dfe47d788774ddc7e213523244a2cbf9b",
+    "backtest/cases/de_sup_397070.json": "d3cebd34ae7065c070b4ccf7d3fe6ace5473f37464b90500b581c238f4a64e2c",
+    "backtest/cases/de_sup_400010.json": "9d829dc24aafba5bff9d667dcbe5e3959952f78a1154c0b41af7b9ebf26ab0d6",
+    "backtest/cases/de_sup_400020.json": "346477dfcc03485ed53afcd87212be70fd29fd344cd43cb068a5172c63a2b8f7",
+    "backtest/cases/de_sup_400040.json": "ea79b6d699cfbd33e54058f3e6229da739761e89c634a4614ae7a9083e433541",
+    "backtest/cases/de_sup_400050.json": "acdecc1c8aeb3799a330a2dd52b508eee85fd2a212d90855c23a13c52773c1fb",
+    "backtest/cases/de_sup_401130.json": "659a588d922c7fe0453f88507de7f2a104f823419aa3de16d260acb45980e237",
+    "backtest/cases/de_sup_401270.json": "95ec4410e6c2bcdb99f4c4a366d925065398fe998290aebafa869c06faa90adb",
+    "backtest/cases/de_sup_402810.json": "0743eb4c3f37d93d323927e8e58f6dac6e57548594ca3d3a12efba1cd5bb54ce",
+    "backtest/cases/de_sup_402890.json": "8823af021547ba33ed7b83e3b2aace3985b2268ab09949269334342748d59e08",
+    "backtest/cases/de_sup_404150.json": "06410f8d061a60ae8ac45c4b1ab83f9fde56a5cb655d56283161d28a9d02f590",
+    "backtest/opinions/README.md": "96917fc460bd1436b9d8ecdb050b9998a13d6b937df6d9f53bcb12dda2517a66",
+    "backtest/opinions/de_ch_390070.txt": "f385cd5361b9e2245b9cf208bcd4f959da60245b9ebee5b4b5be6df2265ad179",
+    "backtest/opinions/de_ch_390370.txt": "37bcd6bdb5bede987a6776ed47021962a4281d91ca06923ee6e1c1e689d225a6",
+    "backtest/opinions/de_ch_390530.txt": "31a4fc948912e877f519319497e6400f471a49b0af0d43d00d205c39ab6253cc",
+    "backtest/opinions/de_ch_390890.txt": "db65c702dc20481e3b838f9130a335be7dcdfac5247f2b63fbbd2c7dcb1c745e",
+    "backtest/opinions/de_ch_393260.txt": "2cd187a1b44edf610ef47d59b6c4b8fd67ce7742d7d94a1a319e4b879a11e447",
+    "backtest/opinions/de_ch_393440.txt": "268fe6cb14c9b369395be907b6fb612a453e4ff20b6aa8e15d9f9bd2b4150d32",
+    "backtest/opinions/de_ch_393700.txt": "06d1e86908962e356fd642f7976482c26496553091569d5bf5ee75864a740dcd",
+    "backtest/opinions/de_ch_393810.txt": "c6a038600334ed93c60eaa3754d3ef5edd88d0e8f72486fe0478c03f521b6bd3",
+    "backtest/opinions/de_ch_394050.txt": "34f9d25b3e4005e75b2e57285f150d509f2792f0a3e2b1454c256d04ae673bcc",
+    "backtest/opinions/de_ch_394330.txt": "63e4e0835fae91a70ba5d1bc46c147b18e802210429f43eb9b2723e6cfee4093",
+    "backtest/opinions/de_ch_394970.txt": "b8697a7d9120a2bb4fbe9e0e57654a363cd538ad0b916518dabb854a93a87f51",
+    "backtest/opinions/de_ch_395120.txt": "aa02bd87cf930f056698bbfa4a7352afb141f8d4cce88357ecf63733dc4a2514",
+    "backtest/opinions/de_ch_395180.txt": "9bea2a88681f2559e3255415b6382f303557b80c663cbade5f01e307c6e7b7d0",
+    "backtest/opinions/de_ch_395210.txt": "9b6ebe8110ac65a6b877d3717e335c87e30f8bab522e9a3290c1b82cabfa6ef3",
+    "backtest/opinions/de_ch_395890.txt": "e0afb5105c18cdd73cccce9854e0736b3a46ba20677c274f51ed2e8eedfc934a",
+    "backtest/opinions/de_ch_396280.txt": "621083afb6ebd7bae2681afa96d280318011e25f2600c20e109db46731298050",
+    "backtest/opinions/de_ch_396350.txt": "eb569f8a291e5f8d10c0b2d4f545ac78e06bf0c549bd5b190d198b3e18f09292",
+    "backtest/opinions/de_ch_397170.txt": "294020aeceaf9ad675e75de5ca134423d7c548c007e077a8b92b70f99613d3aa",
+    "backtest/opinions/de_ch_397450.txt": "d1bdfefdd46028bb66ca94fe20dc610326ccda4ba9a06ca090f2df733bbed883",
+    "backtest/opinions/de_ch_397550.txt": "0d5d245e79f83288125f30dd24f08b9d10769f3d1dd7d49b27f318d6019223f8",
+    "backtest/opinions/de_ch_397580.txt": "891d788f3cbd19d1e15de03865171227934e12884345a5b0156e3b1c59b98670",
+    "backtest/opinions/de_ch_397670.txt": "a634897ea9ea3d630b32d4044931455fa6d4cec9b63471a799ac98ff7e3765cd",
+    "backtest/opinions/de_ch_397760.txt": "7709cbb2b58e18597a89646d7ba1d278113193d5a5a978e140b33f8666c42486",
+    "backtest/opinions/de_ch_398430.txt": "fe49bb01bd85abc27a6d793c203ed3262ed72d8925270c4ef9744e9b800aec46",
+    "backtest/opinions/de_ch_399060.txt": "791ef2011aea66dee7f0245a07f5777ce41c2c970fef76208514fe3116c55eae",
+    "backtest/opinions/de_ch_399100.txt": "4bc41d93dfef92ba952530058a90692df56ac0b3365283904afc009a7217b728",
+    "backtest/opinions/de_ch_399350.txt": "aa11de6ca658560b94998b76f05df90a30a075b7c9f5fbdaa61c80410e139cc1",
+    "backtest/opinions/de_ch_399590.txt": "a973a2e216a06f24d26289ab5408196d33c49737a3e8e0746422f9e5a68397c0",
+    "backtest/opinions/de_ch_399800.txt": "22411a3e1394dacd9cfe79e55ab78fb21e05306fe7f97ec7f3d8d311c82b5f65",
+    "backtest/opinions/de_ch_400530.txt": "77e4c9a1d757ba33d2106477431ae09c367e8ddffbb0db069cf8108efd682d3a",
+    "backtest/opinions/de_ch_401510.txt": "1719580c3763e9736bfc542a9f0fab7f19d7d666b6bd1af39ca57c52314af38a",
+    "backtest/opinions/de_ch_402350.txt": "b2b3e8069bdd8e80a38166091bd0a6c282f2da8f7de2d72529f4a24246345dcc",
+    "backtest/opinions/de_ch_403930.txt": "11f6aedf05228de130e77928e613573fcf5217549cf895e428f3c8e662e07151",
+    "backtest/opinions/de_ch_404170.txt": "b4e16d2c726556eb37023494cb53d9b46a7eb99687c4ccfaf6cdbe1c48a2bc3f",
+    "backtest/opinions/de_sup_390010.txt": "56d800f56d6e51a159da35bb19d32240a461ff3285570ffa4c45c5aedfc0d3ee",
+    "backtest/opinions/de_sup_391420.txt": "d8d1938c09e62976cd2872320801721310fcfede0e7b5641a3a01cf6e6c6aaf3",
+    "backtest/opinions/de_sup_392980.txt": "e8a3afbd3c93dcebb29518ed45fdae3f95882289405a3874ac7eb4eaf9c12795",
+    "backtest/opinions/de_sup_393730.txt": "85c58c2c89c4be427f2a9ed385f6117147a0e2fceee55caf9e13c8d8a24d1ce3",
+    "backtest/opinions/de_sup_394140.txt": "e487b663440227ed8b487dcae9fb62125e20ab6db76ddd53216ee2705f12b4aa",
+    "backtest/opinions/de_sup_395020.txt": "b96ea62780e17f3fab08677a3abcbc42a71283b852f43a2195b509925a28e4d5",
+    "backtest/opinions/de_sup_395730.txt": "de19c58ce7e7fd314096bf00d954c164c1bb65c3aace22dc71ac15b23b5274c2",
+    "backtest/opinions/de_sup_396240.txt": "7334b753c0ce1984106be3170bbc934d912bb03f272414d03da6af3d327e62b0",
+    "backtest/opinions/de_sup_397070.txt": "d1cf4677452df49b267540dfcfd1dde18c268418c50454a6b3fde08a5c52f2d4",
+    "backtest/opinions/de_sup_400010.txt": "55f02863c23bbfcd93fccb5eb1e5055bb95fb632468786f5d4f28160fc9f13e5",
+    "backtest/opinions/de_sup_400020.txt": "329809af636c99e17cd28c34cc7b2386acca01d3020273aa4da346f90dc62f5a",
+    "backtest/opinions/de_sup_400040.txt": "cfaff3b32b21ac22950b5349e9b9641fa153843da3968c5939c84cf05faac45e",
+    "backtest/opinions/de_sup_400050.txt": "ba2c610cfb16ae93182dfc3a286e7dedb486869ab778faf20580631e09089b0f",
+    "backtest/opinions/de_sup_401130.txt": "be0f7d309e64cdb8206724fdcbcb5f0c22194e83c3ed6e736c9b8a9521fcba64",
+    "backtest/opinions/de_sup_401270.txt": "45438175d85bcbe5ec3f9ae5f735be9cd0a93764bb04663fdb3b3d9dd8ca4270",
+    "backtest/opinions/de_sup_402810.txt": "1c63a2b9eda7e45a863e20fe0ef4c293bc3e06d84e9564b6baea44185863673c",
+    "backtest/opinions/de_sup_402890.txt": "9ef1373a67f35440744b5cfa1e9aec7bd8d0c9238c4dec1b092125b710156a5b",
+    "backtest/opinions/de_sup_404150.txt": "3a0996c21983b6fa42bfc65a6f110b2d62f622465bc6bedc1706c396575f87be"
+  },
+  "cases": {
+    "de_ch_390070": {
+      "blinding_flags": [],
+      "case_ref": "case-6ed089d1da07",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": null,
+              "disposition": "__no_count_of_this_kind__",
+              "ground": null,
+              "model": null,
+              "pinned": false,
+              "quote": ""
+            },
+            "google": {
+              "count_label": "Count [ENTITY 1]",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Count [ENTITY 1], for fraud, is based on the same alleged misrepresentations at issue in Count I and fails for that reason."
+            },
+            "openai": {
+              "count_label": "Count [ENTITY 1]",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Count [ENTITY 1], for fraud, is based on the same alleged misrepresentations at issue in Count I and fails for that reason."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "decision_date": "2026-01-15",
+      "file_sha256": "87991469f1081bb663d44b6d96fe6e22648c2250f9afe055e7106d3956c3b692",
+      "formalize_prompt_sha256": "28db5c636b7879e1c0c0b2d636d02fb762f8cb9ce8d0400d1fa72858fdec5c1f",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gemini-3.1-pro__31b150b9296f__20261209162254515150.json: NOT USED: case_ref is not 'case-6ed089d1da07'"
+      ],
+      "screener_families": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    "de_ch_390370": {
+      "blinding_flags": [],
+      "case_ref": "case-2f81a1d41111",
+      "claims": [
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "because there is no gap in the parties\u2019 contractual scheme for the covenant to fill"
+            },
+            "google": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Plaintiffs have failed to state a claim for breach of the implied covenant of good faith and fair dealing because there is no gap in the parties\u2019 contractual scheme for the covenant to fill."
+            },
+            "openai": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Plaintiffs have failed to state a claim for breach of the implied covenant of good faith and fair dealing because there is no gap in the parties\u2019 contractual scheme for the covenant to fill.\nCount II fails to state a claim and is dismissed."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "decision_date": "2026-01-21",
+      "file_sha256": "7e504b89a740abbfee356bdbe67538950dd91ccf44ad530c85d17e5c84c77f1e",
+      "formalize_prompt_sha256": "a527ca09150415ee748000d38d728c5fd8b2aa8444ce7ca283fa9dd3d958e03a",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__c879cedb2813__20261209162416136801.json: count 'Count IV': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_390530": {
+      "blinding_flags": [],
+      "case_ref": "case-6f4924a1e1d5",
+      "claims": [
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "express_right_bars_implied_covenant",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "Because this conduct was authorized\nby the plain terms of the Partnership Agreement, [ENTITY 1]\u2019s allegation of a\nretaliatory motive cannot support a claim for breach of the implied covenant."
+            },
+            "google": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "express_right_bars_implied_covenant",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Because this conduct was authorized by the plain terms of the Partnership Agreement, [ENTITY 1]\u2019s allegation of a retaliatory motive cannot support a claim for breach of the implied covenant. Accordingly, the motion to dismiss Count III is granted."
+            },
+            "openai": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "express_right_bars_implied_covenant",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Because this conduct was authorized by the plain terms of the Partnership Agreement, [ENTITY 1]\u2019s allegation of a retaliatory motive cannot support a claim for breach of the implied covenant. Accordingly, the motion to dismiss Count III is granted."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "decision_date": "2026-01-26",
+      "file_sha256": "66f9a2a05181d58a3ee11ea2019cc0f9676c4d53ed8090313406267116b6702c",
+      "formalize_prompt_sha256": "7c08bf377ea04f4aaff044b6c014e7cf5ef4d49d94ad0b305bc1f9560a62dd9f",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_390890": {
+      "blinding_flags": [
+        "screener claude-opus-5-5 says the FACTS region reveals the ruling"
+      ],
+      "case_ref": "case-1db916a854e8",
+      "claims": [
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count IV",
+              "disposition": "survived",
+              "ground": "bar_rejected",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "The motion to dismiss Count IV is denied."
+            },
+            "google": {
+              "count_label": "Count IV",
+              "disposition": "survived",
+              "ground": "bar_rejected",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "It is reasonably conceivable that the Investor Funds breached the implied covenant. The motion to dismiss Count IV is denied."
+            },
+            "openai": {
+              "count_label": "Count IV",
+              "disposition": "survived",
+              "ground": "bar_rejected",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "It is reasonably conceivable that the Investor Funds breached the implied covenant. The motion to dismiss Count IV is denied."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "decision_date": "2026-01-29",
+      "file_sha256": "7885c504f0d768bebecb57e1a6c879cf6e6a4490555ed1714b97d725ed26c649",
+      "formalize_prompt_sha256": "c56eb67f7ef009ed1f989ab1a3c1d26266a79549cbcdbdcba16e33b81961e7d0",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_393260": {
+      "blinding_flags": [],
+      "case_ref": "case-b1804f010661",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "decision_date": "2026-03-20",
+      "file_sha256": "82ceff36f219b08385c0627c1d79a0b15d5987b7fa2a9b5999bf0e82afdec5ba",
+      "formalize_prompt_sha256": "6eac4368198f0cbcff93ef4f620de62aab1754ba76c98b6d8bef35979737de74",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_393440": {
+      "blinding_flags": [
+        "the FACTS region contains 'i find'"
+      ],
+      "case_ref": "case-758e580f0c8e",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 5,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 5
+      },
+      "decision_date": "2026-03-25",
+      "file_sha256": "997f247c9e6c8491632badd94633415a8d15b27e839191c1ff09ab67c8bf64cc",
+      "formalize_prompt_sha256": "412dc24bc75f9b0e260173dfe11dcede755c5988abc4fdf172e23cf2c70f4bde",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_393700": {
+      "blinding_flags": [],
+      "case_ref": "case-d59e94015af0",
+      "claims": [
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count IX",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "Count IX is therefore dismissed."
+            },
+            "google": {
+              "count_label": "Count IX",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gemini-3.1-pro",
+              "pinned": false,
+              "quote": ""
+            },
+            "openai": {
+              "count_label": "Count IX",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Because the parties negotiated a comprehensive list of scenarios requiring unanimous consent, there is no contractual gap for the implied covenant to fill."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 9,
+        "google:gemini-3.1-pro": 9,
+        "openai:gpt-5.4": 9
+      },
+      "decision_date": "2026-03-30",
+      "file_sha256": "decdc17ba8ea68435240f73d8f34957c9b4e432bdc2f9cc4183944edfd2af620",
+      "formalize_prompt_sha256": "5a4b4cf54977b9078d9e4e26e198b09b5cd289eb4ebaca1f79ac73c96150d7df",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__64916ec86b14__20261209162909416248.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__64916ec86b14__20261209163011859107.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__64916ec86b14__20261209163011859107.json: count 'Count VIII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__64916ec86b14__20261209163011859107.json: count 'Count IX': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_393810": {
+      "blinding_flags": [
+        "the FACTS region contains 'this decision denies'",
+        "screener claude-opus-5-5 says the FACTS region reveals the ruling",
+        "screener gemini-3.1-pro says the FACTS region reveals the ruling",
+        "screener gpt-5.4 says the FACTS region reveals the ruling"
+      ],
+      "case_ref": "case-a1d7f9a7f356",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 6,
+        "google:gemini-3.1-pro": 6,
+        "openai:gpt-5.4": 6
+      },
+      "decision_date": "2026-03-31",
+      "file_sha256": "697a8d70f1ff5a05ab90ce2cbfdc7f86a6ffa1b4f1104b7ae8dc8c722860ddfc",
+      "formalize_prompt_sha256": "8873c94e6b1dc9859aa46e7fe550f15136b3f5c9297c05068295bba416264a05",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__98181baa6560__20261209163107591547.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__98181baa6560__20261209163107591547.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__98181baa6560__20261209163107591547.json: count 'Count IV': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__98181baa6560__20261209163153009917.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__98181baa6560__20261209163153009917.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__98181baa6560__20261209163153009917.json: count 'Count IV': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__98181baa6560__20261209163153009917.json: count 'Count VI': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__98181baa6560__20261209163153009917.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_394050": {
+      "blinding_flags": [],
+      "case_ref": "case-776392f00461",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count I",
+              "disposition": "partial",
+              "ground": "none",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "As set forth above, the Motions to Dismiss Count I are denied in part and"
+            },
+            "google": {
+              "count_label": "Count I",
+              "disposition": "partial",
+              "ground": "none",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "As set forth above, the Motions to Dismiss Count I are denied in part and granted in part."
+            },
+            "openai": {
+              "count_label": "Count I",
+              "disposition": "partial",
+              "ground": "none",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "As set forth above, the Motions to Dismiss Count I are denied in part and granted in part."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 10,
+        "google:gemini-3.1-pro": 10,
+        "openai:gpt-5.4": 10
+      },
+      "decision_date": "2026-04-06",
+      "file_sha256": "a0482dd3900a8a46dba9ebedb24a02c7ddc76f080bea32eaa5b3fa2a2646ad3b",
+      "formalize_prompt_sha256": "803d107bed7f639cbe64c3a0c290ee5fee65c0492db761eb9b600bb33b90ec6a",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_394330": {
+      "blinding_flags": [],
+      "case_ref": "case-398a649f2417",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 12,
+        "google:gemini-3.1-pro": 12,
+        "openai:gpt-5.4": 12
+      },
+      "decision_date": "2026-04-13",
+      "file_sha256": "b32408c9d4b5e596b022798ea647c6d210ca64b290cf6f7c8a59ddba65307d2b",
+      "formalize_prompt_sha256": "de77ce0e6ec9224968fe95e62803a72b0f41c9b4d422eb085ae693adfa2f32dc",
+      "kinds_seen_but_not_registered": [
+        "fraud"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__a0651ed17272__20261209163359801132.json: count 'Count XII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__a0651ed17272__20261209163535543150.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__a0651ed17272__20261209163535543150.json: count 'Count VIII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__a0651ed17272__20261209163535543150.json: count 'Count XII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_394970": {
+      "blinding_flags": [
+        "the FACTS region contains 'is granted'",
+        "the FACTS region contains 'the court finds'",
+        "screener claude-opus-5-5 says the FACTS region reveals the ruling",
+        "screener gemini-3.1-pro says the FACTS region reveals the ruling",
+        "screener gpt-5.4 says the FACTS region reveals the ruling"
+      ],
+      "case_ref": "case-68193cc65655",
+      "claims": [
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "Accordingly, the doctrine of laches bars [ENTITY 1]\u2019s claims."
+            },
+            "google": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Given that [ENTITY 1]\u2019s claims are untimely on the face of the Amended Complaint and no basis for tolling applies, the Defendants\u2019 Motion to Dismiss is GRANTED."
+            },
+            "openai": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Accordingly, the doctrine of laches bars [ENTITY 1]\u2019s claims."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 5,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 5
+      },
+      "decision_date": "2026-04-24",
+      "file_sha256": "3563f102cbe7e16924fde937097b02b9d402319c25e950f2ba6f95f3688f1dd3",
+      "formalize_prompt_sha256": "054f5c0cdd71daf3a47c407655e09406594e09c13fbc40150ebe83a0b2c8cc43",
+      "kinds_seen_but_not_registered": [
+        "fraud"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_395120": {
+      "blinding_flags": [],
+      "case_ref": "case-0ee5fdbb1934",
+      "claims": [
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count I",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "The motions to dismiss are granted as to Counts I, II, and III."
+            },
+            "google": {
+              "count_label": "Count I",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "The motions to dismiss are granted as to Counts I, II, and III."
+            },
+            "openai": {
+              "count_label": "Count I",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "The motions to dismiss are granted as to Counts I, II, and III."
+            }
+          }
+        },
+        {
+          "category": "promissory_estoppel",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "The plaintiffs have failed to adequately plead that Krzanich made a promise"
+            },
+            "google": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "The plaintiffs have failed to adequately plead that Krzanich made a promise, so the court need not consider the remaining elements of a claim for promissory estoppel."
+            },
+            "openai": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "The plaintiffs have failed to adequately plead that Krzanich made a promise, so the court need not consider the remaining elements of a claim for promissory estoppel. The motion to dismiss Count III is granted."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "decision_date": "2026-04-30",
+      "file_sha256": "029a3fd2420983a2e92ebc5afffe283365abea08b88aa1c696a95d6cdd2736a5",
+      "formalize_prompt_sha256": "21b4219c2b63e480e18a5c52c09bcf66a2642f6bf25dd876703837530fbf7512",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_395180": {
+      "blinding_flags": [],
+      "case_ref": "case-210fa72cb617",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "First Cause of Action",
+              "disposition": "partial",
+              "ground": "none",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "As a result, the motion to dismiss the First Cause of Action is granted in part"
+            },
+            "google": {
+              "count_label": "First Cause of Action",
+              "disposition": "partial",
+              "ground": "none",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "As a result, the motion to dismiss the First Cause of Action is granted in part and denied in part."
+            },
+            "openai": {
+              "count_label": "First Cause of Action",
+              "disposition": "partial",
+              "ground": "none",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "As a result, the motion to dismiss the First Cause of Action is granted in part and denied in part."
+            }
+          }
+        },
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Third Cause of Action",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "good faith and fair dealing. The Third Cause of Action is dismissed."
+            },
+            "google": {
+              "count_label": "Third Cause of Action",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "The Merger Agreement sets a contractual standard to govern Defendants\u2019 obligations post-Merger. There is no gap to fill through the implied covenant of good faith and fair dealing. The Third Cause of Action is dismissed."
+            },
+            "openai": {
+              "count_label": "Third Cause of Action",
+              "disposition": "dismissed",
+              "ground": "express_right_bars_implied_covenant",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "The Merger Agreement sets a contractual standard to govern Defendants\u2019 obligations post-Merger. There is no gap to fill through the implied covenant of good faith and fair dealing. The Third Cause of Action is dismissed."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "decision_date": "2026-05-01",
+      "file_sha256": "bd876ebd97f2af932cd01c59c6ed2c796a8e3907a69fa8dc409741be3aa2b0ff",
+      "formalize_prompt_sha256": "0243718df42613560d4fe641123c77fa100498713a6b23ba470208999412d9fe",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_395210": {
+      "blinding_flags": [],
+      "case_ref": "case-f429e4763086",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "I recommend the court grant defendant\u2019s motion to dismiss"
+            },
+            "google": {
+              "count_label": null,
+              "disposition": "__several_counts_of_this_kind__",
+              "ground": null,
+              "model": null,
+              "pinned": false,
+              "quote": ""
+            },
+            "openai": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Under SLUSA, this action is preempted and must be dismissed."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 2,
+        "google:gemini-3.1-pro": 2,
+        "openai:gpt-5.4": 2
+      },
+      "decision_date": "2026-05-01",
+      "file_sha256": "0a64791dce04fd959de4576c8c8fefd9892b889ee6eb04550c601db256fc3957",
+      "formalize_prompt_sha256": "c0495fc4b37a6623e0ec0c54f6606a7b0c83950c0667af3fb2ef25357a90a8f7",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_395890": {
+      "blinding_flags": [],
+      "case_ref": "case-0501341b9c7b",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 1,
+        "google:gemini-3.1-pro": 1,
+        "openai:gpt-5.4": 1
+      },
+      "decision_date": "2026-05-20",
+      "file_sha256": "13b8239423586f2eb9c92f692b4d57aa55fa5fce0b503bfe17d1c6578980979d",
+      "formalize_prompt_sha256": "9b91c6125abcc60fc4ef09bccbe3db8c1d79143307b946c60bc88276129ca53b",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_396280": {
+      "blinding_flags": [],
+      "case_ref": "case-b6cf59825e77",
+      "claims": [
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count IV",
+              "disposition": "survived",
+              "ground": "bar_rejected",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "Those allegations state a claim for breach of the implied covenant of good faith and fair dealing."
+            },
+            "google": {
+              "count_label": "Count IV",
+              "disposition": "survived",
+              "ground": "bar_rejected",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "[ENTITY 2] argues that the Investor Agreement expressly contemplated transactional vetoes so there is no gap for the implied covenant to fill. To the contrary, that structure simply falls within the variant of the implied covenant that applies when one party to a contract can exercise discretion."
+            },
+            "openai": {
+              "count_label": "Count IV",
+              "disposition": "survived",
+              "ground": "bar_rejected",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "[ENTITY 2] argues that the Investor Agreement expressly contemplated transactional vetoes so there is no gap for the implied covenant to fill. To the contrary, that structure simply falls within the variant of the implied covenant that applies when one party to a contract can exercise discretion."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "decision_date": "2026-05-29",
+      "file_sha256": "9251b0e5325599d47acff38492b79837c0037015226ec7b808bc5adc7a875a9d",
+      "formalize_prompt_sha256": "9107f3c5c7703fc2d259e31303b772c06f194cbf33027abefeafb4ff9ea4be4c",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_396350": {
+      "blinding_flags": [],
+      "case_ref": "case-f5a3c6511fa8",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "decision_date": "2026-06-04",
+      "file_sha256": "37d5049220cdf23e0b1f1b3219a15ffdedfd6ab500f6bbee6832780d026ad430",
+      "formalize_prompt_sha256": "3319859d2741dae1759b4fbf254745dfc2f35be7f032569c4f129709ee8f3e41",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_397170": {
+      "blinding_flags": [],
+      "case_ref": "case-fe91ddd43258",
+      "claims": [
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count V",
+              "disposition": "survived",
+              "ground": "bar_not_raised",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "At the pleading stage, this theory states a claim on which relief can be granted."
+            },
+            "google": {
+              "count_label": "Count V",
+              "disposition": "survived",
+              "ground": "bar_not_raised",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "In Count V of the Complaint, the Vendor contends that the Operator breached the implied covenant of good faith and fair dealing inherent in the Master Agreement. According to the Vendor, the Operator breached the implied covenant by inducing the Wembley Landlord and the Hawai\u2019i Landlord to withhold their consents to extensions. At the pleading stage, this theory states a claim on which relief can be granted."
+            },
+            "openai": {
+              "count_label": "Count V",
+              "disposition": "survived",
+              "ground": "bar_not_raised",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "According to the Vendor, the Operator breached the implied covenant by inducing the Wembley Landlord and the Hawai\u2019i Landlord to withhold their consents to extensions. At the pleading stage, this theory states a claim on which relief can be granted."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 6,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 6
+      },
+      "decision_date": "2026-06-24",
+      "file_sha256": "0db3916d3211d334bc9b0de4ce58fbc25aa7a014e570b46c1c37cfea005b2142",
+      "formalize_prompt_sha256": "731905a29701dc27b6ff006e5baf9ca144c1c6d0e7d976ef9cb967b2f1cb3583",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gemini-3.1-pro__095d7c3a350e__20261209164729716016.json: count 'breach of the Sale-Related Extension Rig': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_397450": {
+      "blinding_flags": [],
+      "case_ref": "case-30d5112a85a9",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 7,
+        "openai:gpt-5.4": 6
+      },
+      "decision_date": "2026-06-29",
+      "file_sha256": "3f53999f4e852e8fdb39fa0e3ffd60474fd5333eacd8d2dc9453d0f1f5e8cfa6",
+      "formalize_prompt_sha256": "be9cd5f969a6e2933afee48a0ee031ed041086e044a9ffe27c3166ddd6f3990e",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "openai"
+      ],
+      "notes": [
+        "gemini-3.1-pro__c3c20f291b55__20261209164856034491.json: NOT USED: case_ref is not 'case-30d5112a85a9'"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_397550": {
+      "blinding_flags": [],
+      "case_ref": "case-5a14196df23e",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Fraudulent inducement of the Amended Royalty Agreements",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "the claims at law are time-barred and the equitable request for rescission fails for want of a viable fraud claim"
+            },
+            "google": {
+              "count_label": "Royalty fraudulent inducement claims",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Because the three-year limitations period expired in 2022, the claims at law are time-barred and the equitable request for rescission fails for want of a viable fraud claim."
+            },
+            "openai": {
+              "count_label": "fraudulent inducement of the Amended Royalty Agreements",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "The plaintiffs were on inquiry notice of the alleged breaches of contract and the purported fraud by April 2019, when they signed the Amended Royalty Agreements and began receiving reduced payments. Because the three-year limitations period expired in 2022, the claims at law are time-barred"
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 5,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 4
+      },
+      "decision_date": "2026-06-30",
+      "file_sha256": "df097e375b957e3d449935c7e1dc0dcfd95269e574a3794d6c21268476dbd1a1",
+      "formalize_prompt_sha256": "18ea91939f58346778a98719ddbd329abc7745c4f05aadfc4d44095bedcec5b3",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_397580": {
+      "blinding_flags": [],
+      "case_ref": "case-b6a807165ef9",
+      "claims": [
+        {
+          "category": "promissory_estoppel",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "contract_governs_bars_estoppel",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "In all events, Plaintiff cannot maintain an action for promissory estoppel when those"
+            },
+            "google": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "contract_governs_bars_estoppel",
+              "model": "gemini-3.1-pro",
+              "pinned": false,
+              "quote": ""
+            },
+            "openai": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "contract_governs_bars_estoppel",
+              "model": "gpt-5.4",
+              "pinned": false,
+              "quote": ""
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 5,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 5
+      },
+      "decision_date": "2026-06-30",
+      "file_sha256": "a883f5fe02e8dd95beafa76f9b6db87b517631b0addec05a693e2ee25217cdf9",
+      "formalize_prompt_sha256": "d2aff155bef43e4217bf6bbb9c8e9c37fd34e2ae253d3b5ad6455c6ea2dc76e7",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__8cc3da65c121__20261209165156249281.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__8cc3da65c121__20261209165210870825.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_397670": {
+      "blinding_flags": [],
+      "case_ref": "case-f4758644b755",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 0,
+        "google:gemini-3.1-pro": 0,
+        "openai:gpt-5.4": 0
+      },
+      "decision_date": "2026-06-30",
+      "file_sha256": "47e12263b11437682861b398c9249b03d6db2e2dc99db91adeaae072818f8977",
+      "formalize_prompt_sha256": "4c147c2679adfb1169ae9d4dcbe1935d66f34bbb4ceb4573a6689e5c8cfe6944",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_397760": {
+      "blinding_flags": [],
+      "case_ref": "case-b2b02779a63c",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count V",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "Count V is dismissed."
+            },
+            "google": {
+              "count_label": "Count V",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "World Energy has failed to state a claim for promissory fraud. Count V is dismissed."
+            },
+            "openai": {
+              "count_label": "Count V",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "World Energy has failed to state a claim for promissory fraud. Count V is dismissed."
+            }
+          }
+        },
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "express_right_bars_implied_covenant",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "Count III is dismissed."
+            },
+            "google": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "express_right_bars_implied_covenant",
+              "model": "gemini-3.1-pro",
+              "pinned": false,
+              "quote": ""
+            },
+            "openai": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "express_right_bars_implied_covenant",
+              "model": "gpt-5.4",
+              "pinned": false,
+              "quote": ""
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 7,
+        "google:gemini-3.1-pro": 7,
+        "openai:gpt-5.4": 7
+      },
+      "decision_date": "2026-07-06",
+      "file_sha256": "f0c9d99a075dc4d697094afc9d154df017ddea352604f80378fea2a5ce4eaac2",
+      "formalize_prompt_sha256": "b4a9caa016855c45ef0569dcc770cd1cb0a52fce6d3b79ababeabae3181feb0e",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__3f78de033f50__20261209165345986414.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__3f78de033f50__20261209165345986414.json: count 'Count IV': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__3f78de033f50__20261209165345986414.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__3f78de033f50__20261209165443647789.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__3f78de033f50__20261209165443647789.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_398430": {
+      "blinding_flags": [],
+      "case_ref": "case-e0ac5679a367",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 1,
+        "openai:gpt-5.4": 1
+      },
+      "decision_date": "2026-07-21",
+      "file_sha256": "e3255fc83ee73422766b70a8776f957c3f8801c6a99a2169aa90e94fe734c634",
+      "formalize_prompt_sha256": "0712efbab23b96ec893163330a1428de522c41facea5905941b475e2f4aaf36f",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__867e6210ffa4__20261209165531951980.json: count 'request for attorneys\u2019 fees': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__867e6210ffa4__20261209165544188205.json: NOT USED: case_ref is not 'case-e0ac5679a367'"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_399060": {
+      "blinding_flags": [],
+      "case_ref": "case-5595f1ab7bed",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 6,
+        "google:gemini-3.1-pro": 6,
+        "openai:gpt-5.4": 6
+      },
+      "decision_date": "2026-07-31",
+      "file_sha256": "7e7e0fb4465106e57ce146acb32453d954b9be6aa0a1ecb306eadff28fc41c2e",
+      "formalize_prompt_sha256": "34abf96a797664dc7845bf741465fc6e645cde9ed5ded0760bae361e8fda51f7",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_399100": {
+      "blinding_flags": [],
+      "case_ref": "case-00f5746617cf",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count III",
+              "disposition": "dismissed_by_source",
+              "ground": "anti_reliance",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "Agreement contains an anti-reliance clause, plaintiffs\u2019 extra-contractual fraud claim"
+            },
+            "google": {
+              "count_label": "Count III",
+              "disposition": "dismissed_by_source",
+              "ground": "anti_reliance",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Because plaintiffs\u2019 fraud claim is dismissed for the reasons explained in this Section IV.B and in Section IV.A.2 above, the Court need not address defendants\u2019 additional arguments for dismissal of Count III."
+            },
+            "openai": {
+              "count_label": "Count III",
+              "disposition": "dismissed_by_source",
+              "ground": "anti_reliance",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Because plaintiffs\u2019 fraud claim is dismissed for the reasons explained in this Section IV.B and in Section IV.A.2 above, the Court need not address defendants\u2019 additional arguments for dismissal of Count III."
+            }
+          }
+        },
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "Plaintiffs have failed to plead a breach of the implied covenant."
+            },
+            "google": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Plaintiffs have failed to plead a breach of the implied covenant. Count II is dismissed."
+            },
+            "openai": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Plaintiffs have failed to plead a breach of the implied covenant. Count II is dismissed."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "decision_date": "2026-08-07",
+      "file_sha256": "f38453a1e285cd15a1f138042a39d6022d3560319bb659b6a38d8be5ceb6cf62",
+      "formalize_prompt_sha256": "9375a6b983e856578d738d236d52c9912d21331404495c816a9cf790ed2ec004",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_399350": {
+      "blinding_flags": [],
+      "case_ref": "case-c55f92e84317",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 5,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 4
+      },
+      "decision_date": "2026-08-06",
+      "file_sha256": "4bf156b4a529894230d9ed732ea6584b93f1fe9d235547555bfda97e3f0aeda9",
+      "formalize_prompt_sha256": "2914f29b15c0d4e8fc21c082d0ef71e1f0c9f8ba4e0775704f87895d6fc7cc7a",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_399590": {
+      "blinding_flags": [],
+      "case_ref": "case-77aacd874e54",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count I",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "Because Count I rests entirely on contractual duties and seeks the same damages as [ENTITY 1]\u2019s breach-of-contract claims, it lacks the independence required to proceed as a tort."
+            },
+            "google": {
+              "count_label": "Count I",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Because Count I rests entirely on contractual duties and seeks the same damages as [ENTITY 1]\u2019s breach-of-contract claims, it lacks the independence required to proceed as a tort."
+            },
+            "openai": {
+              "count_label": "Count I",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Because Count I rests entirely on contractual duties and seeks the same damages as [ENTITY 1]\u2019s breach-of-contract claims, it lacks the independence required to proceed as a tort. [ENTITY 2]\u2019s motion to dismiss Count I is therefore GRANTED."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "decision_date": "2026-08-11",
+      "file_sha256": "32b728ab479ed601df655697d4f6b1af30e7c3c99efd2684faa29d2a46a34b00",
+      "formalize_prompt_sha256": "d1e855a7285e6c1b806ab04555f88d38417271fdd1a2606f38fd7142329dd522",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gemini-3.1-pro__8de525a1c154__20261209170038301403.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__8de525a1c154__20261209170038301403.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_399800": {
+      "blinding_flags": [],
+      "case_ref": "case-651ba44df5a8",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count I",
+              "disposition": "partial",
+              "ground": "none",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "the fraud and negligent misrepresentation claims in Counts I and II as to inducement into the SPA and GRANTED as to inducement into the Rollover Agreements"
+            },
+            "google": {
+              "count_label": "Count I",
+              "disposition": "partial",
+              "ground": "none",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Defendants\u2019 Motion to Dismiss is DENIED as to the fraud and negligent misrepresentation claims in Counts I and II as to inducement into the SPA and GRANTED as to inducement into the Rollover Agreements."
+            },
+            "openai": {
+              "count_label": "Count I",
+              "disposition": "partial",
+              "ground": "none",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Defendants\u2019 Motion to Dismiss is DENIED as to the fraud and negligent misrepresentation claims in Counts I and II as to inducement into the SPA and GRANTED as to inducement into the Rollover Agreements."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 5,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 5
+      },
+      "decision_date": "2026-08-13",
+      "file_sha256": "e6a32a0b3b145a11278426da499a567a50bace920bbf6390788de981aed336f1",
+      "formalize_prompt_sha256": "bc91aa77ae8f966465e4c46b55445d126b2d97b01d3ed96af9bca5fcca64aa1f",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gemini-3.1-pro__754185e69c50__20261209170206213700.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__754185e69c50__20261209170206213700.json: count 'Count IV': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_400530": {
+      "blinding_flags": [],
+      "case_ref": "case-384a22293c05",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 9,
+        "google:gemini-3.1-pro": 8,
+        "openai:gpt-5.4": 9
+      },
+      "decision_date": "2026-08-28",
+      "file_sha256": "432dd72e74efe26340c14657442625c096e1c83a953e1428bd9cfd8bc9a6a94f",
+      "formalize_prompt_sha256": "f71110c68ab78b993d9d02e8e4fb36a0361acf40b234bbfdb30ab745baf2902d",
+      "kinds_seen_but_not_registered": [
+        "fraud",
+        "implied_covenant",
+        "promissory_estoppel"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__26a6a0ef2ce4__20261209170306197625.json: count 'Count VIII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__26a6a0ef2ce4__20261209170410980718.json: count 'Count I': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__26a6a0ef2ce4__20261209170410980718.json: count 'Count VIII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_401510": {
+      "blinding_flags": [],
+      "case_ref": "case-3f94301014bd",
+      "claims": [
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "express_right_bars_implied_covenant",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "[ENTITY 1] cannot use the implied covenant to impose workplace protections he failed to secure at the bargaining table."
+            },
+            "google": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "express_right_bars_implied_covenant",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Section 6(j) of the RSPA states that the agreement does not affect \u201cthe right or power of the Company . . . to terminate [[ENTITY 1]\u2019s] employment or other service relationship for any reason at any time, with or without cause and with or without notice.\u201d"
+            },
+            "openai": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "express_right_bars_implied_covenant",
+              "model": "gpt-5.4",
+              "pinned": false,
+              "quote": ""
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 6,
+        "google:gemini-3.1-pro": 6,
+        "openai:gpt-5.4": 6
+      },
+      "decision_date": "2026-09-30",
+      "file_sha256": "89405facf509656b5fed39f9a7fbd64e78c51761d18be8b69f23303263336477",
+      "formalize_prompt_sha256": "d697d0ac2c4ab3f50e5670831acf02ed6906fddefa71d2961d10bca232e53d99",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__f28ea28315e4__20261209170518058995.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__f28ea28315e4__20261209170518058995.json: count 'conversion': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__f28ea28315e4__20261209170518058995.json: count 'unjust enrichment': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_402350": {
+      "blinding_flags": [],
+      "case_ref": "case-dc4c20dd8dbd",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count I",
+              "disposition": "survived",
+              "ground": "bar_not_raised",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "Defendants\u2019 Motion to Dismiss Count I is DENIED."
+            },
+            "google": {
+              "count_label": "Count I",
+              "disposition": "survived",
+              "ground": "bar_not_raised",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Defendants\u2019 Motion to Dismiss Count I is DENIED."
+            },
+            "openai": {
+              "count_label": "Count I",
+              "disposition": "survived",
+              "ground": "bar_not_raised",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Defendants\u2019 Motion to Dismiss Count I is DENIED."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 2,
+        "google:gemini-3.1-pro": 2,
+        "openai:gpt-5.4": 2
+      },
+      "decision_date": "2026-10-15",
+      "file_sha256": "74cd0251f7155d0c9292072608d18d9e5fbcae3736158b4d2bdf9d940f52e4c9",
+      "formalize_prompt_sha256": "5cb6d8a9de17a3c3ab1da0016807a4df4c836aef495d7dd4045da4863943eab3",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_403930": {
+      "blinding_flags": [],
+      "case_ref": "case-74d4c58c22aa",
+      "claims": [
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "express_right_bars_implied_covenant",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "Here, there is no gap for the implied covenant to fill. The Rollover Agreement gave Holding the unqualified right to redeem"
+            },
+            "google": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "express_right_bars_implied_covenant",
+              "model": "gemini-3.1-pro",
+              "pinned": false,
+              "quote": ""
+            },
+            "openai": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "express_right_bars_implied_covenant",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Here, there is no gap for the implied covenant to fill. The Rollover Agreement gave Holding the unqualified right to redeem [ENTITY 1]\u2019s interest at fair market value upon the termination of his employment."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "decision_date": "2026-11-25",
+      "file_sha256": "2e8def5929c21798f4a731b469a11de23fdffe8e202dafefe77f0a5d495f0cb9",
+      "formalize_prompt_sha256": "607484cc379c71db5f294f4629a5ca9b790cc16f604b4a2e7590b907d2ecdb47",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gemini-3.1-pro__37bcc78b95cd__20261209170758888778.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__37bcc78b95cd__20261209170758888778.json: count 'Civil Conspiracy': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_ch_404170": {
+      "blinding_flags": [],
+      "case_ref": "case-54a1ccedecec",
+      "claims": [
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "The Motion is GRANTED as to Count II."
+            },
+            "google": {
+              "count_label": "COUNT II",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gemini-3.1-pro",
+              "pinned": false,
+              "quote": ""
+            },
+            "openai": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gpt-5.4",
+              "pinned": false,
+              "quote": ""
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "decision_date": "2026-11-30",
+      "file_sha256": "46b5274317ad2409bfae4ad00824e40b12a353e86d93ea82042d6353ba5a42b0",
+      "formalize_prompt_sha256": "1ff03617543054cd40de903b2ec4354a2b899fcc923f510ce90bcb26aa22ba46",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__9545c9b6c86f__20261209170836383230.json: count 'Count I': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__9545c9b6c86f__20261209170836383230.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gpt-5.4__9545c9b6c86f__20261209170836383230.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__9545c9b6c86f__20261209170849534785.json: count 'COUNT I': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__9545c9b6c86f__20261209170849534785.json: count 'COUNT II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__9545c9b6c86f__20261209170849534785.json: count 'COUNT III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_390010": {
+      "blinding_flags": [],
+      "case_ref": "case-945ae9f8dbd6",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 1,
+        "google:gemini-3.1-pro": 1,
+        "openai:gpt-5.4": 1
+      },
+      "decision_date": "2026-01-13",
+      "file_sha256": "06a6e23587b20cf3f4bb0215385c6de67be3628159466ec88861cb11e02c2dc4",
+      "formalize_prompt_sha256": "c10c46dfb84152b0d0ba2883883feb2a92b29f293e3d6f71e7e12ed06acb56bd",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_391420": {
+      "blinding_flags": [],
+      "case_ref": "case-91c685e8e204",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": null,
+              "disposition": "__no_count_of_this_kind__",
+              "ground": null,
+              "model": null,
+              "pinned": false,
+              "quote": ""
+            },
+            "google": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Although the complaint\u2019s allegations might suffice for an ordinary fraud claim based on past or contemporaneous facts, they do not meet the heightened standard for promissory fraud. Count III is therefore dismissed."
+            },
+            "openai": {
+              "count_label": "Count III",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Count III is therefore dismissed."
+            }
+          }
+        },
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count II",
+              "disposition": "survived",
+              "ground": "bar_rejected",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "Defendant\u2019s motion to dismiss Count II is denied."
+            },
+            "google": {
+              "count_label": "Count II",
+              "disposition": "survived",
+              "ground": "bar_rejected",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "As explained above, the contract here does not expressly address the matter of how Defendant must conduct itself regarding collection of payments. Accordingly, the implied covenant may apply to fill that gap, and the claim may proceed. Defendant\u2019s motion to dismiss Count II is denied."
+            },
+            "openai": {
+              "count_label": "Count II",
+              "disposition": "survived",
+              "ground": "bar_not_raised",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Defendant\u2019s motion to dismiss Count II is denied."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 5,
+        "google:gemini-3.1-pro": 5,
+        "openai:gpt-5.4": 5
+      },
+      "decision_date": "2026-02-10",
+      "file_sha256": "d825d1ccaf3f2d58afbe5b22ea26a60282fa3d153dea27d95e57f9589a3f4e6f",
+      "formalize_prompt_sha256": "a9d7f9c013fe5804a43544604ed5ec1021895e0cb3f97eab32450664fae5aa3f",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gemini-3.1-pro__d77403e00b7e__20261209171053392328.json: count 'Count IV': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_392980": {
+      "blinding_flags": [],
+      "case_ref": "case-442226906b53",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count IV",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "the Court finds that Count IV lacks the particularity\nrequired by Rule 9(b) and must be dismissed."
+            },
+            "google": {
+              "count_label": "Count IV",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "By pleading only a broad multi-month window without identifying specific instances of nondisclosure and specific details regarding the alleged misrepresentations, the Court finds that Count IV lacks the particularity required by Rule 9(b) and must be dismissed."
+            },
+            "openai": {
+              "count_label": "Count IV",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "the Court finds that Count IV lacks the particularity required by Rule 9(b) and must be dismissed."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 2,
+        "google:gemini-3.1-pro": 2,
+        "openai:gpt-5.4": 2
+      },
+      "decision_date": "2026-02-26",
+      "file_sha256": "a31fb60593b0c1ac9621ae43fa1849318e0ba45c9d31737e45b8be353888328e",
+      "formalize_prompt_sha256": "6dd11240d85e68ce012c4425a6c85967c822f7d3f6ebb5050d6190ca9d939737",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__573e8af0b7d8__20261209171138390551.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_393730": {
+      "blinding_flags": [],
+      "case_ref": "case-326e4f086f96",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 2,
+        "google:gemini-3.1-pro": 2,
+        "openai:gpt-5.4": 2
+      },
+      "decision_date": "2026-03-30",
+      "file_sha256": "e7464f6f84d0b6ab160f9511065d0782192854edc0b83852a8cfae71778adf05",
+      "formalize_prompt_sha256": "b726d9d5f05c71751f58c861d7b0db6f5d47c84bc11d92ad6db593f9eb1828e6",
+      "kinds_seen_but_not_registered": [
+        "implied_covenant"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_394140": {
+      "blinding_flags": [],
+      "case_ref": "case-d998677889b6",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Fraudulent inducement",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "[ENTITY 1] hasn\u2019t alleged an actual false misrepresentation to ground its fraud claim"
+            },
+            "google": {
+              "count_label": "fraudulent inducement",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "[ENTITY 1] hasn\u2019t alleged an actual false misrepresentation to ground its fraud claim. Thus, that claim, too, must be dismissed."
+            },
+            "openai": {
+              "count_label": "fraudulent inducement claim",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "[ENTITY 1] hasn\u2019t alleged an actual false misrepresentation to ground its fraud claim. Thus, that claim, too, must be dismissed."
+            }
+          }
+        },
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Breach of the implied covenant of good faith and fair dealing",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "[ENTITY 1] doesn\u2019t identify an unanticipated gap for the implied covenant of good faith and fair dealing to fill"
+            },
+            "google": {
+              "count_label": "breach of the implied covenant",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gemini-3.1-pro",
+              "pinned": false,
+              "quote": ""
+            },
+            "openai": {
+              "count_label": "breach of the implied covenant of good faith and fair dealing",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gpt-5.4",
+              "pinned": false,
+              "quote": ""
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "decision_date": "2026-04-07",
+      "file_sha256": "d527f484393e4d6a29d3cd5023f7450494eb00c03bfda294c314d606ace565d6",
+      "formalize_prompt_sha256": "911a77a84a626df7056e2963320ffa2ca91abc8cf60dec0d7137fdf054ef217a",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__e2e90310eebc__20261209171327245540.json: count 'breach of the implied covenant of good f': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__e2e90310eebc__20261209171348209153.json: count 'breach of the implied covenant': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_395020": {
+      "blinding_flags": [],
+      "case_ref": "case-681e6d4ab7d4",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count I",
+              "disposition": "survived",
+              "ground": "bar_not_raised",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "As [ENTITY 1] has adequately pleaded each element of actual fraud,"
+            },
+            "google": {
+              "count_label": "Count I",
+              "disposition": "survived",
+              "ground": "bar_not_raised",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "As [ENTITY 1] has adequately pleaded each element of actual fraud, Defendants\u2019 Motion to Dismiss the Fraud Claim for failure to state a claim is DENIED."
+            },
+            "openai": {
+              "count_label": "Count I",
+              "disposition": "survived",
+              "ground": "bar_not_raised",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Defendants\u2019 Motion to Dismiss the Fraud Claim for failure to state a claim is DENIED."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 8,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "decision_date": "2026-04-24",
+      "file_sha256": "e795fc8945e6d0e766c708184ceac7db71027e5f33f8f152dae9953bb1379685",
+      "formalize_prompt_sha256": "d95c144a2349cd35fa953c4cc7759fadd205f06f2c03cdb7b309309e6e3c1945",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_395730": {
+      "blinding_flags": [],
+      "case_ref": "case-d4a968d13a92",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 1,
+        "google:gemini-3.1-pro": 1,
+        "openai:gpt-5.4": 1
+      },
+      "decision_date": "2026-05-14",
+      "file_sha256": "bb61bc988fc12990d5aaac536178f686bf95b0dc8bfa577de7e318ab14409b40",
+      "formalize_prompt_sha256": "23ec51ad835ff211bef19a195eb0460dc0c6aec842bcbceb594c5855c3220c8b",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_396240": {
+      "blinding_flags": [],
+      "case_ref": "case-fa82df3caee2",
+      "claims": [
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count IV",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "reasonable best efforts and good faith are duplicative, [ENTITY 2]\u2019s motion to dismiss"
+            },
+            "google": {
+              "count_label": "Count IV",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Because the Court finds the Agreement already expressly provides the standard [ENTITY 2] must meet to sell the Lumen Interest, and because the standards of reasonable best efforts and good faith are duplicative, [ENTITY 2]\u2019s motion to dismiss Count IV is GRANTED."
+            },
+            "openai": {
+              "count_label": "Count IV",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Because the Court finds the Agreement already expressly provides the standard [ENTITY 2] must meet to sell the Lumen Interest, and because the standards of reasonable best efforts and good faith are duplicative, [ENTITY 2]\u2019s motion to dismiss Count IV is GRANTED."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "decision_date": "2026-05-29",
+      "file_sha256": "0db8a6acd5f8a397be6212752e605c3dfe47d788774ddc7e213523244a2cbf9b",
+      "formalize_prompt_sha256": "2ecaf8427ad190b2eeb9a7a4ecb9ec2a6d55759674bcce685041d1173bc66d69",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__1b643f535940__20261209171638035380.json: count 'Count I': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__1b643f535940__20261209171649743409.json: count 'Count I': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_397070": {
+      "blinding_flags": [],
+      "case_ref": "case-965e5e5b315c",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 0,
+        "openai:gpt-5.4": 0
+      },
+      "decision_date": "2026-06-16",
+      "file_sha256": "d3cebd34ae7065c070b4ccf7d3fe6ace5473f37464b90500b581c238f4a64e2c",
+      "formalize_prompt_sha256": "27fe24f185c50ce714ab324ba46f29c69ead81ce59ce5ec17b3c6b62c17619a5",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "openai"
+      ],
+      "notes": [
+        "gemini-3.1-pro__c70689423cdc__20261209171739492835.json: NOT USED: case_ref is not 'case-965e5e5b315c'"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_400010": {
+      "blinding_flags": [],
+      "case_ref": "case-0d836deb94d2",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 1,
+        "google:gemini-3.1-pro": 1,
+        "openai:gpt-5.4": 1
+      },
+      "decision_date": "2026-08-18",
+      "file_sha256": "9d829dc24aafba5bff9d667dcbe5e3959952f78a1154c0b41af7b9ebf26ab0d6",
+      "formalize_prompt_sha256": "46d4697f119ba7cf408a84bfa09930f898478a1338e3c487b554068d6c6b33f0",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gemini-3.1-pro__3be9badaa6be__20261209171836385859.json: count 'Count V': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_400020": {
+      "blinding_flags": [],
+      "case_ref": "case-f0aac135f2e9",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "openai:gpt-5.4": 2
+      },
+      "decision_date": "2026-08-13",
+      "file_sha256": "346477dfcc03485ed53afcd87212be70fd29fd344cd43cb068a5172c63a2b8f7",
+      "formalize_prompt_sha256": "4f000be7f9bbf4bcc9c791eaba6466332c865aa5ec8feba0603468014dee47e0",
+      "kinds_seen_but_not_registered": [
+        "fraud",
+        "implied_covenant"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__0c9600982066__20261209171912900646.json: count 'breach of the implied covenant of good f' dropped: unexpected fields or an overlong label",
+        "gpt-5.4__0c9600982066__20261209171912900646.json: count 'breach of the implied covenant of good f' dropped: unexpected fields or an overlong label",
+        "gemini-3.1-pro__0c9600982066__20261209172013753727.json: NOT USED: a count_label appears twice"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_400040": {
+      "blinding_flags": [],
+      "case_ref": "case-2b52004158cc",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 9,
+        "google:gemini-3.1-pro": 9,
+        "openai:gpt-5.4": 9
+      },
+      "decision_date": "2026-08-14",
+      "file_sha256": "ea79b6d699cfbd33e54058f3e6229da739761e89c634a4614ae7a9083e433541",
+      "formalize_prompt_sha256": "b320291bcb2ac0806aa1fd274bb9d31a5224d521a6d003920223663bb49892a7",
+      "kinds_seen_but_not_registered": [
+        "fraud"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gemini-3.1-pro__eb552940eb5f__20261209172210969602.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__eb552940eb5f__20261209172210969602.json: count 'Count III': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__eb552940eb5f__20261209172210969602.json: count 'Count V': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__eb552940eb5f__20261209172210969602.json: count 'Count VI': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__eb552940eb5f__20261209172210969602.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__eb552940eb5f__20261209172210969602.json: count 'Count VIII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_400050": {
+      "blinding_flags": [],
+      "case_ref": "case-f7b04c7de97a",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count I",
+              "disposition": "survived",
+              "ground": "bar_not_raised",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "the [ENTITY 2] Defendants\u2019 motion to dismiss is DENIED as to Count I"
+            },
+            "google": {
+              "count_label": "Count I",
+              "disposition": "survived",
+              "ground": "bar_not_raised",
+              "model": "gemini-3.1-pro",
+              "pinned": false,
+              "quote": ""
+            },
+            "openai": {
+              "count_label": "Count I",
+              "disposition": "survived",
+              "ground": "bar_not_raised",
+              "model": "gpt-5.4",
+              "pinned": false,
+              "quote": ""
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 6,
+        "google:gemini-3.1-pro": 6,
+        "openai:gpt-5.4": 6
+      },
+      "decision_date": "2026-08-14",
+      "file_sha256": "acdecc1c8aeb3799a330a2dd52b508eee85fd2a212d90855c23a13c52773c1fb",
+      "formalize_prompt_sha256": "fc05af085a6bc0b365ffef5ab68d73435688b49e162f81815b194169959761fb",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__fbe1d8e64324__20261209172308106227.json: count 'Count I': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__fbe1d8e64324__20261209172328319284.json: count 'Count I': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__fbe1d8e64324__20261209172328319284.json: count 'Count VI': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_401130": {
+      "blinding_flags": [],
+      "case_ref": "case-f3cbde196d5a",
+      "claims": [
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "Because the contract comprehensively addresses the contingency at issue, the implied covenant cannot be used to rewrite the parties\u2019 bargain."
+            },
+            "google": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Because the contract comprehensively addresses the contingency at issue, the implied covenant cannot be used to rewrite the parties\u2019 bargain."
+            },
+            "openai": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gpt-5.4",
+              "pinned": false,
+              "quote": ""
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 2,
+        "google:gemini-3.1-pro": 2,
+        "openai:gpt-5.4": 2
+      },
+      "decision_date": "2026-09-15",
+      "file_sha256": "659a588d922c7fe0453f88507de7f2a104f823419aa3de16d260acb45980e237",
+      "formalize_prompt_sha256": "f4f6d5ca8cd4eb6fb96be835e654804aef673ad8df9f235bb11dbdbd73ea26e8",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__d5be9c382663__20261209172423836099.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_401270": {
+      "blinding_flags": [],
+      "case_ref": "case-505f43320e2b",
+      "claims": [],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "decision_date": "2026-07-31",
+      "file_sha256": "95ec4410e6c2bcdb99f4c4a366d925065398fe998290aebafa869c06faa90adb",
+      "formalize_prompt_sha256": "d7931403c2e0d594c3a745aaf47b4c68288ed280c6e881ed3fa9fb4cce99d1f6",
+      "kinds_seen_but_not_registered": [
+        "fraud"
+      ],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__6d1e9a007568__20261209172525996623.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__6d1e9a007568__20261209172547431909.json: count 'Count V': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__6d1e9a007568__20261209172547431909.json: count 'Count VII': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_402810": {
+      "blinding_flags": [],
+      "case_ref": "case-1a9f895d5833",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": null,
+              "disposition": "__no_count_of_this_kind__",
+              "ground": null,
+              "model": null,
+              "pinned": false,
+              "quote": ""
+            },
+            "google": {
+              "count_label": "Count I",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Plaintiff\u2019s fraud claim (Count I) is barred by the bootstrapping doctrine and therefore fails to state a claim."
+            },
+            "openai": {
+              "count_label": "Count I",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Plaintiff\u2019s fraud claim (Count I) is barred by the bootstrapping doctrine and therefore fails to state a claim."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "decision_date": "2026-10-29",
+      "file_sha256": "0743eb4c3f37d93d323927e8e58f6dac6e57548594ca3d3a12efba1cd5bb54ce",
+      "formalize_prompt_sha256": "50fa95e127b391a0bc338a0fa8d386b532128069a1bad5508a827625938fd4fd",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_402890": {
+      "blinding_flags": [],
+      "case_ref": "case-9f116e33175f",
+      "claims": [
+        {
+          "category": "implied_covenant",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "Mr. [PERSON 1] also fails to identify any gap in the ICOA or"
+            },
+            "google": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "Mr. [PERSON 1] also fails to identify any gap in the ICOA or any other alleged agreement that the implied covenant of good faith and fair dealing would fill."
+            },
+            "openai": {
+              "count_label": "Count II",
+              "disposition": "dismissed",
+              "ground": "implied_covenant_no_gap_or_duplicative",
+              "model": "gpt-5.4",
+              "pinned": false,
+              "quote": ""
+            }
+          }
+        },
+        {
+          "category": "promissory_estoppel",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Count IV",
+              "disposition": "dismissed",
+              "ground": "contract_governs_bars_estoppel",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "Accordingly, [COMPANY]\u2019s motion to dismiss regarding the promissory estoppel"
+            },
+            "google": {
+              "count_label": "Count IV",
+              "disposition": "dismissed",
+              "ground": "contract_governs_bars_estoppel",
+              "model": "gemini-3.1-pro",
+              "pinned": false,
+              "quote": ""
+            },
+            "openai": {
+              "count_label": "Count IV",
+              "disposition": "dismissed",
+              "ground": "contract_governs_bars_estoppel",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "Mr. [PERSON 1]\u2019s reliance on the governing nature of the ICOA (and other writings) is\nfatal to his promissory estoppel claim."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 4,
+        "google:gemini-3.1-pro": 4,
+        "openai:gpt-5.4": 4
+      },
+      "decision_date": "2026-10-30",
+      "file_sha256": "8823af021547ba33ed7b83e3b2aace3985b2268ab09949269334342748d59e08",
+      "formalize_prompt_sha256": "177ce4a1633f3c63a8a6e1b7bc26dd1f8e51686595923308d70ff5c7a4fe6866",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gpt-5.4__12d72df34ac4__20261209172718342949.json: count 'Count II': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement",
+        "gemini-3.1-pro__12d72df34ac4__20261209172747234719.json: count 'Count IV': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    },
+    "de_sup_404150": {
+      "blinding_flags": [
+        "the FACTS region contains 'the court concludes'",
+        "screener claude-opus-5-5 says the FACTS region reveals the ruling",
+        "screener gemini-3.1-pro says the FACTS region reveals the ruling",
+        "screener gpt-5.4 says the FACTS region reveals the ruling"
+      ],
+      "case_ref": "case-1cdebf9a0740",
+      "claims": [
+        {
+          "category": "fraud",
+          "labels_by_family": {
+            "anthropic": {
+              "count_label": "Fraudulent Inducement",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "claude-opus-5-5",
+              "pinned": true,
+              "quote": "In the absence of a false statement,"
+            },
+            "google": {
+              "count_label": "Fraudulent Inducement",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gemini-3.1-pro",
+              "pinned": true,
+              "quote": "[ENTITY 1]\u2019s claim fails from the start because she fails to identify a false statement."
+            },
+            "openai": {
+              "count_label": "Fraudulent Inducement",
+              "disposition": "dismissed",
+              "ground": "other_ground",
+              "model": "gpt-5.4",
+              "pinned": true,
+              "quote": "In the absence of a false statement, [ENTITY 1]\u2019s fraudulent inducement claim fails."
+            }
+          }
+        }
+      ],
+      "counts_labelled_by_family": {
+        "anthropic:claude-opus-5-5": 3,
+        "google:gemini-3.1-pro": 3,
+        "openai:gpt-5.4": 3
+      },
+      "decision_date": "2026-11-30",
+      "file_sha256": "06410f8d061a60ae8ac45c4b1ab83f9fde56a5cb655d56283161d28a9d02f590",
+      "formalize_prompt_sha256": "dbc39974d5edf98fe6c0a1b734cda023326e907688b0ceb321c8c7c35e360fe6",
+      "kinds_seen_but_not_registered": [],
+      "labeler_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ],
+      "notes": [
+        "gemini-3.1-pro__1bbea43f1698__20261209172843918540.json: count 'Intentional Infliction of Emotional Dist': its quote is not in the ANALYSIS region (or is under 20 characters); it can still disagree with other labelers but does not count toward agreement"
+      ],
+      "screener_families": [
+        "anthropic",
+        "google",
+        "openai"
+      ]
+    }
+  },
+  "code_sha256": {
+    "LICENSE": "303cfd209bc8364842feccfb08d20b05209ef045339d005098823ad70a77c5a8",
+    "README.md": "f9302d1e45f2c44a0df81052115a5fb293272783280fc9b80534d133baf06c07",
+    "SPEC.md": "8f8779c78d2d632c68a97ea227a03ddae53dfb9e91f3b259bfb228a3a5ac2d6b",
+    "backtest/PROTOCOL.md": "67a69d82787d6cb76df63ae0fc470af96d8ac57b402e15e64c78bbcb00dab7a2",
+    "backtest/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backtest/formalize.py": "bc30e4c12a4885180e63e8e69cd5b3ae0e3add387d48522cbf9a224c2638d70b",
+    "backtest/schema.py": "a9a7dd2c94d5b0815194a4c00c64c5957a5c4c7687d5f5c0cde2ed4f1daa5b66",
+    "backtest/score.py": "1da0ada8e0f8215c421dcd1dc7f28b7b4779e1170f3800f12994dc21cb6b4dc4",
+    "cases/ATTESTATIONS.json": "8998a37bb03ac8be64abda39d0f6b0c8098a1d346836bd25bf655b748f09e64c",
+    "cases/AUTHORITY.json": "62f94807c795cc9a57c4e4b378a6d9e116e92fc1644dfde72d798e79361d3fb5",
+    "cases/CASES.json": "9dd6aeba545f2fade7199a064c2e7b6ace1b2e956cea21f0f988925f4fcffdd5",
+    "cases/SOURCES/MANIFEST.json": "1409aaa7b797c2d35d32112735da40edf5dc2c01c7ba9a6b0dfeeae6aa2bef02",
+    "cases/SOURCES/abry_partners_891_A2d_1032.json": "0e2840cd29ff5de5618a24ac0be4312e2ee77fb40ea0954ce5c1aaf861fa8983",
+    "cases/SOURCES/central_mortgage_v_morgan_stanley_27_A3d_531.json": "82132b27010a90ecc8ef65f3825a96973d06d86fd7a1c2a359e858e79b7b82d1",
+    "cases/SOURCES/hexion_v_huntsman_965_A2d_715.json": "beddfa7a72617ff40610f8542d8e3c93aee10d6b87cc13512c92d190622f9b91",
+    "cases/SOURCES/kuratle_v_linden_green_N12C-03-079.pdf": "4726913dc246b4561e85fe70fda35dacf1e4d9dc115f76ae389a84237223a95d",
+    "cases/SOURCES/kuratle_v_linden_green_N12C-03-079.pdf.txt": "33cb11a9038fd736b42a3cb3b980caba3f9e35eb285ec7646ad3755b3df63493",
+    "cases/SOURCES/nemec_v_shrader_991_A2d_1120.json": "596134bd3769ae1a9ad5c8fc34ef73d49043f1515b815d3fcb928cea182fbafa",
+    "cases/SOURCES/siga_v_pharmathene_67_A3d_330.json": "222f3acef8e9c712d82e1052e7825d61b0670bc0cd28b41ebe138d8d467f8783",
+    "clause/CLAUSE_PACKET.json": "5125fb51f0da2ca7663f52820da6e167f614aa168ba5bcacf7d4fdb9cdeefe0c",
+    "clause/DRAPER_SETTLEMENT_CLAUSE.md": "8453259b07f3941d1475ec87f2cd3037ea69e5b921c15de95b9af122c21338b2",
+    "demo/contract_simulator.html": "780cc40213a32a159534284c142c626f0c56d0a967531ccb04373430c40f8238",
+    "discovery/EXPOSURE_AUDIT_13.json": "112c58398cad989d527011f1644eff20d69af3a26b51058f0c26f3114fbd1456",
+    "discovery/EXPOSURE_AUDIT_13_REAL_CONTRACTS.md": "37589b810ab3747d22878c90f510b05c90db1d00aa29afd70c82f8083b638ffe",
+    "eval/PROSE_MEDIATOR_OUTPUTS.json": "86df1557ba95e7b2acbc701a5aef579e44593f91878261fb68a077d1fbb6e4b1",
+    "eval/REPORT.md": "37527cb3d944cfb4ca63ce04c5e3ecb46b39b3cbc3541cec081b510f192a9251",
+    "eval/RESULTS.json": "69f297b0413ad73e8ab29ad09de59f9a42308605b66171300239703fa4dec603",
+    "eval/SCENARIOS.json": "cf86cb3d2864b565e29a75ecdaab006162a8f2f25e5020a0065ef5408d5d9288",
+    "eval/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eval/run_bakeoff.py": "934c9d6739ec45420355f2e0dc097769f009b299bd91eb012a0f4c7bfd44e804",
+    "eval_raw/CLAUDE_FOR_LEGAL_OUTPUTS.json": "066abc93d60dd86fa02caa2a1253084b005706bb1d6d089fa9af4e1288f30bcc",
+    "eval_raw/EXTRACTION_OUTPUTS.json": "9a88de9da85a71d4d31c69e28d889b4876e6dae8163c1dc4befca17254f18b3a",
+    "eval_raw/EXTRACTION_REPORT.md": "764c33c937c96a7d42a6046b418c5615c221440efa2264144dd25cae210e180f",
+    "eval_raw/EXTRACTION_RESULTS.json": "e0b4b9feb3ae78c787fbc72391dbce496f518df42f3b296d08ca4098aa437f72",
+    "eval_raw/EXTRACTION_V2_OUTPUTS.json": "022d66a9b5976512a7103f924c549bc22c96332d915b8b5908c6b3e9e36ba5cf",
+    "eval_raw/EXTRACTION_V2_REPORT.md": "cfe6f50ee72f5bf4778ae79d24b2d9a95114b31f72c7ee94a91739816a908ff8",
+    "eval_raw/EXTRACTION_V2_RESULTS.json": "96454706e7f1ca2ad94d97deef1c1cc27fab0eede0885d7dee87b4ead1792d42",
+    "eval_raw/GAMING_REDTEAM_OUTPUTS.json": "4e3e594fef3aa8977bcdf9ea71430e2e65ab8214a3589eb438f404d4a386da5b",
+    "eval_raw/GAMING_REPORT.md": "9e1387384f907f06eb1e3ea90cef250a51b33816a262ab7acf71c9d807bf0c6a",
+    "eval_raw/GAMING_RESULTS.json": "3be1c0dee9d91da4e464078f2bf911386fcc6df518188f13fe12d5ed9bb9c09d",
+    "eval_raw/MULTIMODEL_MEDIATOR_OUTPUTS.json": "dff0c9ecfe5d5e12ce67fca51b66ac1b16d6b3618883700ce41a24b6cc99e87d",
+    "eval_raw/MULTIMODEL_REPORT.md": "c32a98fff548d7df090e399816195f65c1fbc7b7a68eaa05e3536a5fc9c1b42a",
+    "eval_raw/MULTIMODEL_RESULTS.json": "900bf1eae0941f2c666ec10ad9396d4607dd147a808c8dbcba93b61d620bcd7c",
+    "eval_raw/RAW_BRIEFS.json": "7b63184da4b1d87337dbb01ca0f48490b10545f60c42d8b49b6d57881f4f5045",
+    "eval_raw/RAW_CONTRACT_AND_AUTHORITIES.json": "125f74b7121c9e45e5fab5ffc9f9d8249feb95f455ed6ea31a8fbe6d0685709e",
+    "eval_raw/RAW_MEDIATOR_OUTPUTS.json": "5484850bd34778a4ec9b084055e95ce632ebfb758c83299bf6b1ffb52f60345f",
+    "eval_raw/RAW_VS_COMPILED_REPORT.md": "532feb0ad05695f73faef06b6a79454c9a76c018168d7a672ab949a38c73aa88",
+    "eval_raw/RESULTS.json": "99a7d1e6dc9091857e98fd6c56142b2aeb5210247ca56ffedf36c76853eede01",
+    "eval_raw/SEC_EDGAR_9_CONTRACTS.json": "9da741a39ac0fd2cc83608f07ce05201563354c84ce39192ed66a66c5e7817fd",
+    "eval_raw/SEC_EDGAR_9_OUTPUTS.json": "30a146209e736ae2093fa512d4619ccd4c78be26dedecbfadc2877c6135d357a",
+    "eval_raw/SEC_EDGAR_9_REPORT.md": "680511f64965bf2af42275125c5fb056ee28d3265475daefb63746548c4ed653",
+    "eval_raw/SEC_EDGAR_9_RESULTS.json": "03c2e426d1c70a9761ff8491f3296af010f08774ab98eb194f757b53da76f002",
+    "eval_raw/SEC_FULLTEXT_25_CORPUS.json": "8d089f654c8daa3659509b8b14c3c1cc93748ad15430b705cdd7b7f192f43e1a",
+    "eval_raw/SEC_FULLTEXT_25_OUTPUTS.json": "2161e62439569a496a8843874275ce8f7da183a30b80e116c4c645738a8ceb8d",
+    "eval_raw/SEC_FULLTEXT_25_REPORT.md": "16edc41ed04ec1835557b17ba7eddb69a4e8d43dafa23235f21a8545fbf6b919",
+    "eval_raw/SEC_FULLTEXT_25_RESULTS.json": "c708db1f3496fac7552d7c7854d40cc4d777d44ea49ec2c8334e77851081356b",
+    "eval_raw/UNSEEN_18_OUTPUTS.json": "c07e571e719873ed80b9055072e6953d914ce7c960caca179b05f38d0045d428",
+    "eval_raw/UNSEEN_18_REPORT.md": "dc9e51e4b4cb1b914c6adcc7c97fa2078d7ba3613e0cce1ba37f655546be8ef3",
+    "eval_raw/UNSEEN_18_RESULTS.json": "3f4788eb58c7651cd9080d83e527a25cd1893c2d4998f0db2491879f55010915",
+    "eval_raw/UNSEEN_CONTRACTS_18.json": "7d698148b216be3aab80afabc5e46a77f8b130346ea9fe4c28c13ca84c55ac09",
+    "eval_raw/UNSEEN_REALSCALE_18.json": "324c95660a16d7b4e0d97789bdb756e3eca2d3a9a2abda9b3d1634414583587d",
+    "eval_raw/UNSEEN_REALSCALE_18_OUTPUTS.json": "5e2313d732ced36ed6d9aa867dadf1c98c44292b6f8d87463b5993f09580a5a0",
+    "eval_raw/__init__.py": "be1add00abbfa03d98882b6d01d5cb25a7ed068f15d9cd44c9c477326e05e892",
+    "eval_raw/generate_realscale_18.py": "1434a30c06cbb5eedd2f29b085099155a7007cfb13b98037f7b5bb20c1f8353a",
+    "eval_raw/generate_sec_edgar_9.py": "2612ca15e261ac217e192bf39a7373810da50448ccc66f8ba67353af230bc2d3",
+    "eval_raw/generate_unseen_18.py": "4a4e1b1d8e42187a53deaf22447533cdca302c1a05d16cc5ee7aac4270146f1f",
+    "eval_raw/run_extraction_bakeoff.py": "dfceb6d7c0a1aaea08e77aee79e920669d4b37648cca2835234492496b18080f",
+    "eval_raw/run_extraction_v2_ablation.py": "7177e09dce373bb5daecb271643bdc561e589032a68fe6e58687ab6b500bbb34",
+    "eval_raw/run_gaming_experiment.py": "7e54f4b4bbfb95d819217d0befb88f3967b7f88a77ae87a548660c6b5e07e507",
+    "eval_raw/run_multimodel_bakeoff.py": "9f5d8f0d14464dc712e7b2b7631cb3d0815a4aca8f5f4f3ddc820aad8ad4dac0",
+    "eval_raw/run_raw_bakeoff.py": "1739f95de8c6e684025fdb41c72a327153bc6d73970ba48efcf0ac4f8159590b",
+    "eval_raw/run_sec_edgar_benchmark.py": "b222e0df810dc66ea0f4c45549c3c394dcb28b84a9ceef0e98fc0acd793e3149",
+    "eval_raw/run_sec_fulltext_25.py": "f3f03bf9902633976c4a2ab75e3fb09d01a0da6b928cebe3909b86d6836eb2b1",
+    "eval_raw/run_unseen_benchmark.py": "57baf2d02340d14cc54a58d9bb4cf4584d838f76a8a167e3e079b90fcc9ee341",
+    "harness/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "harness/model_run.py": "1fa030b39e91ccdb19dfe44ef65360dba7de0eeb538293c2bfd4c8ca3a4b2c6f",
+    "kernel/DealGraph.lean": "1f8c11d1c0ce88194773cef95c687de28eb9b9af73dcd87d8e2c7632351ac52d",
+    "kernel/Model.lean": "03e6a831032f6799da36a23c761655f123a64a0ca273e00b086208a4e161b8fe",
+    "kernel/TOOLCHAIN_PIN.json": "6dd9e24f14196764a3e2f88f1838ba6324d438bc3c833b2d16e8e5fc1846b597",
+    "kernel/Waterfall.lean": "087ace85b9438b1c5228d1cd0a28b81cb6643ce384d3d5c13893b6960231aaee",
+    "kernel/__init__.py": "5a80d9694cae7d7df13d8d948a304a1cbeec0720417e6b60add1738aa3b9027b",
+    "kernel/verify_settlement.py": "d84c0cb8c48d7acc9aad55be3e28a1af0f3ba8c94b7e856bb49885137203ecdd",
+    "mechanism/FRAMEGRAPH.md": "8783b1446c7031c73d829d2837bb4e119720e7ad7be584edd3847ea7f2304765",
+    "mechanism/PROTOCOL.md": "acfa7c14c325cc7529130fc490efc443ffc749895129f3b22117053157d4484e",
+    "mechanism/__init__.py": "388eeddb248f9359a415184d6a70ae9a5a20d272af7163a5caf60f69460eab7c",
+    "mechanism/claim_pruner.py": "8c4888c7c017f767a103945dcbaae00b2e5ba17542751fb547ed0d07f9e8e6d3",
+    "mechanism/deal_graph.py": "43f55917ca4704162d4616b3c7d02f2017939b73337130e2ec12a3d3ea38af13",
+    "mechanism/elicitation.py": "47b7447db50b6e7a7234659565667d796efec448f41f8d65ed7c1b950fbd5bc6",
+    "mechanism/frame_graph.py": "478cc78ed0347eb8bbc82dcdec3fc84435bb1f7e5daccf3e0f0ffadb8f421bd5",
+    "mechanism/rule_graph.py": "fb18989f65259e53e0bbb05c83abd8613062f8236ca0bd64358e8ef1fd4274d5",
+    "mechanism/waterfall.py": "c29afca5b216435fc5bc1383ace80a20f0f9f300b4997644885ecb0e00b6114f",
+    "mechanism/zopa_pareto.py": "0140ac1eaf28f07a188c171ea2cf4c3c10614ea4922e53e855b2edd0dfc36974",
+    "rules/COVERAGE.json": "88444e5ef31d3deb950c78be5c10ce546d872530559cd9ffd410642b41d40875",
+    "rules/LEGAL_RULES.json": "456283dc58119e4aad038573bb6502619b2b6439bf779abcb0d767e789c1e917",
+    "scripts/verify_sources.py": "ce31a72aba6f7c04d9c59cb32fc3ac0bb4b094413147a1afed52bb010f4cac1b",
+    "shared/__init__.py": "6d7e9ba038d4637413aab99dc7ac3c174a341ead63d836a68fed938aef64167c",
+    "shared/schema.py": "cab12fa18a55c8d6fb54613b91b9439ecb332280e4f8e7a6f2f1837a00694d2c",
+    "tests/__init__.py": "b4af68612c408a4ec03e112c1200bd70bd05d5e40483296d79713bb0af3fdc52",
+    "tests/fixtures/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/fixtures/legacy_claim_pruner.py": "9599305e407a02bde1246c2984ff32cf78780e090a1387abed5425a6c3a8d6f0",
+    "tests/test_backtest.py": "7ed84da986880d381a5c8f9b12d1e603a9ec7547ac5d37745ce720a4a84499e1",
+    "tests/test_bakeoff.py": "880a859c0765081c49b9aadcd3220b4843397bdb243c2f0f0d44a50a3907f97c",
+    "tests/test_claim_pruning.py": "ef19c61f7dcc1c2f6eefd58e55df58367639324698f5cb808067d55f8416c477",
+    "tests/test_claude_for_legal.py": "cf0c99c521b286e43bd57b6d0f08a5ece48356dcadf736bc0bec91c340cc8158",
+    "tests/test_clause_packet.py": "c6d234279ef157652e8e91eb573ac797d48e318dd7e8e9347e7030e8ffec496e",
+    "tests/test_deal_graph.py": "43ffdc356ad6732648b97d9d725b4c5c7bb9e3be44a598e451379386fcc5d929",
+    "tests/test_elicitation.py": "44c645dfe17017d6ea9be670f4fb1699712267a5e097fad1d5aaee2c75e6c127",
+    "tests/test_extraction_bakeoff.py": "c303aa35a70ed438cf5c0d62574b83f4d0cdaee33e9eb7c507482652fca0727d",
+    "tests/test_extraction_v2_ablation.py": "7407aae6ffea857cb2eea46199ae2254d2d2a65c359e2dcdf3fa7b8cc0496bdc",
+    "tests/test_frame_graph.py": "e188f1336a0db08c8b4bfc761b928d1e9f95f7a6f9f635f999a309f3c62984db",
+    "tests/test_lean_kernel.py": "1ee3b4ef5de4a72c39cfb965f90ca49c6d80e9a3ffee2735c076298707abad13",
+    "tests/test_model_run.py": "48d3290a0e46154a4e3d1fc11726a55e61efa4e172af359412afbeb90cb675fe",
+    "tests/test_multimodel_bakeoff.py": "9c6806f8cf5796e6a38d94ad44ff2872870f0e825e80a1f8b71fbf25babfb512",
+    "tests/test_raw_bakeoff.py": "12783456f03b194a7e2a2447c5c17f8b3d86daffdf6e97d38ef6ceaf00d551b8",
+    "tests/test_rule_graph.py": "13b815af290f1558186da9ff53a06163295dcb2080e89ed92624f61d9f2baea1",
+    "tests/test_waterfall_and_sealed.py": "c2cfbfa46a6714b328aa1dc14d8ffd70e2dc2c5f58db16a873b6f5799b46be99",
+    "tests/test_zopa_pareto.py": "5f8ca0e17adf2c9af8aedba63294bb7954c0c430dd763fdb067909b509e7b395",
+    "tools/call_model.py": "df95cb8e92701e21f68253be2827926b71fed54095a0df26908eb0b8d28472e3"
+  },
+  "cutoff_buffer_days": 90,
+  "expected_runs": [
+    [
+      "de_ch_390070",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_390070",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_390070",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_390370",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_390370",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_390370",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_390530",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_390530",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_390530",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_390890",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_390890",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_390890",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_393260",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_393260",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_393260",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_393440",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_393440",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_393440",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_393700",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_393700",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_393700",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_393810",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_393810",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_393810",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_394050",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_394050",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_394050",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_394330",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_394330",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_394330",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_394970",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_394970",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_394970",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_395120",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_395120",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_395120",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_395180",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_395180",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_395180",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_395210",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_395210",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_395210",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_395890",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_395890",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_395890",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_396280",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_396280",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_396280",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_396350",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_396350",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_396350",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_397170",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_397170",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_397170",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_397450",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_397450",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_397450",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_397550",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_397550",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_397550",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_397580",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_397580",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_397580",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_397670",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_397670",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_397670",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_397760",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_397760",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_397760",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_398430",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_398430",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_398430",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_399060",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_399060",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_399060",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_399100",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_399100",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_399100",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_399350",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_399350",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_399350",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_399590",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_399590",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_399590",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_399800",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_399800",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_399800",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_400530",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_400530",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_400530",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_401510",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_401510",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_401510",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_402350",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_402350",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_402350",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_403930",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_403930",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_403930",
+      "gpt-5.4"
+    ],
+    [
+      "de_ch_404170",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_ch_404170",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_ch_404170",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_390010",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_390010",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_390010",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_391420",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_391420",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_391420",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_392980",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_392980",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_392980",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_393730",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_393730",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_393730",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_394140",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_394140",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_394140",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_395020",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_395020",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_395020",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_395730",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_395730",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_395730",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_396240",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_396240",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_396240",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_397070",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_397070",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_397070",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_400010",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_400010",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_400010",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_400020",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_400020",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_400020",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_400040",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_400040",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_400040",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_400050",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_400050",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_400050",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_401130",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_401130",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_401130",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_401270",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_401270",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_401270",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_402810",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_402810",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_402810",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_402890",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_402890",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_402890",
+      "gpt-5.4"
+    ],
+    [
+      "de_sup_404150",
+      "claude-opus-5-5"
+    ],
+    [
+      "de_sup_404150",
+      "gemini-3.1-pro"
+    ],
+    [
+      "de_sup_404150",
+      "gpt-5.4"
+    ]
+  ],
+  "formalizers": [
+    "claude-opus-5-5",
+    "gemini-3.1-pro",
+    "gpt-5.4"
+  ],
+  "generation": 1,
+  "models_sha256": "5acfa832a786b70d4c96e2d2c073a97f84c4f1ae6d6a113489891aeb49c4f53b",
+  "protocol_sha256": "67a69d82787d6cb76df63ae0fc470af96d8ac57b402e15e64c78bbcb00dab7a2",
+  "registered_at_utc": "2026-12-09T17:29:16.733349+00:00",
+  "registration_sha256": "9aa102ffffcd4c54bea52b0d09702e432e64c4cc62e7a9405142f7049b9c7453",
+  "rule_graph_sha256": "fe62437b26d6aa0df0613062ced851ad27e78f0b8c5193c5db2ccd9c1c62d007",
+  "run_files": {
+    "claude-opus-5-5__056eb5dc5a99__20261209164314443743.json": "af968c14e3c03965f65fbd2ee3cdfde1d1b54549d7fa01b5f5d0586e53836c79",
+    "claude-opus-5-5__06570f20c2d0__20261209162641181503.json": "40bd43499c9b51918a86bb1f839b2f43eab8d89e9258619f1271bc282e5aa398",
+    "claude-opus-5-5__095d7c3a350e__20261209164803578495.json": "f482fd42662d980c402762d3a50125d492e36f028bae538b2861810b25e26ead",
+    "claude-opus-5-5__0bea3650f7cf__20261209164510513518.json": "41e69c9fa4c1b23195b2a46939b5708a4df1dd841c112c88ee02b1297ef29759",
+    "claude-opus-5-5__0c9600982066__20261209172042811853.json": "1739f278d510dc8bb134a30c28558ee58e870127ba624180fbe62c88a11cfb08",
+    "claude-opus-5-5__12d72df34ac4__20261209172805477908.json": "17a64027a61ce19af2b162ecaa6999b262192339d331b2cd8544fd44f4d320db",
+    "claude-opus-5-5__1415a5fcdac1__20261209162534558291.json": "11d941dd963ce8aa3580ae038f1e3a257c825297595fc7fa7098f65e2c62dd83",
+    "claude-opus-5-5__15ad95d8b3a1__20261209172114969879.json": "814f3efc2c2c8b043122050fbbb40cd031863b63cc7a2fd6a8d6cbca203d1675",
+    "claude-opus-5-5__1a7aeca513e7__20261209162458970851.json": "9e4060be00af9a1bb1cf6f123ad76a5ac34de3887b5eb1820883024651c078e4",
+    "claude-opus-5-5__1b643f535940__20261209171707179178.json": "29830825a7004708c586a4ab67be1a51d59e6e484cb54687f7760a9a7c67963b",
+    "claude-opus-5-5__1b6cfbd615f8__20261209164016446684.json": "a3e4d3e44ca78eb1b9042f10c8571cc7c777fef435fb5ce8837b56bc57b99356",
+    "claude-opus-5-5__1bbea43f1698__20261209172900412748.json": "294759ce3b848841321c283692c4d4d8cfecbde034f5d6b7c606778f488e9de2",
+    "claude-opus-5-5__1de74584760b__20261209164942107840.json": "692911e407d831bb8e67c797fc44c132ab8bf87c23b68b9e502c2d974d3049d8",
+    "claude-opus-5-5__1e0aad6cf508__20261209163103762111.json": "2373b907da0583ee4f31036a8ce3503f2f3113deb328f71106f7082510901f7d",
+    "claude-opus-5-5__1f765d453ac8__20261209171540860330.json": "680f54e0515eb6985e3db1f9c2710a4f95a1978c39e6ad951836d9f82571031f",
+    "claude-opus-5-5__23ad64f1eeac__20261209165910837277.json": "ebb11b5a553e1d2fd3abdc8485a3c494fbc98661abaa3449f9ab746996b6f105",
+    "claude-opus-5-5__26a6a0ef2ce4__20261209170443868335.json": "c01dfe020233e4cae3927f910e025f1c4b05b884b382b95aa15636474ba1f4a8",
+    "claude-opus-5-5__29bd01320d27__20261209163229394119.json": "e78b8414a675ee4ef10f4ea11b18ba5b20a5ca00c8281f9e95432f4af3533ffc",
+    "claude-opus-5-5__2aef27c6e0e3__20261209165340049488.json": "1e7fd8355269658614a5da7def91eccbf1f3b85d49d885608d95018039957f36",
+    "claude-opus-5-5__2afd8db32577__20261209163354762002.json": "61db8c69be1c9fa056496b753fcd7d4535022cf4e3d9c960710be5a399ae47cc",
+    "claude-opus-5-5__2d93252f4373__20261209172656336256.json": "4bed11837f1d5d74f8fd452e7d9771da8068238a3d38728bd6b64b7145e5caaf",
+    "claude-opus-5-5__2da7998f3f7d__20261209170958459893.json": "743324cd4dbbdb23b6256880dff6f9b9ea8c5268ee9a1ebc456ed7c755aa4f0c",
+    "claude-opus-5-5__31b150b9296f__20261209162303634354.json": "3eaee82b2550dc4322f7c003b2233a5486bb3475576e531e369a179e41b673d7",
+    "claude-opus-5-5__32bee59d0f2a__20261209165848941430.json": "3fabf2c0aeebd785857ffcff6b1dab93e9b7ebed9322426db6c69c0d35dd61c8",
+    "claude-opus-5-5__34a2588b5260__20261209164833789941.json": "ff18dd90c649cc7941d96ec656dc7c863043037eeb76fef32278993306734a39",
+    "claude-opus-5-5__37bcc78b95cd__20261209170813362949.json": "68f85ff91d19fa509ee09610ed5dd03d96b0cabc91a4f809783d26b83388958f",
+    "claude-opus-5-5__3be9badaa6be__20261209171845471430.json": "d826123f17cc2ffb36e7fed135253e5d3cd520e9c0ac6dc6d19fe4f67331ea36",
+    "claude-opus-5-5__3c91e85588c0__20261209171631947265.json": "13dddd56f9c5b393d4f54c52623201f98394801ed162ec037e34d9946b73d83e",
+    "claude-opus-5-5__3d35db42b33d__20261209171824657289.json": "79e7837f59fe71ff73c6bb6a0daba0c9963a69b00bae9c141d6b59da5bfb64e7",
+    "claude-opus-5-5__3f78de033f50__20261209165507068201.json": "11dc707f76ae03a06005fd708843d4d1e9635754d587e4c4e9adcbce05d460ee",
+    "claude-opus-5-5__3ff00a80c9ec__20261209165151663862.json": "4c52298b38a7785c1af65c84333c6aa25e57a97f5c8e4c733f56be8a838bfa41",
+    "claude-opus-5-5__40163e525b68__20261209171323130847.json": "324760fce1247d237bf2778e4513f309f9670694d64b4ede41a862ba3ab6eb23",
+    "claude-opus-5-5__423eea5188ff__20261209164347574529.json": "be3fbdb315798e35745a049fc601aefc628bc7e29e56c17c40f71993c530d9d2",
+    "claude-opus-5-5__45d9aa5614f3__20261209162337911964.json": "c92b4b13a90ce4d3944bb16e3d4c899744c46b40c7b4351875783ad2c5b905fd",
+    "claude-opus-5-5__4aa1e524000d__20261209171302253651.json": "4c08f0532614eb857d188f24e4d097e95a98563b2516defdf4fee7a04846d503",
+    "claude-opus-5-5__4f4c2aa4d82e__20261209172418985996.json": "bb89576a3de702ccad664cd094de26fda3c223c1cb093153e71df4854d7819a9",
+    "claude-opus-5-5__573e8af0b7d8__20261209171208757420.json": "f329e7b233738b4f4192a8931a1576193847eeba990d887aeda927724dc603e7",
+    "claude-opus-5-5__57bb8e94e013__20261209171134452743.json": "830c8736d66ccaf3d39111bb35816b7965b1b3877fe4a4ce0f1dfc4c181e4485",
+    "claude-opus-5-5__607868f44e24__20261209165621534334.json": "29992c70ead9d3db08033872dacf224c9d59df0fc6e30296b21b9422079d8a81",
+    "claude-opus-5-5__64916ec86b14__20261209163028171714.json": "08488650ba0fe85718f2c1d914fa1d8dcf132d668ec96d53cf981f612b05167f",
+    "claude-opus-5-5__661219aac7d0__20261209171905119719.json": "ab39d5eb4ff0429f51b2793d70b26e9faebb9187d54fa71378509287749b313c",
+    "claude-opus-5-5__69b6f452a197__20261209164045127951.json": "2c2c5b529ed6916844f12d28a4d9c77fcaba65dd807f007f3a33d915bbc9fd27",
+    "claude-opus-5-5__6d1e9a007568__20261209172603577652.json": "f7970ff0fce94f6e7c12599b497b8a7460d87f7cae7ef9632d69e52d12309b54",
+    "claude-opus-5-5__6db72889d41a__20261209170650129063.json": "c6c02417668fa7c440a72ffaa487af50c08611758a18944e291d1c045a7b3781",
+    "claude-opus-5-5__73dc6004ef2c__20261209172522512193.json": "3c496592ddafc1b11bb70db382088b8ac0fde4dd4ce03431cd029e0eeb1d871e",
+    "claude-opus-5-5__751354d42e21__20261209165112723774.json": "05a9882eac67c417b3c167f173b66f4f31d82817621609ac05336289a67900fe",
+    "claude-opus-5-5__7535cb113cb3__20261209171727679822.json": "20eefd3590a79caef7e6c64fd5c24f7ffdff173de0e8da139de67e18fdf413c2",
+    "claude-opus-5-5__754185e69c50__20261209170226901517.json": "af7309f9dc358d495ce1cc296cec4deb55d629b6e51f7efb4d97026dead180de",
+    "claude-opus-5-5__7c2c4caa3148__20261209170112573475.json": "eba88580befd38f7b727bd44315747a835250632577f6f0bbac698d1b169009a",
+    "claude-opus-5-5__7edbe8c603a0__20261209165812164432.json": "8b4a6ce1dca364a2af154db312f512b800582332e71e75ad0d4956c7acdb1a92",
+    "claude-opus-5-5__806b19181f9d__20261209165252432443.json": "47ec0d963938576aa6d57e00fabbfab26b4b5a7184e80a4c19878f3f1d160f46",
+    "claude-opus-5-5__85219000edb2__20261209171610282938.json": "0493051f6813ab9205b73f99fab7d8c83985a5d1135da5bf1d8e8afb77870a72",
+    "claude-opus-5-5__867e6210ffa4__20261209165555685805.json": "d48670decb753d5ae84a1502f07c39b479811e9e9c69bcfae81065c65a3f7c90",
+    "claude-opus-5-5__869fe352ddff__20261209163328393413.json": "6314946754855163b61dadff3cd354ed09c876e9befe48fceacbc6504583d2d8",
+    "claude-opus-5-5__879c970aa9d3__20261209170018737202.json": "9536685d6f306e5cc313cfd3ddd29f74087a04363e6fa1c4f241347c0cbcd66a",
+    "claude-opus-5-5__89ca3e7edb01__20261209162412298734.json": "e3195053f04d0baf5a45f8fcd1ee438536c58e24fce9cb491edc44d764565a9b",
+    "claude-opus-5-5__8b4e07dd1a84__20261209162604708684.json": "5e7474a7c8c2b977e6f8deb332154c81d9a7f44b48c3bf8dc96b9fa4365bea8c",
+    "claude-opus-5-5__8bc3fb2c7457__20261209164446727207.json": "b1790253f048c7e2554f825a623cdf2f6be9e8fae3afc1e57c62a95181b55e1f",
+    "claude-opus-5-5__8bedc9fc0123__20261209165528325551.json": "44c570d08c2abe3a68dc999a8fbc499a5439dbcf6dd43dd6f4a24c96011c261d",
+    "claude-opus-5-5__8c07c9a3e266__20261209162803150735.json": "ad5a5bd8b6e51682cc15f6d43e48ba66d6af7d072f843e7951b648e974107a44",
+    "claude-opus-5-5__8cc3da65c121__20261209165227683714.json": "4ab7fcd777c28db7e2d97faff5a044dd744386a69a8731f97a11f7c3051b1792",
+    "claude-opus-5-5__8de525a1c154__20261209170052460586.json": "3862f6b791ffd52963ef4ffeee534562b31f61b3860a9657186f26f934abe545",
+    "claude-opus-5-5__91688c5c2dc2__20261209165318766383.json": "c25ffd42eca370725e4f8491a7c5991e39e87b138bc18feaf648e68fc91d76ca",
+    "claude-opus-5-5__92fab1ab94cb__20261209171507877731.json": "d33c67606a2f6e8dd81061dd40ff707f158859a35a1f7a8bb76ded6c199bb4bb",
+    "claude-opus-5-5__9545c9b6c86f__20261209170901333866.json": "27c3dd24bfa64004c527539572d613518e361e4c3a4ff125f655925d4ccba9e7",
+    "claude-opus-5-5__9708f461702e__20261209170923705218.json": "369d038d834812c588dde585476c4a69e85855cd86e9fe096c2b1d2a901ef991",
+    "claude-opus-5-5__9794f713452a__20261209165952460224.json": "802fe49e5b2fe890cab406fccc6c6db41e01e6b73b963adb4e54186d1b3a6ee3",
+    "claude-opus-5-5__97f7d62ce61f__20261209165747676350.json": "bf8cf6f4d3c1e1398980332b8a1d8f46e8d350383aa1a7e812090781542ce6ec",
+    "claude-opus-5-5__98181baa6560__20261209163206345354.json": "7ee5ee274c3ddf1d79f3f2a83694d3731f61d8fe62f7e86fc68b0daf5677c7a3",
+    "claude-opus-5-5__996c4c283060__20261209172830265330.json": "871c9d900345c0a8fda3e94b77a0b25e5c0942a27049d4b6b75cd819c62bcb5c",
+    "claude-opus-5-5__9ad1a253e7d4__20261209171431598132.json": "2205deb5bc9af64d41692a302848016e5d3452518a3647d746bab1ebb0500294",
+    "claude-opus-5-5__9ee57460d5d4__20261209170832803411.json": "342dc8e29508328462253d86c7b393efe24d87f644ef39893533292bba6fdeea",
+    "claude-opus-5-5__a0651ed17272__20261209163557822857.json": "8f35ca442eb54e74e13bb7e81a9ab89ff3d39445ca69e02041e978cff6bf5ca6",
+    "claude-opus-5-5__a720ff62a7ed__20261209172304209361.json": "955ea68e53ded4f8da60a39d59efe8a3c9c1dfc4b8848abe9995d5be066949d5",
+    "claude-opus-5-5__a8430a38ef61__20261209170258636042.json": "a67d94b29d217e8a197c7cf69d559a17f34dfb37c33eb6467b56da5d87b61365",
+    "claude-opus-5-5__b1b153e14646__20261209170738101137.json": "1ac84f6adfd162fd104af09076807d6ff5d60dc6721a12958727db3dfb40d460",
+    "claude-opus-5-5__b28c08d7191e__20261209163627912631.json": "93393b42160350944221f375182585b9c217e006e9ed21745aec72264b3cf443",
+    "claude-opus-5-5__b38a8d1cf0f5__20261209164142918834.json": "d13417f955df6c1e6274bb938078d51ad41109abc6aa2fd94d8087ac1c0e2567",
+    "claude-opus-5-5__ba0298136fe6__20261209171226644491.json": "ec518daa56261953bab4aa0ec660aa9c07646cf7dc4ecba377c3e6064f90291a",
+    "claude-opus-5-5__c00375395ee3__20261209170717938186.json": "0b44755111e54c841a8cc2fa175114cc1e7986817b23d95236e10b5c1e3f4254",
+    "claude-opus-5-5__c130e26240d4__20261209163746888676.json": "8cdc42abab44f7e5d55e0b6d4ab8ab6ab395bb732104cb4f82826432962a6920",
+    "claude-opus-5-5__c3c20f291b55__20261209164913255804.json": "e0f022a6f4ee028d55f9f2114e06e6a755acddaa012714c9e6554d0043d6a92f",
+    "claude-opus-5-5__c3c279d43758__20261209162704967314.json": "3a60b3fba70893420ab8a467e1b300696457bed014aa075b61a5c94c59784a65",
+    "claude-opus-5-5__c597d2fca986__20261209170514393746.json": "d519057698500971886bc23be9897aa706f35555a0eff97c14fb3816b6ec168c",
+    "claude-opus-5-5__c70689423cdc__20261209171759425049.json": "98c8fe29275cc3aba040861ed61ed348d84d44bfbd6811e9e12180c0b93d7055",
+    "claude-opus-5-5__c879cedb2813__20261209162441174129.json": "0b6512462540fb8307db0c7daec5f6bd4a88a484ad11b469d6fb6ecbd4d1cca2",
+    "claude-opus-5-5__d2998e9e6004__20261209163722658081.json": "64b599c032449bd0d49ccec2958b2bfcc01876916c4195f635600e20ab228c76",
+    "claude-opus-5-5__d410177c0e4d__20261209163840097751.json": "d81b498d330be31a812bf2ff33be094f19aeab3435573036735c0de0e03d68b1",
+    "claude-opus-5-5__d423c600f8da__20261209162735671658.json": "f0d06fbeecff1474a8795d89f08a014cdbce547d7c3e8ad7d04a15d3b8d93e53",
+    "claude-opus-5-5__d43a0c21728c__20261209171015954260.json": "87eb53016de167965e291051d48033b470c9596fb31681de94d09a030aea66d0",
+    "claude-opus-5-5__d45c1816bec0__20261209172629718040.json": "79120b44bd6da14c2fa9f3696112b63d855b3be9c1c3abcc23ffc150b7fb2e1c",
+    "claude-opus-5-5__d5be9c382663__20261209172501594183.json": "b8b1031b236bf6980695bd773a4554c4e03ceb1971269bb1264c1cc8255f140c",
+    "claude-opus-5-5__d77403e00b7e__20261209171109287224.json": "428b6f5ff40ad732f1ddd500ef848f75a078abc27bb1fc56cdae013cc8b638ac",
+    "claude-opus-5-5__d9b612ffdfe9__20261209164211087560.json": "97a92d06c6260041975f308bd17e4a1ba4b05752b745d2a3f64b35024da2fca9",
+    "claude-opus-5-5__df4a838db2cd__20261209164247973505.json": "ff8c84160e4e96476faabd4a31426e943d9eec317cb53c884e9493ddbe42dab0",
+    "claude-opus-5-5__e2e90310eebc__20261209171406390743.json": "3610339ff610b5c29d83083327f98fe7b641b7512585c995d837418ed3cc2a10",
+    "claude-opus-5-5__e911f04a4720__20261209164411228201.json": "b8134bb74ddeb171a1a14e94dfb1b2cd7744fa4c857ce40bf999631552ce2350",
+    "claude-opus-5-5__eb552940eb5f__20261209172235935802.json": "64fc5a0651356cafc8aaa09d4f90005989e79bf08c2555ba55598a627deaa239",
+    "claude-opus-5-5__f0e683438f3c__20261209163902554874.json": "16228607e3fd8634f7ace95d842fa421e6a94496c8c4d35bfe76bccc7b79c0f1",
+    "claude-opus-5-5__f28ea28315e4__20261209170620226018.json": "1f43cddd6ae181a5323d142fa959339bb26c810e42fa63e3e2de546d0d65a085",
+    "claude-opus-5-5__f56c0253be9a__20261209162842927592.json": "484ac7372bbe0db1c15399f31f28001b35a20bae022d13fd245d7eedcd48a0ae",
+    "claude-opus-5-5__faae5e4062c6__20261209162905872594.json": "ecc0e751f984b00a87991a15b20674a5f82f3a65caed10557967c0190a79eeb3",
+    "claude-opus-5-5__fbe1d8e64324__20261209172347683458.json": "0f1a893c7b395c56d9e3186c203b6b6a7f42613f096ff02cfe612957aa99c7bd",
+    "claude-opus-5-5__ff187f6d29d3__20261209172714427350.json": "08d8136220141cf5e4f38a744e71ee75ff66c3ea0d1ac0907c1c51f32989be9e",
+    "gemini-3.1-pro__056eb5dc5a99__20261209164259931826.json": "7b3fa6caeb8da9f639db8085ffd8b37c161b7203f386641766f81e8c9f32df03",
+    "gemini-3.1-pro__06570f20c2d0__20261209162626102651.json": "4e50e6659774c75aeda8651028bed98707c696ac0b98faaebe894f727d12cb6f",
+    "gemini-3.1-pro__095d7c3a350e__20261209164729716016.json": "27c0a8752cd3e88306be5bcfee221e480fe0846697449cd2cec48b6c0cb839cb",
+    "gemini-3.1-pro__0bea3650f7cf__20261209164501238217.json": "b50c9473611537291c99f9df20dc250f2f939108d4b292d00bcd2a2927c10c6a",
+    "gemini-3.1-pro__0c9600982066__20261209172013753727.json": "dcfbaeb6ddbd43ebbd39394350a24660ac6d96607f05e7c984776bb2ae01bb1d",
+    "gemini-3.1-pro__12d72df34ac4__20261209172747234719.json": "f7db3c71f797a710b581b4fe5075cfbdb15a2a1bb3cb400cd0b96db9af7270b4",
+    "gemini-3.1-pro__1415a5fcdac1__20261209162522109162.json": "d3db869ddbb5ec9506df2b6b5c8916c0a1da18e54147686bcadaf8dbb125c5e3",
+    "gemini-3.1-pro__15ad95d8b3a1__20261209172104301882.json": "4d611fd50d898e557218f0e1caed656c67d9a88b071130131e76bea4c3f33cfd",
+    "gemini-3.1-pro__1a7aeca513e7__20261209162453286669.json": "517e1dafab14af61acca672b6c06dc3487db00b06329fc63c6d397b53d396182",
+    "gemini-3.1-pro__1b643f535940__20261209171649743409.json": "9a881317441d028281e14dfa11f004e6be287f57b7804da85edb8f31e6c292cb",
+    "gemini-3.1-pro__1b6cfbd615f8__20261209163952086049.json": "68cf5380e49a21cdbd2e61f3001bdf0d973b18b7c51c6029989705914f2fbab2",
+    "gemini-3.1-pro__1bbea43f1698__20261209172843918540.json": "bee3a926b13aacd7dfa5cfc41f98962b463822a773165d6891f95814bd6c5ce5",
+    "gemini-3.1-pro__1de74584760b__20261209164930262271.json": "951efc216e3f54452032aba3560631bcafba3373a90e13e08e64115f92c55b95",
+    "gemini-3.1-pro__1e0aad6cf508__20261209163049632829.json": "0606abc6a7ecf0dc2871820f19e7602a399ee53ccbd90f8fd6b85a145d68b381",
+    "gemini-3.1-pro__1f765d453ac8__20261209171529237778.json": "52784f288859b27490a7f0e2bc05e8b60f4e286c788ee1cb90a96e8353237fbd",
+    "gemini-3.1-pro__23ad64f1eeac__20261209165903440536.json": "04c6dfc1b7a133f62004e60506edd442cbcf11d813c346decd102e43bca97ca2",
+    "gemini-3.1-pro__26a6a0ef2ce4__20261209170410980718.json": "cf1c1944476d76a3dbb36b6700c8fbb34fc4375c9e67d81559dcfe67c2f9a453",
+    "gemini-3.1-pro__29bd01320d27__20261209163220123352.json": "9fa55d3645cedebded06b3c436e4672a3a197ef03e9d23a3f470f5eb2c9fdb04",
+    "gemini-3.1-pro__2aef27c6e0e3__20261209165332150994.json": "f36179ed04a270775089838e30e6b8c5273c4ea29a78538316502487667c33ea",
+    "gemini-3.1-pro__2afd8db32577__20261209163348158769.json": "06d13edf51b0ea75021e41ce8253e66dd1370758d9e697c202ea8fd10d3e6c86",
+    "gemini-3.1-pro__2d93252f4373__20261209172642714586.json": "0bda7ab423c5f21d34ad756ec52a03a9af5009051ba2ac8e9b0b36f78bbfcaa2",
+    "gemini-3.1-pro__2da7998f3f7d__20261209170941912602.json": "564452e0140ecab9de6b570f46b88161a9fb1cc5d1d14a51938e89d76a40bfa1",
+    "gemini-3.1-pro__31b150b9296f__20261209162254515150.json": "de2b957faa5f9e3a8415c9c2d53d2073a8ce6355eb4521edbb1b3357162f85ed",
+    "gemini-3.1-pro__32bee59d0f2a__20261209165832932141.json": "95094f05b7548748ce3579e45d650f43170d9af9267e7db11639032948983926",
+    "gemini-3.1-pro__34a2588b5260__20261209164822317249.json": "a3537474afffaaf92d91eb66d3d4538cf5c91b18b4860cde459c43f12de0f902",
+    "gemini-3.1-pro__37bcc78b95cd__20261209170758888778.json": "7bd25eebfd9a0387fca65c0f23f8a7e3f82f6a4ac4d3366e514427dcacdd9cfc",
+    "gemini-3.1-pro__3be9badaa6be__20261209171836385859.json": "d8776e3137708fb53d85c45ee7867ca8f28c8c482e17d91874788990023e6fc7",
+    "gemini-3.1-pro__3c91e85588c0__20261209171622481730.json": "7fc9002fad9dde3a609ced4903e7e51ffd780bb610ed7ff448d166f0b2a9516b",
+    "gemini-3.1-pro__3d35db42b33d__20261209171809864683.json": "b79e56c520c9c48624f3e4f675e4800ced6d940b445b431bac994a716dd38490",
+    "gemini-3.1-pro__3f78de033f50__20261209165443647789.json": "24e5ae894929f434f7f4938c8bd004e0992ef00add3b97b045ddac2d8e689c34",
+    "gemini-3.1-pro__3ff00a80c9ec__20261209165141905684.json": "6b5c0c6985bcbdf8d900b98ee9f81dfe421cf87202d77c455595b15036b8f962",
+    "gemini-3.1-pro__40163e525b68__20261209171316091973.json": "3db934d5fe6d72d2bdf7448081d4efb5bf46b29ae732bc7d55fd91006eaf31dc",
+    "gemini-3.1-pro__423eea5188ff__20261209164332936075.json": "e1c07554e2501f82bc25a69211c284b3d79ffe4efbf0be88689cd72af0041093",
+    "gemini-3.1-pro__45d9aa5614f3__20261209162322596696.json": "6d2b9d3d793d5bf7a9e386c6c8000dab90ad07f14a555aa80f67572646edf6b5",
+    "gemini-3.1-pro__4aa1e524000d__20261209171247411709.json": "6ec40f7291b0bd956d1f969c7701a77920be1ef3627bcbe7f776707bb8307697",
+    "gemini-3.1-pro__4f4c2aa4d82e__20261209172405392030.json": "fbdc09ac962da7fd0d30d2884227e8729f437398e6e7fd3f500b89b22274db3f",
+    "gemini-3.1-pro__573e8af0b7d8__20261209171154598256.json": "d1bc37229e88292088b63ef31691795d5509d830c90db95a68849271f93f0e5d",
+    "gemini-3.1-pro__57bb8e94e013__20261209171128135976.json": "b571a791d80abee9948b43f03acca460e52e96b1d89be9ed53b9aa0a0d2b66bc",
+    "gemini-3.1-pro__607868f44e24__20261209165610801648.json": "90c5c990375b29c30a28936bd9d792898e32beb1f093970f4373efa3a93896c8",
+    "gemini-3.1-pro__64916ec86b14__20261209163011859107.json": "861af703404b9888f3b25adb8d68d8077ef1760150050f1456b43ecffd0118df",
+    "gemini-3.1-pro__661219aac7d0__20261209171854829406.json": "c9b28e60c790e15f9596c0c2988e05b4b6a3e33b238d096c74a990913fc8309c",
+    "gemini-3.1-pro__69b6f452a197__20261209164031869954.json": "75ba7788156b0f520b34e90e3f53314d0ac77c2f83504fb70ef06b698f7bb628",
+    "gemini-3.1-pro__6d1e9a007568__20261209172547431909.json": "e6275efefc659fa605c3efa9d400e5bfa724c43a7dda1a9d7407a350fea235f7",
+    "gemini-3.1-pro__6db72889d41a__20261209170637204077.json": "8c62589aeb627cc0eafdfd2f2689f2eec01eab7551a1ccfed0e5d413dd061007",
+    "gemini-3.1-pro__73dc6004ef2c__20261209172515825692.json": "6a5725457dda55afbc77f3b0cf7a0cc0114a8d9166da20e34a6a02abc90a5f06",
+    "gemini-3.1-pro__751354d42e21__20261209165054679094.json": "719afe3cb2322e4c9da9be7c021bc7c1a9084d6a6870684f2c6446f718cb836f",
+    "gemini-3.1-pro__7535cb113cb3__20261209171718556167.json": "3e7d393760428088c5eee51a68733b60790544c3ee2a4e734a831645fbaff22f",
+    "gemini-3.1-pro__754185e69c50__20261209170206213700.json": "f5f8ef17c1752b82bf56ff465dca7ad4ffcc59a99b6ca0465de3150a1c465264",
+    "gemini-3.1-pro__7c2c4caa3148__20261209170102249792.json": "8f004aab48effae5807ebf6d1c21e4e2601663b0d70f42a5388c74e2276c5bdd",
+    "gemini-3.1-pro__7edbe8c603a0__20261209165803423522.json": "ae75e6a6a2db86c7574f0ec811049d227e3e9363b1c3c26adfde29f095074fbf",
+    "gemini-3.1-pro__806b19181f9d__20261209165242667408.json": "3098d679d241795396cc423188427ed5605c86f2cb2cf2815193dfba45949ffd",
+    "gemini-3.1-pro__85219000edb2__20261209171557459309.json": "0107b28baeed837079b6763f05709ca6cea2704bbab47dacfd3ce69d419806f7",
+    "gemini-3.1-pro__867e6210ffa4__20261209165544188205.json": "30a91bd018ff62e6c5460d2ba694a79f6308c6a939036a5ee2c3593530ed61c7",
+    "gemini-3.1-pro__869fe352ddff__20261209163303374122.json": "e013a823dc90bd135db3540cd69ffb0d3661c6eed53a8dc6432c17f7ca0236af",
+    "gemini-3.1-pro__879c970aa9d3__20261209170011414786.json": "33c3c1ea5806a4b7bfa88180c5259bb7a51042d1565f97ce4ac7682ab9cca278",
+    "gemini-3.1-pro__89ca3e7edb01__20261209162406237073.json": "22d270455733719d510d1e65f967db76c1939a9b6865b5210d5adb231de25552",
+    "gemini-3.1-pro__8b4e07dd1a84__20261209162553685899.json": "fb127d00177e8aa030f4ec76caf55d62a58555dcdae323dde5c8f84774e11309",
+    "gemini-3.1-pro__8bc3fb2c7457__20261209164427845832.json": "4c28453d36d2b8ea4e4a7eac4d0daf8868f6fcdf14eb7aef2519faba96751a5e",
+    "gemini-3.1-pro__8bedc9fc0123__20261209165522554472.json": "35b8c52a24a94dc155f5232095c99be6c697b3df520c426f4bcbda05a336663c",
+    "gemini-3.1-pro__8c07c9a3e266__20261209162752508976.json": "64fc52dd56ca7b67c1751bf7990c6a43b8c5a57b51ac687d15b7e0bcb77c18fc",
+    "gemini-3.1-pro__8cc3da65c121__20261209165210870825.json": "95f0ba6e9534fbb1a80c510272d927bcdfd537e4be0d2155646b54bbd8a80624",
+    "gemini-3.1-pro__8de525a1c154__20261209170038301403.json": "47b8cfa6efd5533fb7bef5262dfc574426430a420fd827f1244064ae388c04da",
+    "gemini-3.1-pro__91688c5c2dc2__20261209165307994927.json": "e358268f56583b4b4386b367bba31c59ef3dee1fe1b451579983a7ed2eacd425",
+    "gemini-3.1-pro__92fab1ab94cb__20261209171450400607.json": "c1c36e7df34a5fffd4321f295447663f1eddcf460f468486230e927c2cb71619",
+    "gemini-3.1-pro__9545c9b6c86f__20261209170849534785.json": "c65d01d3e3ca3e879d027bd8533f78feae4ee1c994487bc335a523364655d9d3",
+    "gemini-3.1-pro__9708f461702e__20261209170916676260.json": "8f243a448bf8ded17d4d3482c5a5355c56b6118eab1a02d3dabcd3b62d1f1f5d",
+    "gemini-3.1-pro__9794f713452a__20261209165934739481.json": "0cf17d9ff68253cda71887a4c1f0420941d40f8a90d0654bdceacbddd4a1e6b7",
+    "gemini-3.1-pro__97f7d62ce61f__20261209165723786394.json": "87fda1f06b0411f5cdf3b4a020328224a04e2649a9e545ded5dea223ed3c9cf5",
+    "gemini-3.1-pro__98181baa6560__20261209163153009917.json": "4b6bb0318c413c435cc874450aeb8b99d407ab2b64d7d9fbbe7da5a7be267daa",
+    "gemini-3.1-pro__996c4c283060__20261209172821261642.json": "a25d449af07df4096adc29bb551a27d0fd4f4ed40b7e01cdcfe6b71290b0e126",
+    "gemini-3.1-pro__9ad1a253e7d4__20261209171422586305.json": "0783a19ec98fa8aeaf00e90e4cff40c2e74f7d74ca32dd010ce9c76d5d54948a",
+    "gemini-3.1-pro__9ee57460d5d4__20261209170827295538.json": "2be10b2e35713ddcf35665a746aa1d8c43700d8fc03986bc614412e1388a129e",
+    "gemini-3.1-pro__a0651ed17272__20261209163535543150.json": "972337dbbc591581cd0cd5832d453c29a04e9d308191327c21c9125b17621da7",
+    "gemini-3.1-pro__a720ff62a7ed__20261209172256772508.json": "f0d315400d9232c178df0f85ba51178d094f1f40106252c660ab753e68332f39",
+    "gemini-3.1-pro__a8430a38ef61__20261209170247519387.json": "6d3a2d75b4e1f12f1c0f25299740e27fe71d94541da52fac484422b7634430b9",
+    "gemini-3.1-pro__b1b153e14646__20261209170727643687.json": "b8c54efecb587f27a7154aca75f8ab7d8fcb21c199f7202aaf2a41691a97ba2b",
+    "gemini-3.1-pro__b28c08d7191e__20261209163617326150.json": "005f12373062137e0eb94b95a5aab77de606e1331ffcfb5a2c0558d9127bb59e",
+    "gemini-3.1-pro__b38a8d1cf0f5__20261209164128555006.json": "289df4f056c1332397a1d01f661d743f297eab7761c73e721e14d6c33a545c6e",
+    "gemini-3.1-pro__ba0298136fe6__20261209171219231129.json": "c8bc69e18b19abb93c75fd5ea1ff4e7708af58e5ac80969270f97b9707ff9dd0",
+    "gemini-3.1-pro__c00375395ee3__20261209170706897760.json": "6cc0eaac91afce354000865fd2539241a1865f6c8e405ccab02f8db48e03a77a",
+    "gemini-3.1-pro__c130e26240d4__20261209163739790665.json": "89a13c07aeb258e8e92cc1ae6167d061cd1164b818c5a887e4369dd619e6744c",
+    "gemini-3.1-pro__c3c20f291b55__20261209164856034491.json": "3ae905714f7efd9610cad5099e5f5214627cc28161b6533aa577e53c4127e776",
+    "gemini-3.1-pro__c3c279d43758__20261209162654894769.json": "6c5a9fdcdea6f8a7c04532d90c2083bfe19ee5cc30bfc9a4fec8728fe611c79a",
+    "gemini-3.1-pro__c597d2fca986__20261209170505368393.json": "f9d95b5816e652725c9af74a78386ef96e02f792c3ec290abb8f7d819cfdb00a",
+    "gemini-3.1-pro__c70689423cdc__20261209171739492835.json": "987303c2f184a816b2499b5c5910e9a7afa6dc3a7580c49190b2acd8a7d7a778",
+    "gemini-3.1-pro__c879cedb2813__20261209162427553878.json": "091c5b963dae33fafa962623e965cf06815858d81383b1c0ea79474c078606cd",
+    "gemini-3.1-pro__d2998e9e6004__20261209163706033943.json": "9392177ec7b2c3537a44882e514ebcb88467aa3aded45b8cc85bc5906bb82c36",
+    "gemini-3.1-pro__d410177c0e4d__20261209163815665831.json": "a899c1044c58a63706798ab3ba57cafc61dbdd10d966a9c086f6fd0e67a9a830",
+    "gemini-3.1-pro__d423c600f8da__20261209162724893362.json": "67f3630db23978827d00669b36adfcec68f85fc525d38edabe3b81fd66f358cf",
+    "gemini-3.1-pro__d43a0c21728c__20261209171010046709.json": "6d289526877c1300e9be245fce1fe4febcd3658ee97002a9ae4fa46b76e8aa48",
+    "gemini-3.1-pro__d45c1816bec0__20261209172619982289.json": "218716af76fc892bb7e2fa0045e02a5a35bc72a31f88cec2b7e76050e14da81e",
+    "gemini-3.1-pro__d5be9c382663__20261209172450319288.json": "dbe8747114d2e45eef2ab5432953f17e8b4f9b9b321fa5a95c49cf88615181fc",
+    "gemini-3.1-pro__d77403e00b7e__20261209171053392328.json": "20738a83cfa25484955471958b9046b17c050d324a77dd306a03e3e57179a8da",
+    "gemini-3.1-pro__d9b612ffdfe9__20261209164158516371.json": "a1a19f58ced026bd103cbe605c4053ba1d625db13ac9a3b45bc8940fba0ad7fb",
+    "gemini-3.1-pro__df4a838db2cd__20261209164235251032.json": "7e266e154e56b70615d573761de8668b1891dcbd61d298927729e845c7574de6",
+    "gemini-3.1-pro__e2e90310eebc__20261209171348209153.json": "de91bbff26479f54b9765b4935584c5b683febe900b4f94a5bfc9be5dca33142",
+    "gemini-3.1-pro__e911f04a4720__20261209164403299602.json": "68253a755b4365082ab88129a77235b273639e7bbfa016f795824fa5e729a557",
+    "gemini-3.1-pro__eb552940eb5f__20261209172210969602.json": "18345b887d72374f50b944ee628fd224229d2b0a3bdcb8fadd2f8e1807c3da5b",
+    "gemini-3.1-pro__f0e683438f3c__20261209163856790891.json": "936d88816ff78d8e1e0b5fd53ca4ca4c26637cb9c8ed5feabc380ebf172e1909",
+    "gemini-3.1-pro__f28ea28315e4__20261209170601095041.json": "d1d3b059907342f3d6ab2e73cd982852aa9baea1d56b9f157db3a5d54d7670bf",
+    "gemini-3.1-pro__f56c0253be9a__20261209162822752402.json": "6c5f8453e5c588b35ab3afcf6ad53f772ca6445010c5b76f210d93483f7e4dd2",
+    "gemini-3.1-pro__faae5e4062c6__20261209162859058358.json": "5ead2cf3240a9147ae185ab3aac66986805b46f4de90ddcc0f90a83efbfd2767",
+    "gemini-3.1-pro__fbe1d8e64324__20261209172328319284.json": "053f756d7b2b3959fa18b630c300eba6bd6e2999cfff7d4a4583f20c8def10c2",
+    "gemini-3.1-pro__ff187f6d29d3__20261209172707492698.json": "b09566708b4915f5b19cfc9651f3997c76750dba6b706e7262d895557dc2b4ab",
+    "gpt-5.4__056eb5dc5a99__20261209164252737114.json": "04565c0ac4ab02da2d6301af3994de745e24d8c3bff5e7e744a87a42843d4e77",
+    "gpt-5.4__06570f20c2d0__20261209162610265736.json": "7ffa97a0f7e23ec7db5acbebf02e0efe0e229ff2315bd0e517cbd0bcaa9db9e3",
+    "gpt-5.4__095d7c3a350e__20261209164514818641.json": "7ae2df741451e41c726d671dd950de4f5511991d9b3833a295680fd274a66ab0",
+    "gpt-5.4__0bea3650f7cf__20261209164456122226.json": "6e97f5a04bfd337e231352d3b40d3838e22cb22c003997fc357ba3c5e4bf3991",
+    "gpt-5.4__0c9600982066__20261209171912900646.json": "b1476c6700e4e194783ad0945bdf49b027c8033fb6e18d879d3d3d0feb905be4",
+    "gpt-5.4__12d72df34ac4__20261209172718342949.json": "8afcb0d3a801534e49ca86cbcf737f9d4f87f21a6d3928dde434b95d2a219f64",
+    "gpt-5.4__1415a5fcdac1__20261209162502513915.json": "b9493b4dd1b1d8a15ef1dfac70fd0bf53dea1efbbde8727a59e9496b612738a0",
+    "gpt-5.4__15ad95d8b3a1__20261209172059039142.json": "78be586580f96c0f536102d3b8c17fbe6a5ce6908088c33b9966869b0ea94188",
+    "gpt-5.4__1a7aeca513e7__20261209162447374020.json": "a556a937f830ad928be94a9e38961f14b09f4cf0948e275d0b59639893e99fa6",
+    "gpt-5.4__1b643f535940__20261209171638035380.json": "490bbf55add38905b1a22ce40d9c151c175f488147fb494394093288248a72f1",
+    "gpt-5.4__1b6cfbd615f8__20261209163906669508.json": "653c0d06eb0da94a7c69658c96758ce290920f2cbee640c09ca1c3a91106e82a",
+    "gpt-5.4__1bbea43f1698__20261209172834523589.json": "c286f14f80386445f8af42ac42301fe862b869df9fc402bebb7c2c0dfd5da6bb",
+    "gpt-5.4__1de74584760b__20261209164924841308.json": "7d7688c0971dc112dc34ff089a76c72e1d74f6d0e63976b9ddfea68839952eeb",
+    "gpt-5.4__1e0aad6cf508__20261209163042974436.json": "75751c6f06873cb1d577666e14ef7d5a4445de236348bd0c51d4889bea30c962",
+    "gpt-5.4__1f765d453ac8__20261209171524181767.json": "4d3e5248550276367720e65c55721f594cef92cf51700918aa7b994596205eb4",
+    "gpt-5.4__23ad64f1eeac__20261209165859276332.json": "576459717979477c1525ae5444699c2b32b8e6730480ce4470fe28b6fc4c2668",
+    "gpt-5.4__26a6a0ef2ce4__20261209170306197625.json": "104368cc35985348ed6b1dc3e9e9b3ccb1350593412e8816ba73cb42d70023e4",
+    "gpt-5.4__29bd01320d27__20261209163216114999.json": "e9b92479fd3eb5c1a96722025892d74140289b4493a788c3026635e1a1c97680",
+    "gpt-5.4__2aef27c6e0e3__20261209165325874129.json": "8949ef06774a28c258de9e2551a659c0285aacbde988140c5ce4cad6c56f879f",
+    "gpt-5.4__2afd8db32577__20261209163342845099.json": "e24cac80969f694c148c4bff9b8994c0d0761748b76fdfbe1b3b9f1650298640",
+    "gpt-5.4__2d93252f4373__20261209172633806134.json": "d3dd274ca58ea2f146f04717c35b64ce1c8ffa222a9c3262c0ee119b8af6f607",
+    "gpt-5.4__2da7998f3f7d__20261209170928349110.json": "b24a14c71056c26a21c3fed92bb3f8e2a9bb95a6e0a7e9f912f65057032dcdc5",
+    "gpt-5.4__31b150b9296f__20261209162249526799.json": "d3633d8cf929d57538b2738ead7dbc5d91899e37f7350e3aca08690c4df12c06",
+    "gpt-5.4__32bee59d0f2a__20261209165817009608.json": "1363899a21bcb25f4512d9709038dc78742a96eb8305e38b15071ada8959b177",
+    "gpt-5.4__34a2588b5260__20261209164817314644.json": "1899946038ae67aad950bcfe17274076730f98e8b74814208508196a8b76e815",
+    "gpt-5.4__37bcc78b95cd__20261209170742660729.json": "6cbb0a4b81ff412508a0b5a972f8183ee10b1f1950d185fadaf4a7c56cb580c6",
+    "gpt-5.4__3be9badaa6be__20261209171828355999.json": "6479f04b425ca1f05286619fb1033eeedf1f89f826e048994ce1590a74db3f63",
+    "gpt-5.4__3c91e85588c0__20261209171617509293.json": "717c1522bb7eff27d3226bb98d3fbbc8c7ab1b7d115f7a488c886150f19109c0",
+    "gpt-5.4__3d35db42b33d__20261209171806025402.json": "0bf6edf95f006959f9c1109f8162703875788e2847b10e1f561075390490a257",
+    "gpt-5.4__3f78de033f50__20261209165345986414.json": "e76dde8392a73fa809fd6cf56c9f276ce744b869be7765d6933703aceb3a479d",
+    "gpt-5.4__3ff00a80c9ec__20261209165137600978.json": "7aa41c8ac8f626751a349bc6f7963638b23014bb5fb0f2fd4474d47108ddc8c2",
+    "gpt-5.4__40163e525b68__20261209171311098029.json": "82e33c663e9b2bd3878f3e3ff09de3ca850802e2ff1f1f7dd46c7e04735bb032",
+    "gpt-5.4__423eea5188ff__20261209164319654422.json": "fd457dec5c67d482f244f5574b4ad47cad8a9aff0a5feaf8203e596c8f82cff3",
+    "gpt-5.4__45d9aa5614f3__20261209162308328960.json": "6204dde49956b1a3e8e931bdced81ca8269b74e8377c7d6e24e1266aa06cc018",
+    "gpt-5.4__4aa1e524000d__20261209171230323607.json": "3391fee2b6a6a7fef486eb2123c8b2e897cb4809c5c85319f9e048cf9a68c49c",
+    "gpt-5.4__4f4c2aa4d82e__20261209172359145629.json": "5db148ca105376813263e0d76a43d9098190cd2c27ffda24935099c805ef79dc",
+    "gpt-5.4__573e8af0b7d8__20261209171138390551.json": "c41887c10fe97cafa1769e50b640191a4a04d2c3e4d35baef633443fc1fd30a8",
+    "gpt-5.4__57bb8e94e013__20261209171124068524.json": "41af63d0743ef49286f3a72dbd800f3541e6c5fc33259ff32427ff03bc637055",
+    "gpt-5.4__607868f44e24__20261209165605032818.json": "3ed8c26eef49e833478747c09bdfc0047ca822ca5ebf0ff08fe787adf5e8425b",
+    "gpt-5.4__64916ec86b14__20261209162909416248.json": "bbbe599989084183ef5c9e71f60150444fd445b9b7c5521278d096e35cbd3126",
+    "gpt-5.4__661219aac7d0__20261209171850044555.json": "221d3ed5867e15b48df32b69dc9347753b80999e5e501fc121c11baae0ec6480",
+    "gpt-5.4__69b6f452a197__20261209164026719886.json": "a886a91440710f6a730d5710aea2ac470786bf197f05bef91d7d8366447801f7",
+    "gpt-5.4__6d1e9a007568__20261209172525996623.json": "52aa69a6135f84eec552e4bcb08dcc089ca3fc70cde77dd6b5ce2d54f9a9280c",
+    "gpt-5.4__6db72889d41a__20261209170630882080.json": "a802c13d869ed5191c232bab9c7a0bc738f0f2ce8269628def29e52bc6c8f54f",
+    "gpt-5.4__73dc6004ef2c__20261209172510942054.json": "af7367190766e49b66f71c0ab30720c5b0fd0e43ea0ff3536ec2646923145cf8",
+    "gpt-5.4__751354d42e21__20261209164945809807.json": "61ed50f16f073e3caceeac5def20bffc0c1a6072b989a4f1208f9013413929b6",
+    "gpt-5.4__7535cb113cb3__20261209171713408156.json": "e2094263ee7649054a4973e25a5b440aa5a95f5935009a37cb21c793aa10979d",
+    "gpt-5.4__754185e69c50__20261209170116264109.json": "6c3303a02db4766bd0b6d88bd375b58445b7ddf07b67ecd8322c0fd53cc4766e",
+    "gpt-5.4__7c2c4caa3148__20261209170058344673.json": "1e4c578715acffe9ecf74b92f26c679994c29e714d728bb314d9bccbd98aca51",
+    "gpt-5.4__7edbe8c603a0__20261209165758326257.json": "2c8ea4dfa720cd03b24a2cfb5e557d8b16206dd6ee830892faf8a0f90d722a2b",
+    "gpt-5.4__806b19181f9d__20261209165237416836.json": "f76e5e097503b0b1e2bb666f05b507889042082a10fa79ba439f2a10ca0ef8f0",
+    "gpt-5.4__85219000edb2__20261209171546497313.json": "b0ccd304ba80b74a65b3660bfa40a4b9fe7bd2b34d1137d5b9b58bc5c38b6044",
+    "gpt-5.4__867e6210ffa4__20261209165531951980.json": "5430fc6b6aaa740431df46437e2f6ad60a8ddd1fc637f052d2e70fbb0d8990a0",
+    "gpt-5.4__869fe352ddff__20261209163233320222.json": "19827f668bb089d18de11cec4ea00d629f03f0bfa9fab81f8295d7ae79541675",
+    "gpt-5.4__879c970aa9d3__20261209170005269219.json": "f9154b13ec4adc17c10f7ad7f694acb88aa3938565c4123d1aa519c803ecc252",
+    "gpt-5.4__89ca3e7edb01__20261209162401520111.json": "2101f0a655e0c266a2fe60babc6674c95c0eba3254891e76d998fc586e4d2f54",
+    "gpt-5.4__8b4e07dd1a84__20261209162540480045.json": "b4ec9123e47ca780d303f701a5dfb49be9c6d80a1878a326531d13eb9c34a795",
+    "gpt-5.4__8bc3fb2c7457__20261209164414596244.json": "ecaf9d7089859afb299c70fcbfb62d6def50f4790d3f551481b564d34aa79189",
+    "gpt-5.4__8bedc9fc0123__20261209165517688055.json": "0530824fa6ea631b6dd558ea96ceb56abf24e95ce73ea3c770e08fdd48e80f69",
+    "gpt-5.4__8c07c9a3e266__20261209162746298138.json": "5e56b78a4427a2cf2a7915a062a46396c7220432350a6b127f965fa34fc87141",
+    "gpt-5.4__8cc3da65c121__20261209165156249281.json": "a1fc93c563c6aa2b83edad845bf025c9489689e08341a100d70387b68aede0f7",
+    "gpt-5.4__8de525a1c154__20261209170023102147.json": "fbbc938142f998bcd6f7c74844f0c3d64a0f82d280ce391fe5afc5d103799ddb",
+    "gpt-5.4__91688c5c2dc2__20261209165258243884.json": "a909ef54c37785e5b26c5e7688792ea12ce5dd63cdcda0505479308c9672c02d",
+    "gpt-5.4__92fab1ab94cb__20261209171436974481.json": "4dc7aa043471948e4c2c6f24b719c9ee5e325ebe6ebe2961f4f0c11022e84997",
+    "gpt-5.4__9545c9b6c86f__20261209170836383230.json": "3a3edd83052071b9dbdb7fa101fa89b79e880762ae7a2a1ac1f7be6a29e67d12",
+    "gpt-5.4__9708f461702e__20261209170910608382.json": "fd57acaa15c365d1a7838599479deaea1219a7735b9163472161f983fcf55bb6",
+    "gpt-5.4__9794f713452a__20261209165914930915.json": "ab48ad5d3b4f1f367f5b3b64cf103e4150009c652fd931baff960b0eba16bdaa",
+    "gpt-5.4__97f7d62ce61f__20261209165626814522.json": "88eed12d87ad1e15c686aa9f77b6ed2f7a9faa0eb16f8aa65da1ee907e98fab7",
+    "gpt-5.4__98181baa6560__20261209163107591547.json": "0da6fa0798fa7d238f3560f19a4171658c9ab9a59e8df196ed8552fd580ff9b7",
+    "gpt-5.4__996c4c283060__20261209172816865039.json": "10dd95b7ccdb32359d35e5fe78b91b5ddc637ebab741926fbf2d08ffdc8479a4",
+    "gpt-5.4__9ad1a253e7d4__20261209171416502740.json": "ba9c09e52dbbd3cfe9ed606e1cab26d92d8e633224544843ace55b8b33df9724",
+    "gpt-5.4__9ee57460d5d4__20261209170822077848.json": "6e7c476d60835787b153fd35237e83abc286c01f0242c12d64a303407c4c0264",
+    "gpt-5.4__a0651ed17272__20261209163359801132.json": "3f4c7bf4cc8c16f3aebf2d80309a039ce1497264a799ff2c8e7581cedb1842d9",
+    "gpt-5.4__a720ff62a7ed__20261209172251238511.json": "606d468e7cd2f1eb7e4293df8e7c03e73741f50e692e5226a4efb34a8ca192bb",
+    "gpt-5.4__a8430a38ef61__20261209170239291316.json": "69b58ad1d8305f08f9ac5dfd98389a2a7c8776715fe38f5e0bbe00d7c3b25275",
+    "gpt-5.4__b1b153e14646__20261209170723484352.json": "82cb043e98dd95f1b87b9518af6408ee982f1143b6d73678b357dbc06f703e96",
+    "gpt-5.4__b28c08d7191e__20261209163611014004.json": "67493ca4fe2dd29b4044645907024e3e4ec8dcaf8972faf66236fb7ca864347c",
+    "gpt-5.4__b38a8d1cf0f5__20261209164049354794.json": "905de34010a730fea5aecce9aa8e09daa0ba360eb0ef08318ca020f039005c63",
+    "gpt-5.4__ba0298136fe6__20261209171214458034.json": "a635886a9f37924078af3ac4b8cd6ac7d16dab85e654b43e1d908fc2b56e4086",
+    "gpt-5.4__c00375395ee3__20261209170655783967.json": "aa0083f36e5db661bfaedafb0012b2c36685aa8c9e78d57c97687069677dfa34",
+    "gpt-5.4__c130e26240d4__20261209163733395746.json": "2322101fa0da5241151328d8e9b40087f83f4886afb222cb9602a54f911a958b",
+    "gpt-5.4__c3c20f291b55__20261209164837257390.json": "9d2a31c192822b3c2662e6d45c74dfb1c64e1493beb1b32ad4a1219c750e6b4b",
+    "gpt-5.4__c3c279d43758__20261209162649966928.json": "e794559081474394927333ef80f46f4d37fed02df17a7c29475333557cf66047",
+    "gpt-5.4__c597d2fca986__20261209170500436741.json": "215cbcee61053344c323785a8f6f3660763b5ce753c3776fa3064bf6989d8f96",
+    "gpt-5.4__c70689423cdc__20261209171732607138.json": "9ad450d4773b70dfe4ef41c1b9b36338dc90ab955a0e7eec488de5efbe76389c",
+    "gpt-5.4__c879cedb2813__20261209162416136801.json": "69b1021a42578cfdb5814044e7d6014cd052d7fc66bcb3c59a371fa6d920d236",
+    "gpt-5.4__d2998e9e6004__20261209163632843766.json": "c97a2b8e080ac5948663fb7ae105b8babb8f552916f89fefd78aa2db928b8774",
+    "gpt-5.4__d410177c0e4d__20261209163751178335.json": "5e63451e7e867ed7a54be479a1e706eb775d21361d07e6c1ca50b6f7338b126a",
+    "gpt-5.4__d423c600f8da__20261209162708692285.json": "a9a0b80a5dd0645d280f89b755198db83e5b17cda2e232b896bb0bbd78ed2d52",
+    "gpt-5.4__d43a0c21728c__20261209171005448153.json": "498ffb0dcf63d0bc63d6cec2cb2962e87dbb7bdaa4677af8b1ed41168d3fc5c9",
+    "gpt-5.4__d45c1816bec0__20261209172615045079.json": "bbd25748b4045969411d4ee24a14074105f39790884825e9ff4e46fa25b05ccf",
+    "gpt-5.4__d5be9c382663__20261209172423836099.json": "1dfdfb946093d686cf8f590d7f2a7f0bb18ffdd8a2d1d56fff84e4d74f6a142f",
+    "gpt-5.4__d77403e00b7e__20261209171020647300.json": "89965dfc64974ce2cfd89e67057b0255e4e40e91513b1444ef9da3f41cb88279",
+    "gpt-5.4__d9b612ffdfe9__20261209164152136305.json": "3eb8a1844fab4c8d42ae325d06e9cf543f9d77e959ca2977c17b811ea87fd467",
+    "gpt-5.4__df4a838db2cd__20261209164217324308.json": "538916ab45eac7fd83ecf2fffe665539d9381b901f35892515cdcf7843798f26",
+    "gpt-5.4__e2e90310eebc__20261209171327245540.json": "e60e4aec9a263ae44f17dcca268d34fa2f7a4c99ceb67487d27d26c4f1d86924",
+    "gpt-5.4__e911f04a4720__20261209164357799817.json": "86c3f81442a6148d54a3eaeaa08ae00384ce339b98173fc35a42b5ab433a853a",
+    "gpt-5.4__eb552940eb5f__20261209172118443494.json": "fdfd7508121825374f79dbb96e28168d33912ba538031632c05f5eb4a507ab15",
+    "gpt-5.4__f0e683438f3c__20261209163850978396.json": "1552271433f70041b59405cb0648a6dd6aea7a9e6b16b79d36562b8490fb0420",
+    "gpt-5.4__f28ea28315e4__20261209170518058995.json": "f4194421d047e921e1c20a503744d7b39c8ecb8e465b599659a638d5a9ee7383",
+    "gpt-5.4__f56c0253be9a__20261209162807382128.json": "78273d093859d8a5a4c1b5e8f0a7bac912b17ee4852147fda4bf7bcdbb458000",
+    "gpt-5.4__faae5e4062c6__20261209162853819569.json": "24c77fd0f7c0dbab51e8ce85b5043c77122ef03b99051b71cf0c1f9acc19e44f",
+    "gpt-5.4__fbe1d8e64324__20261209172308106227.json": "11adb1135679b5919e3b4fec701c235f83962eb09bf47f6e8830b7cb0b2fac47",
+    "gpt-5.4__ff187f6d29d3__20261209172702167752.json": "80bd6d043ac5e7d008ee141efbe4a865a3618e8c4986402013ea54dc701f528b"
+  },
+  "run_files_not_usable_records": {},
+  "runs_other_than_screening_and_labelling": [],
+  "supersedes_file_sha256": null
+}
